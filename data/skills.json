@@ -1,0 +1,647 @@
+[
+ {
+  "id": "academic-research",
+  "checked": "2026-12-15",
+  "cmd": "/plugin marketplace add Imbad0202/academic-research-skills\n/plugin install academic-research-skills",
+  "ex": {
+   "ask": "ช่วยทบทวนวรรณกรรมเรื่อง AI ในการศึกษา",
+   "ask_en": "Help me write a literature review on AI in education",
+   "do": [
+    "ค้นและคัดงานวิจัยที่เกี่ยวข้อง",
+    "สรุปประเด็นและช่องว่างงานวิจัย",
+    "ร่างบทพร้อมอ้างอิง"
+   ],
+   "do_en": [
+    "Finds and screens relevant papers",
+    "Summarises themes and gaps",
+    "Drafts the chapter with citations"
+   ],
+   "k": "doc",
+   "out": "ร่างบททบทวนวรรณกรรมพร้อมรายการอ้างอิง",
+   "out_en": "A draft review chapter with references"
+  },
+  "group": "write",
+  "name": "Academic Research Skills",
+  "repo": "Imbad0202/academic-research-skills",
+  "stars": 60791,
+  "sum": "พาทำงานวิจัยตั้งแต่ค้นข้อมูล เขียน รีวิว แก้ จนส่งงาน",
+  "sum_en": "Guides academic work from research and writing through review, revision and submission."
+ },
+ {
+  "id": "anthropics-skills",
+  "checked": "2026-12-15",
+  "cmd": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills",
+  "ex": {
+   "ask": "ทำไฟล์ Excel สรุปยอดขายรายเดือนจาก CSV นี้ พร้อมกราฟ",
+   "ask_en": "Make an Excel summary of monthly sales from this CSV, with a chart",
+   "do": [
+    "อ่าน CSV แล้วรวมยอดตามเดือน",
+    "สร้างชีต ใส่สูตร SUM และกราฟแท่ง",
+    "ตรวจว่าสูตรไม่มี error แล้วบันทึกเป็น .xlsx"
+   ],
+   "do_en": [
+    "Reads the CSV and totals sales by month",
+    "Builds a sheet with SUM formulas and a bar chart",
+    "Checks formulas for errors and saves an .xlsx"
+   ],
+   "k": "doc",
+   "out": "ไฟล์ sales_summary.xlsx เปิดใน Excel ได้ทันที สูตรยังแก้ต่อได้",
+   "out_en": "sales_summary.xlsx opens in Excel, formulas still editable"
+  },
+  "group": "docs",
+  "name": "Anthropic Agent Skills",
+  "official": true,
+  "repo": "anthropics/skills",
+  "stars": 208068,
+  "sum": "สกิลทางการจาก Anthropic ชุดเอกสารทำ Word, Excel, PowerPoint และ PDF ได้ พร้อมสกิลตัวอย่างอื่นๆ",
+  "sum_en": "Official skills from Anthropic: create and edit Word, Excel, PowerPoint and PDF files, plus example skills."
+ },
+ {
+  "id": "archify",
+  "checked": "2026-12-15",
+  "cmd": "npx -y skills@latest add https://archify.si --skill archify --agent claude-code --global --copy --yes",
+  "ex": {
+   "ask": "วาดแผนภาพระบบสั่งอาหารของแอปเรา",
+   "ask_en": "Diagram our app's food-ordering system",
+   "do": [
+    "อ่านโค้ดหรือคำอธิบายระบบ",
+    "เลือกแบบไดอะแกรมที่เหมาะ",
+    "สร้างไดอะแกรมที่กดดูรายละเอียดได้"
+   ],
+   "do_en": [
+    "Reads the code or description",
+    "Chooses a fitting diagram type",
+    "Builds a clickable diagram"
+   ],
+   "k": "diagram",
+   "out": "หน้าไดอะแกรมโต้ตอบได้ แชร์ให้ทีมดู",
+   "out_en": "An interactive diagram to share with the team"
+  },
+  "group": "design",
+  "name": "Archify",
+  "repo": "tt-a1i/archify",
+  "stars": 110297,
+  "sum": "เปลี่ยนไอเดีย แผนงาน หรือโค้ดเป็นไดอะแกรมแบบโต้ตอบได้ มี 10 แบบให้เลือก",
+  "sum_en": "Turns an idea, plan or codebase into an interactive diagram, with 10 diagram types."
+ },
+ {
+  "id": "astronomer",
+  "checked": "2026-12-15",
+  "cmd": "claude plugin marketplace add astronomer/agents\nclaude plugin install astronomer-data@astronomer",
+  "ex": {
+   "ask": "เขียน DAG ดึงข้อมูลทุกเช้า 6 โมงแล้วโหลดเข้า warehouse",
+   "ask_en": "Write a DAG that pulls data at 6am daily and loads the warehouse",
+   "do": [
+    "วางขั้น extract → transform → load",
+    "เขียน DAG ของ Airflow พร้อม retry",
+    "ตรวจว่า DAG ไม่มี error"
+   ],
+   "do_en": [
+    "Plans extract → transform → load",
+    "Writes an Airflow DAG with retries",
+    "Checks the DAG for errors"
+   ],
+   "k": "diagram",
+   "out": "DAG พร้อมรันตามเวลา เห็นทุกขั้นในหน้า Airflow",
+   "out_en": "A scheduled DAG with every step visible in Airflow"
+  },
+  "group": "data",
+  "name": "Astronomer Data Agents",
+  "repo": "astronomer/agents",
+  "stars": 468,
+  "sum": "สกิลจากทีม Astronomer สำหรับงาน data pipeline บน Apache Airflow",
+  "sum_en": "Skills from the Astronomer team for data pipeline work on Apache Airflow."
+ },
+ {
+  "id": "caveman",
+  "checked": "2026-12-15",
+  "cmd": "claude plugin marketplace add JuliusBrussee/caveman && claude plugin install caveman@caveman",
+  "ex": {
+   "ask": "ทำไมเว็บโหลดช้า",
+   "ask_en": "Why is the site slow?",
+   "do": [
+    "ตัดคำเกริ่นและคำซ้ำ",
+    "ตอบเฉพาะสาเหตุและวิธีแก้",
+    "ใช้โทเคนน้อยลง"
+   ],
+   "do_en": [
+    "Drops filler and repetition",
+    "Gives only the cause and fix",
+    "Uses fewer tokens"
+   ],
+   "k": "chat",
+   "out": "คำตอบไม่กี่บรรทัด อ่านจบเร็ว",
+   "out_en": "A few-line answer you read in seconds"
+  },
+  "group": "work",
+  "name": "Caveman",
+  "repo": "JuliusBrussee/caveman",
+  "stars": 126764,
+  "sum": "ให้ Claude ตอบสั้นลงมาก ประหยัดโทเคนและอ่านเร็วขึ้น",
+  "sum_en": "Makes Claude answer far more briefly, saving tokens and reading time."
+ },
+ {
+  "id": "claude-mem",
+  "checked": "2026-12-15",
+  "cmd": "/plugin marketplace add thedotmack/claude-mem\n/plugin install claude-mem",
+  "ex": {
+   "ask": "ทำงานเมื่อวานต่อเลย",
+   "ask_en": "Pick up yesterday's work",
+   "do": [
+    "ดึงบันทึกจาก session ก่อน",
+    "สรุปว่ายังค้างอะไร",
+    "ทำต่อโดยไม่ต้องเล่าใหม่"
+   ],
+   "do_en": [
+    "Loads notes from the last session",
+    "Summarises what's left",
+    "Continues without re-explaining"
+   ],
+   "k": "chat",
+   "out": "Claude รู้บริบทเดิม เริ่มงานได้ทันที",
+   "out_en": "Claude already has the context and starts right away"
+  },
+  "group": "work",
+  "name": "Claude Mem",
+  "repo": "thedotmack/claude-mem",
+  "stars": 122919,
+  "sum": "ให้ Claude จำงานข้ามแชทได้ บันทึกสิ่งที่ทำในแต่ละรอบไว้ใช้ครั้งต่อไป",
+  "sum_en": "Gives Claude memory across sessions by recording what it did for next time."
+ },
+ {
+  "id": "claude-seo",
+  "checked": "2026-12-15",
+  "cmd": "/plugin marketplace add AgriciDaniel/claude-seo\n/plugin install claude-seo@agricidaniel-claude-seo",
+  "ex": {
+   "ask": "ตรวจ SEO เว็บร้านเรา",
+   "ask_en": "Audit our shop website's SEO",
+   "do": [
+    "เช็กความเร็ว meta tag และ schema",
+    "หาหน้าที่มีปัญหา",
+    "จัดลำดับสิ่งที่ควรแก้ก่อน"
+   ],
+   "do_en": [
+    "Checks speed, meta tags and schema",
+    "Finds problem pages",
+    "Ranks what to fix first"
+   ],
+   "k": "chart",
+   "out": "รายงานคะแนน SEO พร้อมรายการที่ต้องแก้",
+   "out_en": "An SEO score report with a fix list"
+  },
+  "group": "write",
+  "name": "Claude SEO",
+  "repo": "AgriciDaniel/claude-seo",
+  "stars": 35842,
+  "sum": "ตรวจและแก้ SEO ของเว็บครบชุด มีสกิลย่อย 29 ตัว",
+  "sum_en": "Full website SEO audits and fixes, with 29 sub-skills."
+ },
+ {
+  "id": "dashboard-design",
+  "checked": "2026-12-15",
+  "cmd": "/plugin marketplace add abdiraimov-otabek/dashboard-design-skill\n/plugin install dashboard-design@dashboard-design-skill",
+  "ex": {
+   "ask": "ออกแบบหน้า dashboard ยอดขายรายสาขา",
+   "ask_en": "Design a sales-by-branch dashboard",
+   "do": [
+    "เลือก KPI หลัก 4 ตัววางไว้บนสุด",
+    "จัดกราฟแนวโน้มและอันดับสาขา",
+    "ใส่หน้าตอนกำลังโหลดและตอนไม่มีข้อมูล"
+   ],
+   "do_en": [
+    "Puts the 4 key KPIs at the top",
+    "Lays out a trend chart and a branch ranking",
+    "Adds loading and no-data states"
+   ],
+   "k": "chart",
+   "out": "dashboard ที่เห็นตัวเลขสำคัญในไม่กี่วินาที",
+   "out_en": "A dashboard where the key numbers read in seconds"
+  },
+  "group": "data",
+  "name": "Dashboard Design",
+  "repo": "abdiraimov-otabek/dashboard-design-skill",
+  "stars": 1476,
+  "sum": "สอน Claude ออกแบบหน้า dashboard ให้อ่านง่ายและตรงไปตรงมา: การ์ดตัวเลข กราฟ ตัวเลือกวันที่ ตารางจัดอันดับ",
+  "sum_en": "Teaches Claude clean, honest dashboard UI: KPI tiles, charts, date pickers and ranked lists."
+ },
+ {
+  "id": "data-engineering",
+  "checked": "2026-12-15",
+  "cmd": "/plugin marketplace add AltimateAI/data-engineering-skills\n/plugin install dbt-skills@data-engineering-skills",
+  "ex": {
+   "ask": "สร้าง dbt model ยอดขายรายวัน พร้อม test",
+   "ask_en": "Build a daily sales dbt model with tests",
+   "do": [
+    "เขียน SQL model จากตาราง staging",
+    "เพิ่ม test not_null และ unique",
+    "รัน dbt build แล้วสรุปผล"
+   ],
+   "do_en": [
+    "Writes the SQL model from staging tables",
+    "Adds not_null and unique tests",
+    "Runs dbt build and reports back"
+   ],
+   "k": "code",
+   "out": "model ใหม่ผ่าน test ครบ พร้อมคำอธิบายคอลัมน์",
+   "out_en": "A new model passing all tests, with column docs"
+  },
+  "group": "data",
+  "name": "Data Engineering Skills",
+  "repo": "AltimateAI/data-engineering-skills",
+  "stars": 138,
+  "sum": "สกิลสายวิศวกรข้อมูลสำหรับ dbt และ Snowflake ช่วยเขียนโมเดล ทดสอบ และแก้ query",
+  "sum_en": "Data engineering skills for dbt and Snowflake: write models, add tests and tune queries."
+ },
+ {
+  "id": "drawio",
+  "checked": "2026-12-15",
+  "cmd": "npx skills add Agents365-ai/drawio-skill -g",
+  "ex": {
+   "ask": "วาด ER diagram จาก SQL schema นี้",
+   "ask_en": "Draw an ER diagram from this SQL schema",
+   "do": [
+    "อ่านตารางและ foreign key",
+    "จัดวางกล่องและเส้นความสัมพันธ์",
+    "บันทึกเป็นไฟล์ .drawio"
+   ],
+   "do_en": [
+    "Reads tables and foreign keys",
+    "Lays out boxes and relationship lines",
+    "Saves a .drawio file"
+   ],
+   "k": "diagram",
+   "out": "ไฟล์ที่เปิดแก้ต่อใน draw.io ได้",
+   "out_en": "A file you can keep editing in draw.io"
+  },
+  "group": "design",
+  "name": "draw.io Skill",
+  "repo": "Agents365-ai/drawio-skill",
+  "stars": 11284,
+  "sum": "สร้างแผนภาพ draw.io จากคำพูด โค้ด SQL หรือ API spec เช่น ER diagram และผังระบบ",
+  "sum_en": "Builds draw.io diagrams from plain words, code, SQL or API specs, like ER diagrams and system maps."
+ },
+ {
+  "id": "ffmpeg",
+  "checked": "2026-12-15",
+  "cmd": "/plugin install ffmpeg-skill --marketplace kajisho5/ffmpeg-skill",
+  "ex": {
+   "ask": "ตัดช่วง 0:30–1:10 ใส่ซับ แล้วย่อไฟล์ให้ส่ง LINE ได้",
+   "ask_en": "Cut 0:30–1:10, burn in subtitles and shrink it for messaging",
+   "do": [
+    "ตัดคลิปตามเวลา",
+    "ฝังซับจากไฟล์ .srt",
+    "บีบอัดให้ไฟล์เล็กลง"
+   ],
+   "do_en": [
+    "Trims the clip to the time range",
+    "Burns in subtitles from the .srt",
+    "Compresses the file"
+   ],
+   "k": "video",
+   "out": "ไฟล์ใหม่พร้อมส่ง ภาพยังคมชัด",
+   "out_en": "A smaller file ready to send, still sharp"
+  },
+  "group": "video",
+  "name": "FFmpeg Skill",
+  "repo": "kajisho5/ffmpeg-skill",
+  "stars": 16726,
+  "sum": "ตัดต่อวิดีโอในเครื่องด้วย FFmpeg ผ่าน Claude: ตัด ต่อ ใส่ซับ แปลงไฟล์ ปรับเสียง",
+  "sum_en": "Local video editing with FFmpeg through Claude: trim, join, subtitle, convert and fix audio."
+ },
+ {
+  "id": "hallmark",
+  "checked": "2026-12-15",
+  "cmd": "npx skills add nutlope/hallmark -g",
+  "ex": {
+   "ask": "ปรับหน้าเว็บนี้ให้ไม่ดูเหมือน AI ทำ",
+   "ask_en": "Make this page stop looking AI-made",
+   "do": [
+    "หาจุดที่ดูเป็นแม่แบบ AI เช่น ไล่สีม่วง การ์ดซ้ำๆ",
+    "เลือกทิศทางดีไซน์ที่มีเอกลักษณ์",
+    "แก้โค้ดตามนั้น"
+   ],
+   "do_en": [
+    "Spots AI-template tells like purple gradients",
+    "Picks a distinct design direction",
+    "Rewrites the code to match"
+   ],
+   "k": "ui",
+   "out": "หน้าเว็บมีบุคลิกของแบรนด์ชัดขึ้น",
+   "out_en": "A page with a clear brand personality"
+  },
+  "group": "design",
+  "name": "Hallmark",
+  "repo": "Nutlope/hallmark",
+  "stars": 70307,
+  "sum": "กันงานดีไซน์หน้าตาแบบ AI ทำ ให้หน้าเว็บที่ Claude สร้างดูมีเอกลักษณ์",
+  "sum_en": "An anti-AI-slop design skill so pages Claude builds don't look machine-made."
+ },
+ {
+  "id": "herk-edit-kit",
+  "checked": "2026-12-15",
+  "cmd": "git clone https://github.com/nateherkai/herk-edit-kit.git",
+  "ex": {
+   "ask": "ตัดคลิปยาวนี้เป็น Shorts 3 คลิป ใส่ซับตัวใหญ่",
+   "ask_en": "Cut this long video into 3 Shorts with big captions",
+   "do": [
+    "หาช่วงที่น่าสนใจ 3 ช่วง",
+    "ครอปเป็นแนวตั้ง 9:16",
+    "ใส่ซับและทรานสิชัน"
+   ],
+   "do_en": [
+    "Finds 3 strong moments",
+    "Crops to vertical 9:16",
+    "Adds captions and transitions"
+   ],
+   "k": "video",
+   "out": "Shorts 3 คลิปพร้อมลง",
+   "out_en": "3 Shorts ready to post"
+  },
+  "group": "video",
+  "name": "Herk Edit Kit",
+  "repo": "nateherkai/herk-edit-kit",
+  "stars": 3589,
+  "sum": "ชุด 15 สกิลตัดต่อคลิป Reels และ YouTube Shorts ด้วย Claude Code",
+  "sum_en": "15 skills to edit Reels and YouTube Shorts with Claude Code."
+ },
+ {
+  "id": "humanizer",
+  "checked": "2026-12-15",
+  "cmd": "/plugin marketplace add blader/humanizer\n/plugin install humanizer@humanizer",
+  "ex": {
+   "ask": "เกลาโพสต์นี้ให้อ่านเป็นธรรมชาติ",
+   "ask_en": "Make this post sound natural",
+   "do": [
+    "หาคำและโครงประโยคที่ฟังเป็น AI",
+    "เขียนใหม่ให้กระชับ",
+    "คงความหมายเดิมไว้"
+   ],
+   "do_en": [
+    "Finds AI-sounding words and patterns",
+    "Rewrites it tighter",
+    "Keeps the meaning"
+   ],
+   "k": "text",
+   "out": "โพสต์ใหม่อ่านลื่น ไม่มีกลิ่น AI",
+   "out_en": "A post that reads smoothly, no AI tells"
+  },
+  "group": "write",
+  "name": "Humanizer",
+  "repo": "blader/humanizer",
+  "stars": 80725,
+  "sum": "เกลาข้อความให้ไม่ดูเป็นงานเขียนของ AI",
+  "sum_en": "Removes the signs of AI-generated writing from text."
+ },
+ {
+  "id": "karpathy",
+  "checked": "2026-12-15",
+  "cmd": "/plugin marketplace add forrestchang/andrej-karpathy-skills\n/plugin install andrej-karpathy-skills@karpathy-skills",
+  "ex": {
+   "ask": "แก้บั๊กหน้า login",
+   "ask_en": "Fix the login page bug",
+   "do": [
+    "ถามให้ชัดก่อน ไม่เดา",
+    "แก้เฉพาะจุดที่จำเป็น",
+    "ตรวจผลก่อนบอกว่าเสร็จ"
+   ],
+   "do_en": [
+    "Asks instead of guessing",
+    "Changes only what's needed",
+    "Verifies before saying done"
+   ],
+   "k": "code",
+   "out": "โค้ดเปลี่ยนน้อยลง แต่ตรงจุดกว่า",
+   "out_en": "Smaller, more precise code changes"
+  },
+  "group": "work",
+  "name": "Karpathy Guidelines",
+  "repo": "multica-ai/andrej-karpathy-skills",
+  "stars": 241189,
+  "sum": "ไฟล์ CLAUDE.md ไฟล์เดียวที่ช่วยให้ Claude Code เขียนโค้ดรอบคอบขึ้น อิงจากข้อสังเกตของ Andrej Karpathy",
+  "sum_en": "A single CLAUDE.md that makes Claude Code more careful, based on Andrej Karpathy's observations."
+ },
+ {
+  "id": "marketingskills",
+  "checked": "2026-12-15",
+  "cmd": "npx skills add coreyhaines31/marketingskills",
+  "ex": {
+   "ask": "เขียนหน้าขายคอร์สออนไลน์ให้คนสมัครมากขึ้น",
+   "ask_en": "Rewrite my course sales page to get more sign-ups",
+   "do": [
+    "ระบุลูกค้าเป้าหมายและปัญหาของเขา",
+    "เขียนพาดหัว จุดขาย และปุ่มชวนสมัคร",
+    "เสนอ 2 แบบให้ทดสอบ A/B"
+   ],
+   "do_en": [
+    "Defines the audience and their problem",
+    "Writes the headline, benefits and call to action",
+    "Offers 2 versions to A/B test"
+   ],
+   "k": "text",
+   "out": "ข้อความขาย 2 แบบพร้อมเหตุผล",
+   "out_en": "Two versions of the copy with reasoning"
+  },
+  "group": "write",
+  "name": "Marketing Skills",
+  "repo": "coreyhaines31/marketingskills",
+  "stars": 66324,
+  "sum": "ชุดสกิลการตลาด: เขียนคำโฆษณา SEO เพิ่มยอดแปลง วิเคราะห์ และ growth",
+  "sum_en": "Marketing skills: copywriting, SEO, conversion, analytics and growth."
+ },
+ {
+  "id": "motion-skills",
+  "checked": "2026-12-15",
+  "cmd": "/plugin marketplace add iart-ai/motion-skills\n/plugin install motion-skills@motion-skills",
+  "ex": {
+   "ask": "ทำ intro ชื่อช่อง ตัวอักษรเด้งเข้า ยาว 5 วินาที",
+   "ask_en": "Make a 5-second channel intro with bouncing type",
+   "do": [
+    "เลือกสไตล์ kinetic typography",
+    "ปรับสีและฟอนต์ตามแบรนด์",
+    "เรนเดอร์เป็นวิดีโอ"
+   ],
+   "do_en": [
+    "Picks a kinetic typography style",
+    "Matches brand colours and fonts",
+    "Renders the video"
+   ],
+   "k": "video",
+   "out": "intro 5 วิ ใช้ซ้ำได้ทุกคลิป",
+   "out_en": "A 5s intro to reuse on every video"
+  },
+  "group": "video",
+  "name": "Motion Skills",
+  "repo": "iart-ai/motion-skills",
+  "stars": 3108,
+  "sum": "56 สกิลทำโมชันกราฟิกและแอนิเมชัน เช่น ตัวหนังสือเคลื่อนไหว คลิปเปิดตัวสินค้า",
+  "sum_en": "56 skills for motion graphics and animation, such as kinetic type and launch videos."
+ },
+ {
+  "id": "power-bi",
+  "checked": "2026-12-15",
+  "cmd": "claude plugin marketplace add data-goblin/power-bi-agentic-development\nclaude plugin install goblin-mode@power-bi-agentic-development",
+  "ex": {
+   "ask": "เพิ่ม measure ยอดขายเทียบปีก่อน (YoY %) ในโมเดล Power BI",
+   "ask_en": "Add a year-over-year sales % measure to my Power BI model",
+   "do": [
+    "อ่านตารางและความสัมพันธ์ในโมเดล",
+    "เขียน DAX measure Sales YoY %",
+    "เทียบผลกับข้อมูลตัวอย่างว่าถูกต้อง"
+   ],
+   "do_en": [
+    "Reads the model's tables and relationships",
+    "Writes a Sales YoY % DAX measure",
+    "Checks the result against sample data"
+   ],
+   "k": "chart",
+   "out": "measure ใหม่ใช้ในรายงานได้เลย พร้อมคำอธิบายสูตร",
+   "out_en": "A new measure ready for reports, with the formula explained"
+  },
+  "group": "data",
+  "name": "Power BI Agentic Development",
+  "repo": "data-goblin/power-bi-agentic-development",
+  "stars": 1130,
+  "sum": "ชุดสกิล Power BI ให้ Claude ช่วยทำ semantic model, DAX และรายงาน ใช้คู่กับ Tabular Editor และ Power BI Desktop ได้",
+  "sum_en": "Power BI skills: Claude helps with semantic models, DAX and reports, alongside Tabular Editor and Power BI Desktop."
+ },
+ {
+  "id": "scientific",
+  "checked": "2026-12-15",
+  "cmd": "npx skills add K-Dense-AI/scientific-agent-skills",
+  "ex": {
+   "ask": "จากไฟล์นี้ ยาสูตร A ลดความดันได้ดีกว่าสูตร B ไหม",
+   "ask_en": "From this file, does drug A lower blood pressure more than drug B?",
+   "do": [
+    "ตรวจข้อมูลและเลือกสถิติที่เหมาะ",
+    "รัน t-test และคำนวณ effect size",
+    "ทำกราฟเทียบสองกลุ่ม"
+   ],
+   "do_en": [
+    "Checks the data and picks a suitable test",
+    "Runs a t-test and effect size",
+    "Charts the two groups side by side"
+   ],
+   "k": "chart",
+   "out": "รายงานสั้นพร้อมค่า p กราฟ และข้อจำกัดของข้อมูล",
+   "out_en": "A short report with p-value, chart and caveats"
+  },
+  "group": "data",
+  "name": "Scientific Agent Skills",
+  "repo": "K-Dense-AI/scientific-agent-skills",
+  "stars": 60553,
+  "sum": "คลังสกิลงานวิทยาศาสตร์และวิเคราะห์ข้อมูล เช่น สถิติ ชีวสารสนเทศ เคมี ให้ Claude ทำงานแบบนักวิจัย",
+  "sum_en": "A large library of science and data-analysis skills (statistics, bioinformatics, chemistry) that make Claude work like a researcher."
+ },
+ {
+  "id": "stickman",
+  "checked": "2026-12-15",
+  "cmd": "Help me install this skill:\nhttps://github.com/doorlessai/stickman-video-director",
+  "ex": {
+   "ask": "ทำคลิปคนก้านเล่าเรื่องดอกเบี้ยทบต้น 60 วินาที",
+   "ask_en": "Make a 60-second stickman video on compound interest",
+   "do": [
+    "เขียนสคริปต์ให้คุณอนุมัติก่อน",
+    "สร้างเสียงพากย์และซับ",
+    "วาดแอนิเมชันคนก้านตามบท"
+   ],
+   "do_en": [
+    "Writes a script for your approval",
+    "Creates the voiceover and captions",
+    "Animates the stickman scenes"
+   ],
+   "k": "video",
+   "out": "คลิปแนวตั้งพร้อมลง YouTube Shorts",
+   "out_en": "A vertical video ready for YouTube Shorts"
+  },
+  "group": "video",
+  "name": "Stickman Video Director",
+  "repo": "doorlessai/stickman-video-director",
+  "stars": 11763,
+  "sum": "เปลี่ยนสคริปต์เป็นคลิปแอนิเมชันคนก้างพร้อมเสียงพากย์และซับ เหมาะกับช่อง YouTube ไม่เปิดหน้า",
+  "sum_en": "Turns a script into a stickman animation with voiceover and captions, for faceless YouTube channels."
+ },
+ {
+  "id": "ui-ux-pro-max",
+  "checked": "2026-12-15",
+  "cmd": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill\n/plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
+  "ex": {
+   "ask": "ทำหน้า landing ให้ร้านกาแฟ",
+   "ask_en": "Build a landing page for a coffee shop",
+   "do": [
+    "เลือกสไตล์ สี และฟอนต์ให้เข้ากับร้าน",
+    "จัดเลย์เอาต์ ส่วนหัว เมนู รีวิว",
+    "เขียนโค้ดหน้าเว็บ"
+   ],
+   "do_en": [
+    "Picks a style, colours and fonts for the shop",
+    "Lays out hero, menu and reviews",
+    "Writes the page code"
+   ],
+   "k": "ui",
+   "out": "หน้าเว็บดูโปร ใช้ได้ทั้งมือถือและคอม",
+   "out_en": "A polished page that works on phone and desktop"
+  },
+  "group": "design",
+  "name": "UI/UX Pro Max",
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "stars": 163750,
+  "sum": "ให้ Claude มีความรู้ด้านดีไซน์ เลือกสไตล์ สี ฟอนต์ และเลย์เอาต์ให้เว็บและแอปดูเป็นงานมืออาชีพ",
+  "sum_en": "Design knowledge for Claude: picks styles, colours, fonts and layouts so web and app UI looks professional."
+ },
+ {
+  "id": "unslop",
+  "checked": "2026-12-15",
+  "cmd": "claude plugin marketplace add heydamir/unslop\nclaude plugin install unslop@heydamir",
+  "ex": {
+   "ask": "หน้า dashboard นี้ดูจืด ช่วยทำให้ดูตั้งใจออกแบบ",
+   "ask_en": "This dashboard looks bland, make it feel designed",
+   "do": [
+    "ตรวจระยะห่าง ตัวอักษร และสี",
+    "จัดลำดับความสำคัญของข้อมูลใหม่",
+    "แก้ CSS และคอมโพเนนต์"
+   ],
+   "do_en": [
+    "Reviews spacing, type and colour",
+    "Reorders what matters most",
+    "Edits the CSS and components"
+   ],
+   "k": "ui",
+   "out": "หน้าเดิม ฟังก์ชันเดิม แต่ดูออกแบบมาจริง",
+   "out_en": "Same page and features, now clearly designed"
+  },
+  "group": "design",
+  "name": "Unslop",
+  "repo": "heydamir/unslop",
+  "stars": 30201,
+  "sum": "เอาหน้าเว็บที่ดูเป็น AI มาปรับให้ดูเหมือนดีไซเนอร์ออกแบบ",
+  "sum_en": "Turns AI-looking UI into an interface that feels designed."
+ },
+ {
+  "id": "video-shotcraft",
+  "checked": "2026-12-15",
+  "cmd": "npx skills add Vincentwei1021/video-shotcraft",
+  "ex": {
+   "ask": "ทำคลิปโปรโมตหูฟังรุ่นใหม่ยาว 15 วินาที",
+   "ask_en": "Make a 15-second promo for our new headphones",
+   "do": [
+    "เลือกสูตรช็อตจากคลัง เช่น ซูมสินค้า หมุนรอบตัว",
+    "เขียนแต่ละฉากเป็นโค้ด Remotion",
+    "เรนเดอร์เป็น MP4"
+   ],
+   "do_en": [
+    "Picks shot recipes like a product zoom and orbit",
+    "Builds each scene in Remotion code",
+    "Renders an MP4"
+   ],
+   "k": "video",
+   "out": "คลิป 15 วิ แก้ข้อความหรือสีแล้วเรนเดอร์ใหม่ได้",
+   "out_en": "A 15s clip you can re-render after changing text or colour"
+  },
+  "group": "video",
+  "name": "Video Shotcraft",
+  "repo": "Vincentwei1021/video-shotcraft",
+  "stars": 27082,
+  "sum": "ทำคลิปโปรโมตสินค้าแบบภาพยนตร์ด้วย Remotion มีสูตรช็อตให้เลือกกว่า 100 แบบ แก้ไขต่อได้เพราะเป็นโค้ด",
+  "sum_en": "Cinematic, editable product promo videos with Remotion, with over 100 shot recipes."
+ }
+]

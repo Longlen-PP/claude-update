@@ -1,0 +1,557 @@
+[
+ {
+  "id": "2026-11-02-threads",
+  "cat": "feature",
+  "date": "2026-11-02",
+  "ex": {
+   "ask": "สร้าง thread แล้วส่งข้อความต่อโดยอ้าง thread id",
+   "ask_en": "Create a thread, then send the next message with its thread id",
+   "do": [
+    "เซิร์ฟเวอร์เก็บประวัติแชทให้",
+    "แอปส่งแค่ข้อความใหม่",
+    "Claude ตอบต่อจากบริบทเดิม"
+   ],
+   "do_en": [
+    "The server keeps the chat history",
+    "Your app sends only the new message",
+    "Claude replies with full context"
+   ],
+   "k": "code",
+   "out": "request เล็กลง โค้ดฝั่งแอปง่ายขึ้น",
+   "out_en": "Smaller requests and simpler app code"
+  },
+  "prod": "api",
+  "sum": "นักพัฒนาไม่ต้องส่งประวัติแชททั้งหมดซ้ำทุกครั้งที่เรียก API",
+  "sum_en": "Developers no longer have to resend the full chat history on every API call.",
+  "title": "Message threads (เบต้า) เก็บบทสนทนาไว้ฝั่งเซิร์ฟเวอร์",
+  "title_en": "Message threads (beta) keep conversations on the server",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "id": "2026-11-09-fable-mythos-52",
+  "cat": "news",
+  "date": "2026-11-09",
+  "prod": "api",
+  "sum": "Mythos 5.2 จำกัดเฉพาะองค์กรที่ผ่านการยืนยัน ส่วน Fable 5.2 มี fast mode ผ่าน speed: \"fast\"",
+  "sum_en": "Mythos 5.2 is limited to verified organisations. Fable 5.2 gets a fast mode via speed: \"fast\".",
+  "title": "เปิดตัว Claude Fable 5.2 และ Mythos 5.2",
+  "title_en": "Claude Fable 5.2 and Mythos 5.2 launch",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "id": "2026-11-12-code-mode",
+  "cat": "feature",
+  "date": "2026-11-12",
+  "ex": {
+   "ask": "ดึงข้อมูลลูกค้า 50 รายแล้วสรุปยอดซื้อ",
+   "ask_en": "Fetch 50 customers and summarise their purchases",
+   "do": [
+    "Claude เขียน JavaScript ที่เรียกเครื่องมือหลายครั้ง",
+    "รันโค้ดรวดเดียว",
+    "ส่งเฉพาะผลสรุปกลับมา"
+   ],
+   "do_en": [
+    "Claude writes JavaScript that calls tools many times",
+    "Runs it in one go",
+    "Returns only the summary"
+   ],
+   "k": "code",
+   "out": "เร็วขึ้น ใช้โทเคนน้อยกว่าเรียกทีละครั้ง",
+   "out_en": "Faster, with fewer tokens than one call at a time"
+  },
+  "prod": "code",
+  "sum": "แทนที่จะเรียกเครื่องมือทีละครั้ง Claude เขียนโค้ดที่เรียกหลายเครื่องมือรวดเดียว ต้องเปิดใช้เอง (ข้อมูลจากแหล่งรอง)",
+  "sum_en": "Instead of calling tools one at a time, Claude writes code that calls several at once. Opt-in. (Secondary source)",
+  "title": "Code Mode (ทดลอง): Claude เขียน JavaScript เรียกเครื่องมือเอง",
+  "title_en": "Code Mode (experimental): Claude writes JavaScript to call tools",
+  "url": "https://aigrowhub.com/articles/claude-code-november-2026"
+ },
+ {
+  "id": "2026-11-23-opus45-deprecated",
+  "cat": "news",
+  "date": "2026-11-23",
+  "prod": "api",
+  "sum": "ประกาศเลิกใช้แล้ว เตรียมย้ายไปโมเดลรุ่นใหม่ก่อนวันดังกล่าว",
+  "sum_en": "Deprecation announced. Move to a newer model before that date.",
+  "title": "Opus 4.5 จะปลดระวาง 22 ม.ค. 2027",
+  "title_en": "Opus 4.5 retires on 22 Jan 2027",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "id": "2026-11-24-mcp-skills",
+  "cat": "skill",
+  "date": "2026-11-24",
+  "ex": {
+   "ask": "พิมพ์ / แล้วเลือกสกิลจากเซิร์ฟเวอร์ MCP",
+   "ask_en": "Type / and pick a skill from an MCP server",
+   "do": [
+    "Claude Code โหลดสกิลจากเซิร์ฟเวอร์ที่เชื่อมไว้",
+    "แสดงในเมนูพร้อมชื่อเซิร์ฟเวอร์",
+    "ปิดสกิลที่ไม่ไว้ใจด้วยกฎ deny"
+   ],
+   "do_en": [
+    "Claude Code loads skills from connected servers",
+    "Lists them with the server name",
+    "Blocks untrusted ones with a deny rule"
+   ],
+   "k": "chat",
+   "out": "ได้สกิลใหม่โดยไม่ต้องติดตั้งเอง",
+   "out_en": "New skills without installing them yourself"
+  },
+  "prod": "code",
+  "sum": "สกิลจากเซิร์ฟเวอร์จะขึ้นในเมนู / พร้อมชื่อเซิร์ฟเวอร์นำหน้า ปิดสกิลของเซิร์ฟเวอร์ที่ไม่ไว้ใจได้ด้วยกฎ deny (ข้อมูลจากแหล่งรอง ยังไม่ได้เทียบหน้าทางการ)",
+  "sum_en": "Server skills appear in the / menu prefixed with the server name. Block skills from servers you don't trust with a deny rule. (Secondary source, not yet checked against official docs)",
+  "title": "MCP server ส่งสกิลเข้า Claude Code ได้ (เบต้า)",
+  "title_en": "MCP servers can ship skills to Claude Code (beta)",
+  "url": "https://www.builder.io/blog/claude-code-updates"
+ },
+ {
+  "id": "2026-11-30-sonnet45-retired",
+  "cat": "news",
+  "date": "2026-11-30",
+  "prod": "api",
+  "sum": "ใครยังเรียกโมเดลนี้ในโค้ดต้องย้ายไปรุ่นใหม่ และ fast mode ของ Opus 4.8 ถูกถอดออก",
+  "sum_en": "Code still calling this model must move to a newer one. Opus 4.8 fast mode was also removed.",
+  "title": "Sonnet 4.5 ปลดระวางจาก Claude API แล้ว",
+  "title_en": "Sonnet 4.5 retired from the Claude API",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "id": "2026-12-03-cc-repo-skills",
+  "cat": "skill",
+  "date": "2026-12-03",
+  "ex": {
+   "ask": "เปิด cloud session บนรีโปที่มี .claude/skills",
+   "ask_en": "Open a cloud session on a repo that has .claude/skills",
+   "do": [
+    "session โหลดสกิลในรีโปเอง",
+    "ทั้งทีมใช้สกิลชุดเดียวกัน",
+    "ไม่ต้องตั้งค่าทุกเครื่อง"
+   ],
+   "do_en": [
+    "The session loads the repo's skills",
+    "The whole team shares one skill set",
+    "No per-machine setup"
+   ],
+   "k": "code",
+   "out": "ทุกคนในทีมได้สกิลเหมือนกันทันที",
+   "out_en": "Everyone gets the same skills right away"
+  },
+  "prod": "code",
+  "sum": "Claude Code 2.1.335 เพิ่ม /claude-api harness-audit และปรับ prompt-audit ให้ดีขึ้น",
+  "sum_en": "Claude Code 2.1.335 adds /claude-api harness-audit and improves prompt-audit.",
+  "title": "Cloud session โหลดสกิลจาก .claude/skills ในรีโปได้",
+  "title_en": "Cloud sessions load skills from the repo's .claude/skills",
+  "url": "https://code.claude.com/docs/en/changelog"
+ },
+ {
+  "id": "2026-12-03-terraform",
+  "cat": "skill",
+  "date": "2026-12-03",
+  "ex": {
+   "ask": "เพิ่มสกิลให้ agent ในไฟล์ Terraform แล้ว apply",
+   "ask_en": "Add a skill to an agent in Terraform and apply",
+   "do": [
+    "เขียน agent และสกิลเป็นโค้ด",
+    "terraform plan ดูว่าจะเปลี่ยนอะไร",
+    "apply แล้วเก็บประวัติใน git"
+   ],
+   "do_en": [
+    "Defines the agent and skills as code",
+    "terraform plan shows the changes",
+    "Apply, with history kept in git"
+   ],
+   "k": "code",
+   "out": "ตั้งค่า agent ซ้ำได้ ตรวจย้อนหลังได้",
+   "out_en": "Repeatable, auditable agent setup"
+  },
+  "prod": "api",
+  "sum": "ทีมที่ใช้ Terraform ตั้งค่า Managed Agents รวมถึงสกิลเป็นโค้ดได้",
+  "sum_en": "Teams using Terraform can configure Managed Agents, skills included, as code.",
+  "title": "Terraform provider (เบต้า) จัดการสกิลของ Managed Agents ได้",
+  "title_en": "Terraform provider (beta) manages Managed Agents skills",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "id": "2026-12-04-cc-bg-skills",
+  "cat": "skill",
+  "cmd": "/plugin install <git address>",
+  "date": "2026-12-04",
+  "ex": {
+   "ask": "/plugin install <git address>",
+   "ask_en": "/plugin install <git address>",
+   "do": [
+    "ติดตั้งปลั๊กอินจาก repo",
+    "สกิลที่ใช้เวลานาน กด Run in background",
+    "คุยเรื่องอื่นต่อระหว่างรอ"
+   ],
+   "do_en": [
+    "Installs a plugin from a repo",
+    "Press Run in background on a long skill",
+    "Keep chatting while it runs"
+   ],
+   "k": "code",
+   "out": "ไม่ต้องนั่งรอสกิลทำงานจนเสร็จ",
+   "out_en": "No more waiting for a skill to finish"
+  },
+  "prod": "code",
+  "sum": "Claude Code 2.1.337: สกิลที่กำลังรันกด Run in background ได้ ใส่ background: false ใน frontmatter ถ้าอยากให้อยู่ในแชท และเพิ่ม /plugin install <git address>",
+  "sum_en": "Claude Code 2.1.337: press Run in background on a running skill, set background: false in frontmatter to keep it in chat, and new /plugin install <git address>.",
+  "tip": "ตอนสกิลกำลังรัน กด Run in background เพื่อคุยเรื่องอื่นต่อได้ ส่วนปลั๊กอินจาก git ใส่ลิงก์ repo แทน <git address>",
+  "tip_en": "While a skill runs, press Run in background to keep chatting. For a plugin from git, replace <git address> with the repo link.",
+  "title": "สกิลรันเบื้องหลังได้ และติดตั้งปลั๊กอินจาก git ได้",
+  "title_en": "Skills can run in the background, and plugins install from git",
+  "url": "https://code.claude.com/docs/en/changelog"
+ },
+ {
+  "id": "2026-12-08-claude-tag",
+  "cat": "news",
+  "date": "2026-12-08",
+  "prod": "app",
+  "sum": "เรียก Claude ใน Slack ได้สำหรับแพ็กเกจ Team และ Enterprise",
+  "sum_en": "Call Claude inside Slack on Team and Enterprise plans.",
+  "title": "Claude Tag ใน Slack ใช้งานได้ทั่วไปแล้ว",
+  "title_en": "Claude Tag in Slack is generally available",
+  "url": "https://claude.com/changelog"
+ },
+ {
+  "id": "2026-12-09-async-tools",
+  "cat": "feature",
+  "date": "2026-12-09",
+  "ex": {
+   "ask": "เรียกเครื่องมือสร้างรายงานที่ใช้เวลา 2 นาที",
+   "ask_en": "Call a report tool that takes 2 minutes",
+   "do": [
+    "เครื่องมือตอบ status: running ทันที",
+    "Claude ทำงานอื่นต่อ",
+    "ผลส่งตามมาทีหลัง"
+   ],
+   "do_en": [
+    "The tool replies status: running at once",
+    "Claude keeps working",
+    "The result arrives later"
+   ],
+   "k": "code",
+   "out": "แชทไม่ค้างรองานนาน",
+   "out_en": "The chat never stalls on long jobs"
+  },
+  "prod": "api",
+  "sum": "เครื่องมือที่ใช้เวลานานตอบกลับว่ากำลังทำงานอยู่ (status: running) แล้วส่งผลตามมาทีหลังได้",
+  "sum_en": "Long-running tools can reply status: running and send their result later.",
+  "title": "Async tools บน Messages API",
+  "title_en": "Async tools on the Messages API",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "id": "2026-12-09-explore",
+  "cat": "feature",
+  "date": "2026-12-09",
+  "ex": {
+   "ask": "เปิดหน้า Explore แล้วค้น dashboard ยอดขาย",
+   "ask_en": "Open Explore and search for a sales dashboard",
+   "do": [
+    "ค้น artifact ที่เพื่อนร่วมงานทำไว้",
+    "เปิดดูหน้าตา",
+    "เอามาสร้างต่อเป็นของเรา"
+   ],
+   "do_en": [
+    "Search artifacts your colleagues made",
+    "Preview one",
+    "Build on it as your own"
+   ],
+   "k": "ui",
+   "out": "ไม่ต้องเริ่มจากศูนย์",
+   "out_en": "No starting from scratch"
+  },
+  "prod": "app",
+  "sum": "บนเว็บและแอป Desktop ค้นหาหน้า artifact ที่คนในองค์กรทำไว้ แล้วเอามาสร้างต่อได้",
+  "sum_en": "On web and Desktop, search artifacts made by people in your organisation and build on them.",
+  "title": "หน้า Explore (เบต้า) หา artifact ของเพื่อนร่วมงานมาต่อยอด",
+  "title_en": "Explore page (beta): find colleagues' artifacts to build on",
+  "url": "https://claude.com/changelog"
+ },
+ {
+  "id": "2026-12-10-artifact-invite",
+  "cat": "feature",
+  "date": "2026-12-10",
+  "ex": {
+   "ask": "กดลิงก์คำเชิญที่เพื่อนส่งมา",
+   "ask_en": "Tap the invite link a friend sent",
+   "do": [
+    "ล็อกอินด้วยบัญชี Claude เดิม",
+    "กดรับคำเชิญ",
+    "เปิดดูหน้า artifact"
+   ],
+   "do_en": [
+    "Sign in with your existing Claude account",
+    "Accept the invite",
+    "Open the artifact"
+   ],
+   "k": "chat",
+   "out": "ไม่ต้องสมัครบัญชีใหม่",
+   "out_en": "No new account needed"
+  },
+  "prod": "app",
+  "sum": "คนที่ถูกเชิญให้ดูหน้า artifact ใช้บัญชี Claude เดิมของตัวเองกดรับได้เลย",
+  "sum_en": "People invited to view an artifact can accept with the Claude account they already have.",
+  "title": "รับคำเชิญเข้าดู artifact ด้วยบัญชี Claude ที่มีอยู่แล้วได้",
+  "title_en": "Accept artifact invites with your existing Claude account",
+  "url": "https://claude.com/changelog"
+ },
+ {
+  "id": "2026-12-10-cc-changelog",
+  "cat": "feature",
+  "cmd": "/changelog",
+  "date": "2026-12-10",
+  "ex": {
+   "ask": "/changelog",
+   "ask_en": "/changelog",
+   "do": [
+    "Claude Code แสดงรายการของใหม่",
+    "เปิด /workflows แล้วกด p เพื่อรันงานที่ค้างต่อ"
+   ],
+   "do_en": [
+    "Claude Code lists what's new",
+    "Open /workflows and press p to resume a stopped run"
+   ],
+   "k": "code",
+   "out": "รู้ฟีเจอร์ใหม่โดยไม่ต้องเปิดเว็บ",
+   "out_en": "See new features without opening a browser"
+  },
+  "prod": "code",
+  "sum": "เวอร์ชัน 2.1.345 ยังเพิ่มการกลับไปรัน workflow ที่ล้มหรือหยุดไว้ต่อ โดยกด p ในหน้า /workflows",
+  "sum_en": "Version 2.1.345 also lets you resume a failed or paused workflow by pressing p on the /workflows screen.",
+  "tip": "พิมพ์ /changelog ใน Claude Code เพื่อดูของใหม่",
+  "tip_en": "Type /changelog in Claude Code to see what's new.",
+  "title": "Claude Code: /release-notes เปลี่ยนชื่อเป็น /changelog",
+  "title_en": "Claude Code: /release-notes is now /changelog",
+  "url": "https://code.claude.com/docs/en/changelog"
+ },
+ {
+  "id": "2026-12-10-duet",
+  "cat": "feature",
+  "date": "2026-12-10",
+  "prod": "app",
+  "sum": "ออกจาก research preview สำหรับแพ็กเกจ Pro, Max, Ultra และ Team",
+  "sum_en": "Now generally available on Pro, Max, Ultra and Team plans.",
+  "title": "Claude Duet เปิดใช้จริงแล้ว ไม่ใช่รุ่นทดลอง",
+  "title_en": "Claude Duet is out of preview",
+  "url": "https://claude.com/changelog"
+ },
+ {
+  "id": "2026-12-11-cc-2-1-346",
+  "cat": "skill",
+  "date": "2026-12-11",
+  "ex": {
+   "ask": "สร้างสกิลใหม่แล้วเรียกใช้ใน session เดิม",
+   "ask_en": "Create a skill and use it in the same session",
+   "do": [
+    "เขียน SKILL.md",
+    "เรียกใช้ได้เลย ไม่ขึ้น Unknown skill"
+   ],
+   "do_en": [
+    "Write SKILL.md",
+    "Use it right away, no Unknown skill error"
+   ],
+   "k": "code",
+   "out": "ไม่ต้องเปิด session ใหม่",
+   "out_en": "No need to start a new session"
+  },
+  "prod": "code",
+  "sum": "สกิลที่สร้างใน session เดียวกันเรียกใช้ได้ทันที และสกิลแบบ context: fork ไม่รายงานว่าสำเร็จผิดๆ อีกแล้ว",
+  "sum_en": "Skills created in a session work right away, and context: fork skills no longer falsely report success.",
+  "title": "Claude Code 2.1.346 แก้บั๊ก \"Unknown skill\" ของสกิลที่เพิ่งสร้าง",
+  "title_en": "Claude Code 2.1.346 fixes \"Unknown skill\" for new skills",
+  "url": "https://code.claude.com/docs/en/changelog"
+ },
+ {
+  "id": "2026-12-11-dispatch-retired",
+  "cat": "news",
+  "date": "2026-12-11",
+  "prod": "app",
+  "sum": "ใครเคยใช้ Dispatch ให้บันทึกข้อมูลเก็บไว้จากแอป Desktop ภายในเวลาที่กำหนด",
+  "sum_en": "If you used Dispatch, save your data from the Desktop app before the deadline.",
+  "title": "Dispatch ใน Claude Cowork ปลดระวางแล้ว",
+  "title_en": "Dispatch in Claude Cowork is retired",
+  "url": "https://claude.com/changelog"
+ },
+ {
+  "id": "2026-12-11-m365-full-files",
+  "cat": "feature",
+  "date": "2026-12-11",
+  "prod": "app",
+  "src": "official",
+  "sum": "Claude ขอดึงไฟล์ฉบับเต็มจาก Microsoft 365 ได้ ไม่ใช่แค่ข้อความในไฟล์ (เปิดใช้ทั่วไปแล้ว)",
+  "sum_en": "Claude can request the full file from Microsoft 365, not just its text (now generally available).",
+  "title": "Claude ขอไฟล์ Microsoft 365 แบบเต็มได้",
+  "title_en": "Request full Microsoft 365 files",
+  "url": "https://claude.com/changelog"
+ },
+ {
+  "id": "2026-12-13-vscode-build",
+  "cat": "feature",
+  "date": "2026-12-13",
+  "ex": {
+   "ask": "ทำไม build ไม่ผ่าน",
+   "ask_en": "Why did the build fail?",
+   "do": [
+    "อ่านผล build ที่ล้มใน VS Code",
+    "ชี้บรรทัดที่เป็นสาเหตุ",
+    "เสนอวิธีแก้"
+   ],
+   "do_en": [
+    "Reads the failed build output in VS Code",
+    "Points to the line at fault",
+    "Suggests a fix"
+   ],
+   "k": "code",
+   "out": "รู้สาเหตุโดยไม่ต้องก๊อป terminal",
+   "out_en": "The cause, without pasting the terminal"
+  },
+  "prod": "code",
+  "sum": "Claude อ่านผล build ที่ล้มเหลวใน VS Code เองได้ ถามสั้นๆ ว่าพังเพราะอะไรก็พอ",
+  "sum_en": "Claude reads failed build output in VS Code by itself. Just ask what broke.",
+  "tip": "เปิด Claude ใน VS Code หลัง build พัง แล้วถามว่า \"ทำไม build ไม่ผ่าน\"",
+  "tip_en": "Open Claude in VS Code after a failed build and ask \"why did the build fail?\"",
+  "title": "ถามได้เลยว่าทำไม build ใน VS Code พัง ไม่ต้องก๊อป terminal มาวาง",
+  "title_en": "Ask why your VS Code build failed — no need to paste the terminal",
+  "url": "https://claude.com/changelog"
+ },
+ {
+  "id": "2026-12-14-auto-router",
+  "cat": "feature",
+  "date": "2026-12-14",
+  "ex": {
+   "ask": "เลือกโมเดล Auto แล้วถามได้เลย",
+   "ask_en": "Pick Auto as the model and just ask",
+   "do": [
+    "ดูว่าคำถามยากแค่ไหน",
+    "เลือกโมเดลและระดับการคิดให้",
+    "ตอบคำถาม"
+   ],
+   "do_en": [
+    "Judges how hard the question is",
+    "Picks the model and thinking level",
+    "Answers"
+   ],
+   "k": "chat",
+   "out": "คำถามง่ายตอบเร็ว คำถามยากคิดลึก",
+   "out_en": "Easy questions answered fast, hard ones thought through"
+  },
+  "prod": "app",
+  "sum": "ตัวเลือกโมเดลอัตโนมัติ (เบต้า) เลือกโมเดลและ effort ให้ทุกแชทใหม่ ตอนนี้เปิดให้แอดมิน Enterprise ที่มีสิทธิ์ก่อน",
+  "sum_en": "An automatic model picker (beta) sets the model and effort for every new chat. Available first to eligible Enterprise admins.",
+  "title": "Auto: ให้ Claude เลือกโมเดลและระดับการคิดเองในแต่ละแชท",
+  "title_en": "Auto: Claude picks the model and thinking level per chat",
+  "url": "https://claude.com/changelog"
+ },
+ {
+  "id": "2026-12-14-cc-2-1-347",
+  "cat": "skill",
+  "cmd": "/eval-builder",
+  "date": "2026-12-14",
+  "prod": "code",
+  "src": "official",
+  "sum": "/eval-builder (เบต้า แพ็กเกจเสียเงิน) ใช้ทดสอบ /code-review กับ pull request เก่า ส่วน /desktop เปิดแอป Desktop สำหรับคนที่ล็อกอินด้วย API key หรือบัญชี Console และ Claude Code จะไม่ยอมลบโฟลเดอร์ home หรือทั้งดิสก์ด้วย rm",
+  "sum_en": "/eval-builder (beta, paid plans) tests /code-review against past pull requests. /desktop opens the Desktop app for API-key or Console users, and Claude Code now refuses rm on the home folder or whole disk.",
+  "tip": "พิมพ์ /eval-builder ใน Claude Code เพื่อทดสอบ /code-review กับ PR เก่า",
+  "tip_en": "Type /eval-builder in Claude Code to test /code-review on past PRs.",
+  "title": "Claude Code 2.1.347 เพิ่ม /eval-builder และ /desktop",
+  "title_en": "Claude Code 2.1.347 adds /eval-builder and /desktop",
+  "url": "https://code.claude.com/docs/en/changelog"
+ },
+ {
+  "id": "2026-12-14-claude-design-built-in",
+  "cat": "news",
+  "date": "2026-12-14",
+  "prod": "app",
+  "src": "official",
+  "sum": "Claude Design ใช้ได้ในแอป Claude โดยตรง ส่วนเว็บแยก claude.ai/design ปิดไปเมื่อ 14 ธ.ค. 2026",
+  "sum_en": "Claude Design now lives inside Claude itself. The separate claude.ai/design site closed on 14 Dec 2026.",
+  "title": "Claude Design รวมเข้ามาอยู่ใน Claude แล้ว",
+  "title_en": "Claude Design is now built into Claude",
+  "url": "https://claude.com/changelog/claude-design-built-into-claude"
+ },
+ {
+  "id": "2026-12-14-free-artifacts-charts",
+  "cat": "feature",
+  "date": "2026-12-14",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "sum": "โพสต์แนะนำให้ผู้ใช้ฟรีเริ่มจากกราฟง่ายๆ ใน Artifacts แล้วเปลี่ยนข้อมูลเพื่อใช้แบบเดิมซ้ำ ช่วยประหยัดเวลาและโควตา",
+  "sum_en": "The post suggests free users start with simple charts in Artifacts, then swap in new data to reuse the same design, saving time and quota.",
+  "tip": "ขอให้ Claude ทำกราฟจากข้อมูลของคุณเป็น Artifact แล้วใช้ซ้ำโดยเปลี่ยนแค่ตัวเลข",
+  "tip_en": "Ask Claude to turn your data into a chart Artifact, then reuse it by changing only the numbers.",
+  "title": "แพ็กเกจฟรีก็สร้างกราฟและอินโฟกราฟิกเคลื่อนไหวด้วย Artifacts ได้",
+  "title_en": "Free plan can make charts and animated infographics with Artifacts",
+  "url": "https://www.facebook.com/profile.php?id=61567201152137"
+ },
+ {
+  "id": "2026-12-14-home-screen-widget",
+  "cat": "feature",
+  "date": "2026-12-14",
+  "prod": "app",
+  "src": "official",
+  "sum": "บนแอป iPhone, iPad และ Android สำหรับ Pro, Max และ Ultra ขอให้ Claude ทำ widget ไว้บนหน้าจอโฮมได้",
+  "sum_en": "On the iPhone, iPad and Android apps, Pro, Max and Ultra users can ask Claude to make a Home Screen widget.",
+  "tip": "เปิดแอป Claude บนมือถือ แล้วพิมพ์ขอให้ Claude ทำ widget หน้าจอโฮมให้",
+  "tip_en": "Open the Claude mobile app and ask Claude to make you a Home Screen widget.",
+  "title": "ขอให้ Claude สร้าง widget หน้าจอโฮมได้ (เบต้า)",
+  "title_en": "Ask Claude for a Home Screen widget (beta)",
+  "url": "https://claude.com/changelog"
+ },
+ {
+  "id": "2026-12-14-move-chats-projects",
+  "cat": "feature",
+  "date": "2026-12-14",
+  "prod": "app",
+  "src": "official",
+  "sum": "ผู้ใช้ Pro, Max และ Ultra ย้ายแชทของตัวเองเข้าไปในโปรเจกต์ส่วนตัวได้แล้ว",
+  "sum_en": "Pro, Max and Ultra users can now move their own chats into private projects.",
+  "title": "ย้ายแชทเข้าโปรเจกต์ได้ (เบต้า)",
+  "title_en": "Move chats into projects (beta)",
+  "url": "https://claude.com/changelog"
+ },
+ {
+  "id": "2026-12-14-plugins-api-ga",
+  "cat": "skill",
+  "date": "2026-12-14",
+  "prod": "api",
+  "src": "official",
+  "sum": "แอดมิน Enterprise จัดการปลั๊กอินขององค์กรผ่าน API ได้ ไม่ต้องใช้ beta header แล้ว และค่า content_scan.reason เปลี่ยนเป็นขีดล่าง เช่น credential_exposure",
+  "sum_en": "Enterprise admins can manage org plugins through the API without the beta header. content_scan.reason values now use underscores, e.g. credential_exposure.",
+  "title": "Plugins API ใช้งานได้ทั่วไปแล้ว (Enterprise)",
+  "title_en": "Plugins API is generally available (Enterprise)",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "id": "2026-12-15-context-claude-md-tokens",
+  "cat": "feature",
+  "cmd": "/context",
+  "date": "2026-12-15",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "sum": "โพสต์แนะนำให้เปิดแชทใหม่แล้วดูแถว Memory files ใน /context ว่าไฟล์ CLAUDE.md กับ memory ที่โหลดทุกครั้งใช้ token เท่าไหร่ เพื่อตัดส่วนที่ไม่จำเป็นออก",
+  "sum_en": "The post suggests opening a new chat and checking the Memory files row in /context to see how many tokens CLAUDE.md and memory load each time, then trimming what isn't needed.",
+  "tip": "เปิดแชทใหม่ใน Claude Code พิมพ์ /context แล้วดูแถว Memory files",
+  "tip_en": "Start a new Claude Code chat, type /context and look at the Memory files row.",
+  "title": "เช็กว่า CLAUDE.md กิน token เท่าไหร่ด้วย /context",
+  "title_en": "Check how many tokens CLAUDE.md uses with /context",
+  "url": "https://www.facebook.com/profile.php?id=61567201152137"
+ },
+ {
+  "id": "2026-12-15-projects-upgrade",
+  "cat": "news",
+  "date": "2026-12-15",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "sum": "โพสต์บอกว่า Projects แบบใหม่มี Manager Agent แตกงานเป็นหลาย thread รันพร้อมกัน แชร์ memory ทั้งโปรเจกต์ ตั้งเวลางาน ปักหมุด artifact และรันต่อบน cloud ได้ ยังไม่พบรายละเอียดนี้ในหน้า changelog ทางการ",
+  "sum_en": "The post says the new Projects add a Manager Agent that splits work into parallel threads, shared project memory, scheduled tasks, pinned artifacts and cloud execution. Not yet found in the official changelog.",
+  "title": "Claude Projects รูปแบบใหม่ (ข้อมูลจากแหล่งรอง)",
+  "title_en": "New Claude Projects experience (secondary source)",
+  "url": "https://www.facebook.com/profile.php?id=61567201152137"
+ }
+]
