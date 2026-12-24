@@ -553,5 +553,336 @@
   "title": "Claude Projects รูปแบบใหม่ (ข้อมูลจากแหล่งรอง)",
   "title_en": "New Claude Projects experience (secondary source)",
   "url": "https://www.facebook.com/profile.php?id=61567201152137"
+ },
+ {
+  "id": "2026-12-15-cc-voice",
+  "date": "2026-12-15",
+  "cat": "feature",
+  "prod": "code",
+  "title": "คุยด้วยเสียงกับ Claude Code ได้แล้ว (เบต้า)",
+  "title_en": "Talk to Claude Code by voice (beta)",
+  "sum": "คุยโต้ตอบด้วยเสียงใน Claude Code บนเว็บและเดสก์ท็อปได้ โดย Claude ทำงานตามที่บอกและรายงานกลับระหว่างคุย ใช้ได้ในแพ็กเกจ Pro, Max, Ultra และ Team",
+  "sum_en": "You can hold a voice conversation in Claude Code on web and desktop. Claude does what you ask and reports back as you talk. Available on Pro, Max, Ultra and Team.",
+  "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+  "src": "official",
+  "tip": "เปิด session แล้วกด Talk to Claude",
+  "tip_en": "Open a session and select Talk to Claude"
+ },
+ {
+  "id": "2026-12-15-buddy-back",
+  "date": "2026-12-15",
+  "cat": "feature",
+  "prod": "code",
+  "title": "/buddy กลับมาใน Claude Code ถึง 3 ม.ค.",
+  "title_en": "/buddy is back in Claude Code until Jan 3",
+  "sum": "คำสั่ง /buddy กลับมาให้ใช้ชั่วคราวในแพ็กเกจ Pro, Max และ Ultra ถึงวันที่ 3 มกราคม",
+  "sum_en": "The /buddy command is back for a limited time on Pro, Max and Ultra accounts, through January 3.",
+  "url": "https://claude.com/changelog/buddy-is-now-available-in-claude-code",
+  "src": "official",
+  "tip": "พิมพ์ /buddy ใน Claude Code",
+  "tip_en": "Type /buddy in Claude Code",
+  "cmd": "/buddy"
+ },
+ {
+  "id": "2026-12-16-docs-links-no-account",
+  "date": "2026-12-16",
+  "cat": "feature",
+  "prod": "app",
+  "title": "แชร์ลิงก์ Claude Docs ให้คนที่ไม่มีบัญชีเปิดอ่านได้",
+  "title_en": "People without a Claude account can open shared Claude Docs",
+  "sum": "Claude Docs ใหม่ส่วนใหญ่ที่แชร์แบบ Anyone with the link เปิดอ่านได้โดยไม่ต้องมีบัญชี Claude แต่คนที่เปิดจากลิงก์จะดูได้อย่างเดียว",
+  "sum_en": "Most new Claude Docs shared with Anyone with the link now open without a Claude account. People who open the link can only view the doc.",
+  "url": "https://claude.com/changelog/claude-docs-links-open-without-an-account",
+  "src": "official",
+  "tip": "เปิดเอกสาร กด Share แล้วเลือก Anyone with the link",
+  "tip_en": "Open the doc, click Share, then choose Anyone with the link"
+ },
+ {
+  "id": "2026-12-17-sheets-ga",
+  "date": "2026-12-17",
+  "cat": "feature",
+  "prod": "app",
+  "title": "Claude Sheets เปิดใช้เต็มตัว แพ็กเกจฟรีก็ใช้ได้",
+  "title_en": "Claude Sheets is generally available, including on Free",
+  "sum": "ขอตาราง งบประมาณ หรือโมเดลการเงินในแชท แล้วได้สเปรดชีตที่มีแท็บและสูตรให้แก้ต่อร่วมกับ Claude ได้ กำลังทยอยเปิดทุกแพ็กเกจ",
+  "sum_en": "Ask for a tracker, budget or model in any chat and get a spreadsheet with tabs and formulas that you can keep editing with Claude. Rolling out on all plans.",
+  "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+  "src": "official",
+  "tip": "พิมพ์ขอตารางติดตามงานหรืองบประมาณในแชทได้เลย",
+  "tip_en": "Ask for a tracker or budget in any chat",
+  "ex": {
+   "k": "chart",
+   "ask": "ทำตารางงบประมาณรายเดือนให้หน่อย",
+   "ask_en": "Make me a monthly budget sheet",
+   "do": [
+    "สร้างสเปรดชีตที่มีแท็บและสูตร",
+    "ปรับสมมติฐานด้วยแถบเลื่อนได้",
+    "แก้ต่อร่วมกับ Claude ได้"
+   ],
+   "do_en": [
+    "Builds a sheet with tabs and formulas",
+    "Lets you test scenarios with sliders",
+    "Keeps editing it with you"
+   ],
+   "out": "ตารางงบที่ใช้งานและแก้ต่อได้",
+   "out_en": "A working budget sheet you can keep editing"
+  }
+ },
+ {
+  "id": "2026-12-17-live-translation",
+  "date": "2026-12-17",
+  "cat": "feature",
+  "prod": "app",
+  "title": "Claude เป็นล่ามแปลเสียงสดบนมือถือ (เบต้า)",
+  "title_en": "Claude translates conversations out loud (beta)",
+  "sum": "ใช้มือถือเครื่องเดียวคุยกับคนต่างภาษา แล้ว Claude แปลออกเสียงให้ทั้งสองฝ่าย ใช้ได้บน iPhone และ Android ในแพ็กเกจ Pro, Max และ Ultra แต่อาจแปลผิดได้ เรื่องสำคัญควรเช็กซ้ำ",
+  "sum_en": "Share one phone with someone who speaks another language and Claude translates out loud for both of you. On iPhone and Android for Pro, Max and Ultra. It can make mistakes, so double-check anything important.",
+  "url": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+  "src": "official",
+  "tip": "อัปเดตแอป เปิดแชท แล้วบอกว่าอยากคุยกับคนที่พูดภาษาอะไร",
+  "tip_en": "Update the app, start a chat and say which language the other person speaks",
+  "cmd": "Help me talk with someone who speaks French.",
+  "ex": {
+   "k": "chat",
+   "ask": "ช่วยคุยกับคนที่พูดภาษาฝรั่งเศสหน่อย",
+   "ask_en": "Help me talk with someone who speaks French",
+   "do": [
+    "ฟังทั้งสองฝ่ายผ่านมือถือเครื่องเดียว",
+    "แปลออกเสียงให้แต่ละฝ่าย"
+   ],
+   "do_en": [
+    "Listens to both people on one phone",
+    "Translates out loud for each side"
+   ],
+   "out": "คุยกันรู้เรื่องแม้พูดคนละภาษา",
+   "out_en": "A conversation across two languages"
+  }
+ },
+ {
+  "id": "2026-12-17-quick-write",
+  "date": "2026-12-17",
+  "cat": "feature",
+  "prod": "app",
+  "title": "Quick write: พูดแล้วพิมพ์ลงแอปอื่นบนคอม (เบต้า)",
+  "title_en": "Quick write: dictate into other apps on your computer (beta)",
+  "sum": "Claude Desktop พิมพ์สิ่งที่พูดลงตรงเคอร์เซอร์ในแอปอื่นได้ และช่วยเกลาคำพูดให้อัตโนมัติ กำลังทยอยเปิดใน Free, Pro, Max และ Ultra",
+  "sum_en": "Claude Desktop can type what you say at your cursor in other apps, and cleans up your speech by default. Rolling out on Free, Pro, Max and Ultra.",
+  "url": "https://claude.com/changelog/dictate-with-quick-write",
+  "src": "official",
+  "tip": "ไปที่ Settings > Desktop app เปิด Dictate anywhere แล้วกด Right Ctrl ค้าง (Mac: Right Command) ขณะพูด",
+  "tip_en": "Go to Settings > Desktop app, turn on Dictate anywhere, then hold Right Ctrl (Mac: Right Command) while you speak",
+  "ex": {
+   "k": "text",
+   "ask": "กดปุ่มค้างแล้วพูดเนื้อหาอีเมล",
+   "ask_en": "Hold the key and speak your email",
+   "do": [
+    "ฟังสิ่งที่พูด",
+    "เกลาคำพูดให้อ่านลื่น",
+    "พิมพ์ลงตรงเคอร์เซอร์"
+   ],
+   "do_en": [
+    "Listens to what you say",
+    "Cleans up the wording",
+    "Types it at your cursor"
+   ],
+   "out": "ข้อความอยู่ในร่างอีเมลเลย",
+   "out_en": "Text placed right in your draft"
+  }
+ },
+ {
+  "id": "2026-12-17-multi-google-accounts",
+  "date": "2026-12-17",
+  "cat": "feature",
+  "prod": "app",
+  "title": "เชื่อมบัญชี Google ได้หลายบัญชี (เบต้า)",
+  "title_en": "Connect more than one Google account (beta)",
+  "sum": "เชื่อม Gmail, Google Calendar หรือ Google Drive ได้มากกว่าหนึ่งบัญชี แล้วค้นทุกกล่องอีเมลหรือหาเวลาว่างข้ามปฏิทินในแชทเดียว ใช้ได้ใน Free, Pro และ Max",
+  "sum_en": "Connect several Gmail, Google Calendar or Google Drive accounts, then search every inbox or find free time across calendars in one chat. On Free, Pro and Max.",
+  "url": "https://claude.com/changelog/connect-multiple-google-accounts",
+  "src": "official",
+  "tip": "เปิด Gmail, Calendar หรือ Drive ในหน้า Customize แล้วเลือก Add another account",
+  "tip_en": "Open Gmail, Calendar or Drive in Customize and choose Add another account",
+  "ex": {
+   "k": "chat",
+   "ask": "หาเวลาว่างที่ตรงกันในปฏิทินงานกับปฏิทินส่วนตัว",
+   "ask_en": "Find a time that works on my work and personal calendars",
+   "do": [
+    "ดูปฏิทินทุกบัญชีที่เชื่อมไว้",
+    "หาช่วงที่ว่างตรงกัน"
+   ],
+   "do_en": [
+    "Checks every connected calendar",
+    "Finds the times that work on all of them"
+   ],
+   "out": "ช่วงเวลาที่ว่างจริงทุกปฏิทิน",
+   "out_en": "Times that are free on every calendar"
+  }
+ },
+ {
+  "id": "2026-12-18-voice-tasks",
+  "date": "2026-12-18",
+  "cat": "feature",
+  "prod": "app",
+  "title": "สั่งงานเอกสารด้วยเสียง คุยต่อได้ระหว่างรอ (เบต้า)",
+  "title_en": "Give Claude tasks in voice mode (beta)",
+  "sum": "ในโหมดเสียง สั่งให้ทำหรือแก้เอกสาร สไลด์ และสเปรดชีตได้ โดยคุยต่อได้ระหว่างที่ Claude ทำ ใช้ได้ใน Pro, Max, Ultra และ Team และนับรวมในโควตาการใช้งาน",
+  "sum_en": "In voice mode you can ask for documents, presentations and spreadsheets, and keep talking while Claude works. On Pro, Max, Ultra and Team; tasks count toward your usage limits.",
+  "url": "https://claude.com/changelog/request-work-in-voice-mode",
+  "src": "official",
+  "tip": "เปิดโหมดเสียงในแชท แล้วพูดบอกงานที่อยากได้",
+  "tip_en": "Start voice mode in a chat and say what you need",
+  "ex": {
+   "k": "doc",
+   "ask": "พูดว่า: ช่วยทำสไลด์สรุปโปรเจกต์นี้",
+   "ask_en": "Say: make a presentation about this project",
+   "do": [
+    "เริ่มทำงานระหว่างที่คุยกันต่อ",
+    "บอกผลให้ฟังในบทสนทนา"
+   ],
+   "do_en": [
+    "Works while you keep talking",
+    "Tells you the result in the conversation"
+   ],
+   "out": "เปิดไฟล์งานได้ในแชทเดิม",
+   "out_en": "Finished work you open in the same chat"
+  }
+ },
+ {
+  "id": "2026-12-18-your-library",
+  "date": "2026-12-18",
+  "cat": "feature",
+  "prod": "app",
+  "title": "Your library รวมแชทกับ artifact ไว้ที่เดียว",
+  "title_en": "Your library keeps chats and artifacts together",
+  "sum": "เมนู Artifacts ในแถบข้างเปลี่ยนเป็น Your library ใช้หาแชทเก่าและ artifact ได้จากที่เดียว มีบนเว็บและ Claude Desktop ในแพ็กเกจ Free, Pro, Max และ Ultra ส่วนแอปมือถือยังเป็นเมนูเดิม",
+  "sum_en": "The Artifacts row in the sidebar is now Your library, one place for older chats and artifacts. On web and Claude Desktop for Free, Pro, Max and Ultra; mobile apps keep the Artifacts row.",
+  "url": "https://claude.com/changelog/your-library",
+  "src": "official",
+  "tip": "กด Your library ในแถบด้านข้าง",
+  "tip_en": "Open Your library in the sidebar"
+ },
+ {
+  "id": "2026-12-18-connector-files",
+  "date": "2026-12-18",
+  "cat": "feature",
+  "prod": "app",
+  "title": "ส่งและบันทึกไฟล์กับแอปที่เชื่อมไว้ได้",
+  "title_en": "Send and save files with connected apps",
+  "sum": "สั่ง Claude ส่งไฟล์ไปแอปที่เชื่อมไว้ หรือบันทึกไฟล์จากแอปนั้นได้ เฉพาะ connector ที่รองรับ และ Claude จะถามก่อนส่งไฟล์แรกไปแต่ละแอป",
+  "sum_en": "Ask Claude to send a file to a connected app or save one from it, for connectors that support files. Claude asks before sending the first file to each app.",
+  "url": "https://claude.com/changelog/files-now-work-with-connectors",
+  "src": "official",
+  "tip": "เชื่อมแอปที่รองรับ แล้วบอก Claude ให้ส่งหรือบันทึกไฟล์",
+  "tip_en": "Connect a supported app, then ask Claude to send or save a file",
+  "ex": {
+   "k": "doc",
+   "ask": "เอาสไลด์ที่ทำเสร็จไปเก็บในคลาวด์ของฉัน",
+   "ask_en": "Put the finished deck in my cloud storage",
+   "do": [
+    "ถามยืนยันก่อนส่งไฟล์แรก",
+    "ส่งไฟล์ไปแอปที่เชื่อมไว้"
+   ],
+   "do_en": [
+    "Asks before the first file",
+    "Sends it to the connected app"
+   ],
+   "out": "ไฟล์ไปอยู่ในคลาวด์โดยไม่ต้องโหลดเอง",
+   "out_en": "The file is in your storage without a manual upload"
+  }
+ },
+ {
+  "id": "2026-12-18-mcp-skills-ga",
+  "date": "2026-12-18",
+  "cat": "skill",
+  "prod": "code",
+  "title": "สกิลจาก MCP server เปิดใช้เต็มตัวแล้ว",
+  "title_en": "Skills from MCP servers are generally available",
+  "sum": "เมื่อเชื่อม MCP server ตัว server ส่งสกิลมาให้ Claude พร้อมเครื่องมือได้เลย เปิดไว้ให้แล้วใน Pro, Max และ Ultra ส่วน Team และ Enterprise ที่เข้าเงื่อนไขจะเปิดเป็นค่าเริ่มต้นวันที่ 21 ม.ค. 2027",
+  "sum_en": "When you connect an MCP server, it can give Claude skills alongside its tools. On for Pro, Max and Ultra; it turns on by default for eligible Team and Enterprise members on January 21, 2027.",
+  "url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+  "src": "official"
+ },
+ {
+  "id": "2026-12-18-auto-mode-feb-16",
+  "date": "2026-12-18",
+  "cat": "news",
+  "prod": "code",
+  "title": "ต้องอัปเดต Claude Code ก่อน 16 ก.พ. ถ้าใช้ auto mode",
+  "title_en": "Update Claude Code before Feb 16 to keep auto mode",
+  "sum": "ตั้งแต่ 16 ก.พ. 2027 auto mode จะใช้การตรวจความปลอดภัยฝั่งเซิร์ฟเวอร์เท่านั้น ต้องใช้ Claude Code 2.1.345 หรือ Claude Desktop 19.9903.1 ขึ้นไป ไม่อย่างนั้นอาจใช้ auto mode ไม่ได้",
+  "sum_en": "From February 16, 2027, auto mode requires server-side safety checks. You need Claude Code 2.1.345 or Claude Desktop 19.9903.1 or later, or you may lose auto mode.",
+  "url": "https://claude.com/changelog/auto-mode-changes-february-16",
+  "src": "official"
+ },
+ {
+  "id": "2026-12-21-opus-sonnet-56",
+  "date": "2026-12-21",
+  "cat": "news",
+  "prod": "app",
+  "title": "เปิดตัว Claude Opus 5.6 และ Sonnet 5.6",
+  "title_en": "Claude Opus 5.6 and Sonnet 5.6 launch",
+  "sum": "Opus 5.6 เน้นงานซับซ้อนที่ทำต่อเนื่องได้หลายชั่วโมง ส่วน Sonnet 5.6 เน้นงานโค้ดและงานเอกสารประจำวัน แพ็กเกจเสียเงินใช้ได้ทั้งคู่ แพ็กเกจฟรีใช้ Sonnet 5.6 ได้ในแอป Claude",
+  "sum_en": "Opus 5.6 is built for complex jobs that run for hours; Sonnet 5.6 is for everyday coding and professional work. Paid plans get both, and the Free plan gets Sonnet 5.6 in the Claude apps.",
+  "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+  "src": "official",
+  "tip": "เลือก Opus 5.6 หรือ Sonnet 5.6 จากเมนูโมเดล",
+  "tip_en": "Pick Opus 5.6 or Sonnet 5.6 in the model menu"
+ },
+ {
+  "id": "2026-12-21-56-api-changes",
+  "date": "2026-12-21",
+  "cat": "news",
+  "prod": "api",
+  "title": "ย้ายไป 5.6 ต้องเช็กโค้ดก่อน มีจุดที่ทำของเดิมพังได้",
+  "title_en": "Moving to 5.6 can break existing API code",
+  "sum": "ใน Opus 5.6 และ Sonnet 5.6 structured outputs ไม่รับประกันว่าผลจะตรง schema แล้ว และสรุปการคิดจะมาทีเดียวแทนการทยอยส่ง ส่วน Sonnet 5.6 ปิด thinking ไม่ได้ ราคา token เท่ารุ่น 5.5",
+  "sum_en": "On Opus 5.6 and Sonnet 5.6, structured outputs no longer guarantee a schema match and thinking summaries no longer stream. Thinking is always on in Sonnet 5.6. Token prices match the 5.5 models.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "src": "official",
+  "tip": "อ่าน migration checklist ของแต่ละรุ่นก่อนเปลี่ยนโมเดล",
+  "tip_en": "Work through each model's migration checklist before you switch"
+ },
+ {
+  "id": "2026-12-21-3d-builds",
+  "date": "2026-12-21",
+  "cat": "feature",
+  "prod": "app",
+  "title": "Claude 3D Builds: เล่าให้ฟังแล้วได้โมเดล 3 มิติ (เบต้า)",
+  "title_en": "Claude 3D Builds: describe an object, get a 3D model (beta)",
+  "sum": "บอกสิ่งที่อยากทำ หรือใช้รูป ภาพสเก็ตช์ หรือไฟล์ CAD แล้ว Claude ออกแบบโมเดล 3 มิติให้ปรับ ทดลอง และส่งออกไปพิมพ์ 3D ได้ ใช้ได้ใน Pro, Max และ Ultra",
+  "sum_en": "Start from a description, photo, sketch or CAD file and Claude designs a 3D model you can adjust, simulate and export for 3D printing. On Pro, Max and Ultra.",
+  "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+  "src": "official",
+  "tip": "บอก Claude ในแชทให้ใช้ 3D Builds หรือเปิด Your library กด + แล้วเลือก 3D Builds",
+  "tip_en": "Ask Claude to use 3D Builds in a chat, or open Your library, select + and choose 3D Builds",
+  "ex": {
+   "k": "ui",
+   "ask": "ใช้ 3D Builds ออกแบบที่วางมือถือบนโต๊ะ",
+   "ask_en": "Use 3D Builds to design a phone stand for my desk",
+   "do": [
+    "ออกแบบโมเดล 3 มิติ",
+    "จำลองการใช้งานและประเมินจุดที่อาจหัก",
+    "เตรียมชิ้นส่วนและขั้นตอนประกอบ"
+   ],
+   "do_en": [
+    "Designs the 3D model",
+    "Simulates it and estimates weak points",
+    "Prepares parts and build steps"
+   ],
+   "out": "ไฟล์ STL หรือ 3MF สำหรับพิมพ์ 3D",
+   "out_en": "An STL or 3MF file for 3D printing"
+  }
+ },
+ {
+  "id": "2026-12-22-projects-message",
+  "date": "2026-12-22",
+  "cat": "feature",
+  "prod": "app",
+  "title": "Projects ส่งข้อความหากันเองได้ (เบต้า)",
+  "title_en": "Projects can message each other (beta)",
+  "sum": "ให้โปรเจกต์หนึ่งส่งข้อความถึงโปรเจกต์อื่นของเราได้ ครั้งแรกระบบจะถามอนุญาตก่อน และปิดได้ในตั้งค่าของโปรเจกต์ ใช้ได้ใน Pro, Max และ Ultra",
+  "sum_en": "One of your projects can now message your others. You're asked for permission the first time, and can turn it off in a project's settings. On Pro, Max and Ultra.",
+  "url": "https://claude.com/changelog/projects-can-message-each-other",
+  "src": "official"
  }
 ]
