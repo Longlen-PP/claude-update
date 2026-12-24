@@ -25,7 +25,10 @@
   "sum_en": "Developers no longer have to resend the full chat history on every API call.",
   "title": "Message threads (เบต้า) เก็บบทสนทนาไว้ฝั่งเซิร์ฟเวอร์",
   "title_en": "Message threads (beta) keep conversations on the server",
-  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-11-09-fable-mythos-52",
@@ -36,7 +39,10 @@
   "sum_en": "Mythos 5.2 is limited to verified organisations. Fable 5.2 gets a fast mode via speed: \"fast\".",
   "title": "เปิดตัว Claude Fable 5.2 และ Mythos 5.2",
   "title_en": "Claude Fable 5.2 and Mythos 5.2 launch",
-  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "jobs": [
+   "work"
+  ]
  },
  {
   "id": "2026-11-12-code-mode",
@@ -64,7 +70,10 @@
   "sum_en": "Instead of calling tools one at a time, Claude writes code that calls several at once. Opt-in. (Secondary source)",
   "title": "Code Mode (ทดลอง): Claude เขียน JavaScript เรียกเครื่องมือเอง",
   "title_en": "Code Mode (experimental): Claude writes JavaScript to call tools",
-  "url": "https://aigrowhub.com/articles/claude-code-november-2026"
+  "url": "https://aigrowhub.com/articles/claude-code-november-2026",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-11-23-opus45-deprecated",
@@ -75,7 +84,10 @@
   "sum_en": "Deprecation announced. Move to a newer model before that date.",
   "title": "Opus 4.5 จะปลดระวาง 22 ม.ค. 2027",
   "title_en": "Opus 4.5 retires on 22 Jan 2027",
-  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-11-24-mcp-skills",
@@ -103,7 +115,10 @@
   "sum_en": "Server skills appear in the / menu prefixed with the server name. Block skills from servers you don't trust with a deny rule. (Secondary source, not yet checked against official docs)",
   "title": "MCP server ส่งสกิลเข้า Claude Code ได้ (เบต้า)",
   "title_en": "MCP servers can ship skills to Claude Code (beta)",
-  "url": "https://www.builder.io/blog/claude-code-updates"
+  "url": "https://www.builder.io/blog/claude-code-updates",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-11-30-sonnet45-retired",
@@ -114,7 +129,10 @@
   "sum_en": "Code still calling this model must move to a newer one. Opus 4.8 fast mode was also removed.",
   "title": "Sonnet 4.5 ปลดระวางจาก Claude API แล้ว",
   "title_en": "Sonnet 4.5 retired from the Claude API",
-  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-03-cc-repo-skills",
@@ -142,7 +160,10 @@
   "sum_en": "Claude Code 2.1.335 adds /claude-api harness-audit and improves prompt-audit.",
   "title": "Cloud session โหลดสกิลจาก .claude/skills ในรีโปได้",
   "title_en": "Cloud sessions load skills from the repo's .claude/skills",
-  "url": "https://code.claude.com/docs/en/changelog"
+  "url": "https://code.claude.com/docs/en/changelog",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-03-terraform",
@@ -170,7 +191,10 @@
   "sum_en": "Teams using Terraform can configure Managed Agents, skills included, as code.",
   "title": "Terraform provider (เบต้า) จัดการสกิลของ Managed Agents ได้",
   "title_en": "Terraform provider (beta) manages Managed Agents skills",
-  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-04-cc-bg-skills",
@@ -201,7 +225,10 @@
   "tip_en": "While a skill runs, press Run in background to keep chatting. For a plugin from git, replace <git address> with the repo link.",
   "title": "สกิลรันเบื้องหลังได้ และติดตั้งปลั๊กอินจาก git ได้",
   "title_en": "Skills can run in the background, and plugins install from git",
-  "url": "https://code.claude.com/docs/en/changelog"
+  "url": "https://code.claude.com/docs/en/changelog",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-08-claude-tag",
@@ -212,7 +239,10 @@
   "sum_en": "Call Claude inside Slack on Team and Enterprise plans.",
   "title": "Claude Tag ใน Slack ใช้งานได้ทั่วไปแล้ว",
   "title_en": "Claude Tag in Slack is generally available",
-  "url": "https://claude.com/changelog"
+  "url": "https://claude.com/changelog",
+  "jobs": [
+   "work"
+  ]
  },
  {
   "id": "2026-12-09-async-tools",
@@ -240,7 +270,10 @@
   "sum_en": "Long-running tools can reply status: running and send their result later.",
   "title": "Async tools บน Messages API",
   "title_en": "Async tools on the Messages API",
-  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-09-explore",
@@ -268,7 +301,10 @@
   "sum_en": "On web and Desktop, search artifacts made by people in your organisation and build on them.",
   "title": "หน้า Explore (เบต้า) หา artifact ของเพื่อนร่วมงานมาต่อยอด",
   "title_en": "Explore page (beta): find colleagues' artifacts to build on",
-  "url": "https://claude.com/changelog"
+  "url": "https://claude.com/changelog",
+  "jobs": [
+   "work"
+  ]
  },
  {
   "id": "2026-12-10-artifact-invite",
@@ -296,7 +332,10 @@
   "sum_en": "People invited to view an artifact can accept with the Claude account they already have.",
   "title": "รับคำเชิญเข้าดู artifact ด้วยบัญชี Claude ที่มีอยู่แล้วได้",
   "title_en": "Accept artifact invites with your existing Claude account",
-  "url": "https://claude.com/changelog"
+  "url": "https://claude.com/changelog",
+  "jobs": [
+   "work"
+  ]
  },
  {
   "id": "2026-12-10-cc-changelog",
@@ -325,7 +364,10 @@
   "tip_en": "Type /changelog in Claude Code to see what's new.",
   "title": "Claude Code: /release-notes เปลี่ยนชื่อเป็น /changelog",
   "title_en": "Claude Code: /release-notes is now /changelog",
-  "url": "https://code.claude.com/docs/en/changelog"
+  "url": "https://code.claude.com/docs/en/changelog",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-10-duet",
@@ -336,7 +378,10 @@
   "sum_en": "Now generally available on Pro, Max, Ultra and Team plans.",
   "title": "Claude Duet เปิดใช้จริงแล้ว ไม่ใช่รุ่นทดลอง",
   "title_en": "Claude Duet is out of preview",
-  "url": "https://claude.com/changelog"
+  "url": "https://claude.com/changelog",
+  "jobs": [
+   "work"
+  ]
  },
  {
   "id": "2026-12-11-cc-2-1-346",
@@ -362,7 +407,10 @@
   "sum_en": "Skills created in a session work right away, and context: fork skills no longer falsely report success.",
   "title": "Claude Code 2.1.346 แก้บั๊ก \"Unknown skill\" ของสกิลที่เพิ่งสร้าง",
   "title_en": "Claude Code 2.1.346 fixes \"Unknown skill\" for new skills",
-  "url": "https://code.claude.com/docs/en/changelog"
+  "url": "https://code.claude.com/docs/en/changelog",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-11-dispatch-retired",
@@ -373,7 +421,10 @@
   "sum_en": "If you used Dispatch, save your data from the Desktop app before the deadline.",
   "title": "Dispatch ใน Claude Cowork ปลดระวางแล้ว",
   "title_en": "Dispatch in Claude Cowork is retired",
-  "url": "https://claude.com/changelog"
+  "url": "https://claude.com/changelog",
+  "jobs": [
+   "work"
+  ]
  },
  {
   "id": "2026-12-11-m365-full-files",
@@ -385,7 +436,10 @@
   "sum_en": "Claude can request the full file from Microsoft 365, not just its text (now generally available).",
   "title": "Claude ขอไฟล์ Microsoft 365 แบบเต็มได้",
   "title_en": "Request full Microsoft 365 files",
-  "url": "https://claude.com/changelog"
+  "url": "https://claude.com/changelog",
+  "jobs": [
+   "docs"
+  ]
  },
  {
   "id": "2026-12-13-vscode-build",
@@ -415,7 +469,10 @@
   "tip_en": "Open Claude in VS Code after a failed build and ask \"why did the build fail?\"",
   "title": "ถามได้เลยว่าทำไม build ใน VS Code พัง ไม่ต้องก๊อป terminal มาวาง",
   "title_en": "Ask why your VS Code build failed — no need to paste the terminal",
-  "url": "https://claude.com/changelog"
+  "url": "https://claude.com/changelog",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-14-auto-router",
@@ -443,7 +500,10 @@
   "sum_en": "An automatic model picker (beta) sets the model and effort for every new chat. Available first to eligible Enterprise admins.",
   "title": "Auto: ให้ Claude เลือกโมเดลและระดับการคิดเองในแต่ละแชท",
   "title_en": "Auto: Claude picks the model and thinking level per chat",
-  "url": "https://claude.com/changelog"
+  "url": "https://claude.com/changelog",
+  "jobs": [
+   "work"
+  ]
  },
  {
   "id": "2026-12-14-cc-2-1-347",
@@ -458,7 +518,10 @@
   "tip_en": "Type /eval-builder in Claude Code to test /code-review on past PRs.",
   "title": "Claude Code 2.1.347 เพิ่ม /eval-builder และ /desktop",
   "title_en": "Claude Code 2.1.347 adds /eval-builder and /desktop",
-  "url": "https://code.claude.com/docs/en/changelog"
+  "url": "https://code.claude.com/docs/en/changelog",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-14-claude-design-built-in",
@@ -470,7 +533,10 @@
   "sum_en": "Claude Design now lives inside Claude itself. The separate claude.ai/design site closed on 14 Dec 2026.",
   "title": "Claude Design รวมเข้ามาอยู่ใน Claude แล้ว",
   "title_en": "Claude Design is now built into Claude",
-  "url": "https://claude.com/changelog/claude-design-built-into-claude"
+  "url": "https://claude.com/changelog/claude-design-built-into-claude",
+  "jobs": [
+   "design"
+  ]
  },
  {
   "id": "2026-12-14-free-artifacts-charts",
@@ -485,7 +551,12 @@
   "tip_en": "Ask Claude to turn your data into a chart Artifact, then reuse it by changing only the numbers.",
   "title": "แพ็กเกจฟรีก็สร้างกราฟและอินโฟกราฟิกเคลื่อนไหวด้วย Artifacts ได้",
   "title_en": "Free plan can make charts and animated infographics with Artifacts",
-  "url": "https://www.facebook.com/profile.php?id=61567201152137"
+  "url": "https://www.facebook.com/profile.php?id=61567201152137",
+  "jobs": [
+   "data",
+   "design",
+   "video"
+  ]
  },
  {
   "id": "2026-12-14-home-screen-widget",
@@ -499,7 +570,10 @@
   "tip_en": "Open the Claude mobile app and ask Claude to make you a Home Screen widget.",
   "title": "ขอให้ Claude สร้าง widget หน้าจอโฮมได้ (เบต้า)",
   "title_en": "Ask Claude for a Home Screen widget (beta)",
-  "url": "https://claude.com/changelog"
+  "url": "https://claude.com/changelog",
+  "jobs": [
+   "work"
+  ]
  },
  {
   "id": "2026-12-14-move-chats-projects",
@@ -511,7 +585,10 @@
   "sum_en": "Pro, Max and Ultra users can now move their own chats into private projects.",
   "title": "ย้ายแชทเข้าโปรเจกต์ได้ (เบต้า)",
   "title_en": "Move chats into projects (beta)",
-  "url": "https://claude.com/changelog"
+  "url": "https://claude.com/changelog",
+  "jobs": [
+   "work"
+  ]
  },
  {
   "id": "2026-12-14-plugins-api-ga",
@@ -523,7 +600,10 @@
   "sum_en": "Enterprise admins can manage org plugins through the API without the beta header. content_scan.reason values now use underscores, e.g. credential_exposure.",
   "title": "Plugins API ใช้งานได้ทั่วไปแล้ว (Enterprise)",
   "title_en": "Plugins API is generally available (Enterprise)",
-  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-15-context-claude-md-tokens",
@@ -539,7 +619,10 @@
   "tip_en": "Start a new Claude Code chat, type /context and look at the Memory files row.",
   "title": "เช็กว่า CLAUDE.md กิน token เท่าไหร่ด้วย /context",
   "title_en": "Check how many tokens CLAUDE.md uses with /context",
-  "url": "https://www.facebook.com/profile.php?id=61567201152137"
+  "url": "https://www.facebook.com/profile.php?id=61567201152137",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-15-projects-upgrade",
@@ -552,7 +635,10 @@
   "sum_en": "The post says the new Projects add a Manager Agent that splits work into parallel threads, shared project memory, scheduled tasks, pinned artifacts and cloud execution. Not yet found in the official changelog.",
   "title": "Claude Projects รูปแบบใหม่ (ข้อมูลจากแหล่งรอง)",
   "title_en": "New Claude Projects experience (secondary source)",
-  "url": "https://www.facebook.com/profile.php?id=61567201152137"
+  "url": "https://www.facebook.com/profile.php?id=61567201152137",
+  "jobs": [
+   "work"
+  ]
  },
  {
   "id": "2026-12-15-cc-voice",
@@ -566,7 +652,10 @@
   "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
   "src": "official",
   "tip": "เปิด session แล้วกด Talk to Claude",
-  "tip_en": "Open a session and select Talk to Claude"
+  "tip_en": "Open a session and select Talk to Claude",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-15-buddy-back",
@@ -581,7 +670,10 @@
   "src": "official",
   "tip": "พิมพ์ /buddy ใน Claude Code",
   "tip_en": "Type /buddy in Claude Code",
-  "cmd": "/buddy"
+  "cmd": "/buddy",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-16-docs-links-no-account",
@@ -595,7 +687,10 @@
   "url": "https://claude.com/changelog/claude-docs-links-open-without-an-account",
   "src": "official",
   "tip": "เปิดเอกสาร กด Share แล้วเลือก Anyone with the link",
-  "tip_en": "Open the doc, click Share, then choose Anyone with the link"
+  "tip_en": "Open the doc, click Share, then choose Anyone with the link",
+  "jobs": [
+   "docs"
+  ]
  },
  {
   "id": "2026-12-17-sheets-ga",
@@ -626,7 +721,11 @@
    ],
    "out": "ตารางงบที่ใช้งานและแก้ต่อได้",
    "out_en": "A working budget sheet you can keep editing"
-  }
+  },
+  "jobs": [
+   "data",
+   "docs"
+  ]
  },
  {
   "id": "2026-12-17-live-translation",
@@ -656,7 +755,10 @@
    ],
    "out": "คุยกันรู้เรื่องแม้พูดคนละภาษา",
    "out_en": "A conversation across two languages"
-  }
+  },
+  "jobs": [
+   "work"
+  ]
  },
  {
   "id": "2026-12-17-quick-write",
@@ -687,7 +789,11 @@
    ],
    "out": "ข้อความอยู่ในร่างอีเมลเลย",
    "out_en": "Text placed right in your draft"
-  }
+  },
+  "jobs": [
+   "write",
+   "docs"
+  ]
  },
  {
   "id": "2026-12-17-multi-google-accounts",
@@ -716,7 +822,10 @@
    ],
    "out": "ช่วงเวลาที่ว่างจริงทุกปฏิทิน",
    "out_en": "Times that are free on every calendar"
-  }
+  },
+  "jobs": [
+   "work"
+  ]
  },
  {
   "id": "2026-12-18-voice-tasks",
@@ -745,7 +854,10 @@
    ],
    "out": "เปิดไฟล์งานได้ในแชทเดิม",
    "out_en": "Finished work you open in the same chat"
-  }
+  },
+  "jobs": [
+   "docs"
+  ]
  },
  {
   "id": "2026-12-18-your-library",
@@ -759,7 +871,10 @@
   "url": "https://claude.com/changelog/your-library",
   "src": "official",
   "tip": "กด Your library ในแถบด้านข้าง",
-  "tip_en": "Open Your library in the sidebar"
+  "tip_en": "Open Your library in the sidebar",
+  "jobs": [
+   "work"
+  ]
  },
  {
   "id": "2026-12-18-connector-files",
@@ -788,7 +903,10 @@
    ],
    "out": "ไฟล์ไปอยู่ในคลาวด์โดยไม่ต้องโหลดเอง",
    "out_en": "The file is in your storage without a manual upload"
-  }
+  },
+  "jobs": [
+   "docs"
+  ]
  },
  {
   "id": "2026-12-18-mcp-skills-ga",
@@ -800,7 +918,10 @@
   "sum": "เมื่อเชื่อม MCP server ตัว server ส่งสกิลมาให้ Claude พร้อมเครื่องมือได้เลย เปิดไว้ให้แล้วใน Pro, Max และ Ultra ส่วน Team และ Enterprise ที่เข้าเงื่อนไขจะเปิดเป็นค่าเริ่มต้นวันที่ 21 ม.ค. 2027",
   "sum_en": "When you connect an MCP server, it can give Claude skills alongside its tools. On for Pro, Max and Ultra; it turns on by default for eligible Team and Enterprise members on January 21, 2027.",
   "url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
-  "src": "official"
+  "src": "official",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-18-auto-mode-feb-16",
@@ -812,7 +933,10 @@
   "sum": "ตั้งแต่ 16 ก.พ. 2027 auto mode จะใช้การตรวจความปลอดภัยฝั่งเซิร์ฟเวอร์เท่านั้น ต้องใช้ Claude Code 2.1.345 หรือ Claude Desktop 19.9903.1 ขึ้นไป ไม่อย่างนั้นอาจใช้ auto mode ไม่ได้",
   "sum_en": "From February 16, 2027, auto mode requires server-side safety checks. You need Claude Code 2.1.345 or Claude Desktop 19.9903.1 or later, or you may lose auto mode.",
   "url": "https://claude.com/changelog/auto-mode-changes-february-16",
-  "src": "official"
+  "src": "official",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-21-opus-sonnet-56",
@@ -826,7 +950,11 @@
   "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
   "src": "official",
   "tip": "เลือก Opus 5.6 หรือ Sonnet 5.6 จากเมนูโมเดล",
-  "tip_en": "Pick Opus 5.6 or Sonnet 5.6 in the model menu"
+  "tip_en": "Pick Opus 5.6 or Sonnet 5.6 in the model menu",
+  "jobs": [
+   "work",
+   "dev"
+  ]
  },
  {
   "id": "2026-12-21-56-api-changes",
@@ -840,7 +968,10 @@
   "url": "https://platform.claude.com/docs/en/release-notes/overview",
   "src": "official",
   "tip": "อ่าน migration checklist ของแต่ละรุ่นก่อนเปลี่ยนโมเดล",
-  "tip_en": "Work through each model's migration checklist before you switch"
+  "tip_en": "Work through each model's migration checklist before you switch",
+  "jobs": [
+   "dev"
+  ]
  },
  {
   "id": "2026-12-21-3d-builds",
@@ -871,7 +1002,10 @@
    ],
    "out": "ไฟล์ STL หรือ 3MF สำหรับพิมพ์ 3D",
    "out_en": "An STL or 3MF file for 3D printing"
-  }
+  },
+  "jobs": [
+   "design"
+  ]
  },
  {
   "id": "2026-12-22-projects-message",
@@ -883,6 +1017,40 @@
   "sum": "ให้โปรเจกต์หนึ่งส่งข้อความถึงโปรเจกต์อื่นของเราได้ ครั้งแรกระบบจะถามอนุญาตก่อน และปิดได้ในตั้งค่าของโปรเจกต์ ใช้ได้ใน Pro, Max และ Ultra",
   "sum_en": "One of your projects can now message your others. You're asked for permission the first time, and can turn it off in a project's settings. On Pro, Max and Ultra.",
   "url": "https://claude.com/changelog/projects-can-message-each-other",
+  "src": "official",
+  "jobs": [
+   "work"
+  ]
+ },
+ {
+  "id": "2026-12-16-powerpoint-parallel",
+  "date": "2026-12-16",
+  "cat": "feature",
+  "prod": "app",
+  "jobs": [
+   "docs"
+  ],
+  "title": "Claude for PowerPoint ทำหลายสไลด์พร้อมกัน",
+  "title_en": "Claude for PowerPoint builds several slides at once",
+  "sum": "สร้างสไลด์หลายหน้าพร้อมกันเลยได้ทั้งชุดเร็วขึ้น และทำตามหน้าตาของเทมเพลตที่ใช้อยู่ ใช้ได้ใน Pro, Max, Team และ Enterprise",
+  "sum_en": "Several slides are built at once, so a full deck comes back sooner, and Claude follows the look of your template. On Pro, Max, Team and Enterprise.",
+  "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
+  "src": "official"
+ },
+ {
+  "id": "2026-12-17-motion-ga",
+  "date": "2026-12-17",
+  "cat": "feature",
+  "prod": "app",
+  "jobs": [
+   "video",
+   "design"
+  ],
+  "title": "Claude Motion ทำภาพเคลื่อนไหว เปิดเต็มตัวให้ Team และ Enterprise",
+  "title_en": "Claude Motion is generally available on Team and Enterprise",
+  "sum": "เปลี่ยนกราฟ ข้อความ รูปทรง และภาพให้เป็นแอนิเมชัน แล้วแก้คำ ตัวเลข หรือจังหวะเวลาทีหลังได้ เพราะ Claude เขียนเป็นโค้ด",
+  "sum_en": "Turn charts, text, shapes and images into animations. Claude writes them as code, so you can change any word, number or timing later.",
+  "url": "https://claude.com/changelog/claude-motion-is-now-generally-available",
   "src": "official"
  }
 ]

@@ -24,6 +24,7 @@ Steps:
    - date: "YYYY-MM-DD" (the announcement/post date, not today)
    - cat: "news" | "feature" | "skill"  (skill = anything about Skills, plugins, slash commands that act like skills)
    - prod: "app" | "code" | "api"
+   - jobs: array of 1-3 fields of work the item helps most: "video" | "data" | "design" | "write" (writing/marketing) | "docs" (documents/office) | "dev" (coding/API/Claude Code) | "work" (general, for everyone). Tag only what the source supports; if unsure use ["work"]. Skills in skills.json may also have jobs when they fit more than their group.
    - title: Thai, short, plain (English product names kept)
    - sum: Thai, 1–2 sentences, factual, only what the source says (no hype, no guessing)
    - tip: Thai one-liner on how to try it. Add it whenever the source makes the way to try it clear (where to click, what to type); skip only when there is nothing a normal user can try. Items with a tip or cmd appear in the app's "ลองเลย" (Try it) tab.

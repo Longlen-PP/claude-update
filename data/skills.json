@@ -82,7 +82,11 @@
   "repo": "tt-a1i/archify",
   "stars": 110297,
   "sum": "เปลี่ยนไอเดีย แผนงาน หรือโค้ดเป็นไดอะแกรมแบบโต้ตอบได้ มี 10 แบบให้เลือก",
-  "sum_en": "Turns an idea, plan or codebase into an interactive diagram, with 10 diagram types."
+  "sum_en": "Turns an idea, plan or codebase into an interactive diagram, with 10 diagram types.",
+  "jobs": [
+   "design",
+   "dev"
+  ]
  },
  {
   "id": "astronomer",
@@ -166,7 +170,11 @@
   "repo": "thedotmack/claude-mem",
   "stars": 122919,
   "sum": "ให้ Claude จำงานข้ามแชทได้ บันทึกสิ่งที่ทำในแต่ละรอบไว้ใช้ครั้งต่อไป",
-  "sum_en": "Gives Claude memory across sessions by recording what it did for next time."
+  "sum_en": "Gives Claude memory across sessions by recording what it did for next time.",
+  "jobs": [
+   "dev",
+   "work"
+  ]
  },
  {
   "id": "claude-seo",
@@ -278,7 +286,11 @@
   "repo": "Agents365-ai/drawio-skill",
   "stars": 11284,
   "sum": "สร้างแผนภาพ draw.io จากคำพูด โค้ด SQL หรือ API spec เช่น ER diagram และผังระบบ",
-  "sum_en": "Builds draw.io diagrams from plain words, code, SQL or API specs, like ER diagrams and system maps."
+  "sum_en": "Builds draw.io diagrams from plain words, code, SQL or API specs, like ER diagrams and system maps.",
+  "jobs": [
+   "design",
+   "dev"
+  ]
  },
  {
   "id": "ffmpeg",
@@ -418,7 +430,11 @@
   "repo": "multica-ai/andrej-karpathy-skills",
   "stars": 241189,
   "sum": "ไฟล์ CLAUDE.md ไฟล์เดียวที่ช่วยให้ Claude Code เขียนโค้ดรอบคอบขึ้น อิงจากข้อสังเกตของ Andrej Karpathy",
-  "sum_en": "A single CLAUDE.md that makes Claude Code more careful, based on Andrej Karpathy's observations."
+  "sum_en": "A single CLAUDE.md that makes Claude Code more careful, based on Andrej Karpathy's observations.",
+  "jobs": [
+   "dev",
+   "work"
+  ]
  },
  {
   "id": "marketingskills",
