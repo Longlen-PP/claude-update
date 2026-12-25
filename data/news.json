@@ -725,7 +725,8 @@
   "jobs": [
    "data",
    "docs"
-  ]
+  ],
+  "photo": "ph-sheets"
  },
  {
   "id": "2026-12-17-live-translation",
@@ -758,7 +759,8 @@
   },
   "jobs": [
    "work"
-  ]
+  ],
+  "photo": "ph-translate"
  },
  {
   "id": "2026-12-17-quick-write",
@@ -793,7 +795,8 @@
   "jobs": [
    "write",
    "docs"
-  ]
+  ],
+  "photo": "ph-dictate"
  },
  {
   "id": "2026-12-17-multi-google-accounts",
@@ -857,7 +860,8 @@
   },
   "jobs": [
    "docs"
-  ]
+  ],
+  "photo": "ph-voice"
  },
  {
   "id": "2026-12-18-your-library",
@@ -1005,7 +1009,8 @@
   },
   "jobs": [
    "design"
-  ]
+  ],
+  "photo": "ph-3d"
  },
  {
   "id": "2026-12-22-projects-message",
@@ -1051,6 +1056,7 @@
   "sum": "เปลี่ยนกราฟ ข้อความ รูปทรง และภาพให้เป็นแอนิเมชัน แล้วแก้คำ ตัวเลข หรือจังหวะเวลาทีหลังได้ เพราะ Claude เขียนเป็นโค้ด",
   "sum_en": "Turn charts, text, shapes and images into animations. Claude writes them as code, so you can change any word, number or timing later.",
   "url": "https://claude.com/changelog/claude-motion-is-now-generally-available",
-  "src": "official"
+  "src": "official",
+  "photo": "ph-motion"
  }
 ]

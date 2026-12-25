@@ -1,7 +1,7 @@
 # Claude อัปเดต — how to update the news
 
 Site: https://longlen-pp.github.io/claude-update/ (GitHub Pages from `main`; a push to main is live in about a minute).
-The page reads only `data/news.json` and `data/skills.json` (JSON arrays; each object has an `id` plus the fields below).
+The page reads only `data/news.json`, `data/skills.json` and `data/plugins.json` (JSON arrays; each object has an `id` plus the fields below).
 Never edit index.html, images, icons or anything outside `data/`.
 
 ## When Ize says "อัปเดตข่าว" / "update news" (or anything like it)
@@ -32,15 +32,17 @@ Steps:
    - url: the exact https source page
    - src: "official" for anthropic/claude domains, else "secondary"; srcName: (optional) display name of a non-official source
    - ex: (for cat "feature" or "skill", and for every new skill in skills.json) a usage example shown in the app as a 3-step infographic: {k, ask, ask_en, do:[2-3 short Thai steps], do_en:[same in English], out, out_en}. k is one of chart|video|doc|ui|diagram|text|code|chat (picks the picture). ask = what the user types; do = what Claude does; out = what they get. Base it only on what the source says the feature/skill does; if the source doesn't make that clear, leave ex out. Never put fake numbers or claims in it.
+   - photo: only on items that have a realistic picture made for them (file img/<photo>.webp). Leave it out on new items; the app then shows the category drawing. Never point it at a file that does not exist.
    - title_en, sum_en, tip_en: the same title, summary and tip written in plain English (the app has a TH/EN switch). Always write title_en and sum_en; write tip_en whenever tip exists. cmd stays as-is in both languages.
    Write the file with Python (json.load → append → json.dump(ensure_ascii=False, indent=1), UTF-8), then check it parses again.
-6a. Publish: `git add data/news.json data/skills.json` → `git commit -m "news: <date> +N items"` → `git push origin HEAD:main`. Commit only files in data/. Never force-push. If pushing to main is refused, push to a new branch, open a pull request into main titled `news: <date>`, and tell Ize to merge it (do not merge it yourself).
+6a. Publish: `git add data/news.json data/skills.json data/plugins.json` → `git commit -m "news: <date> +N items"` → `git push origin HEAD:main`. Commit only files in data/. Never force-push. If pushing to main is refused, push to a new branch, open a pull request into main titled `news: <date>`, and tell Ize to merge it (do not merge it yourself).
 6b. MONDAYS ONLY (skip on other days): refresh the "สกิลดัง" (Top skills) list in `data/skills.json`.
    - For each object in `data/skills.json`, read the current star count with `gh api repos/<repo> --jq .stargazers_count` (read-only; if gh is missing use `curl -s https://api.github.com/repos/<repo>` and read stargazers_count) and set stars and checked (today YYYY-MM-DD). If a repo is gone or archived, remove that object.
    - Find new candidates with `gh api -X GET search/repositories -f q="claude skills" -f sort=stars` plus field searches (data, video, design, docs, excel, marketing). Add at most 3 new skills per week that clearly are Claude/agent skills (not general apps), have 1,000+ stars (data-field skills may be lower), and were pushed in the last 3 months. Never add offensive-security or adult content.
    - New skill: append an object with id "<short-kebab-slug>", repo "owner/name", name, group one of data|video|design|docs|write|work, stars (number), checked (date), sum (Thai, 1 sentence, your own words), sum_en (English), cmd = the install command for Claude Code exactly as the repo README gives it (several lines joined with \n; never invent one, leave it out if the README shows none), official true only for anthropics/*, ex as described in step 5.
-   - Mention in the final reply how many skills were updated/added.
+   - Plugins (`data/plugins.json`, order = display order): check each plugin still appears by name in the catalog its cmd installs from: `.claude-plugin/marketplace.json` in anthropics/claude-plugins-official or anthropics/knowledge-work-plugins (raw.githubusercontent.com, main). Remove an object whose plugin is gone; set checked (today) on the rest. Add at most 2 clearly useful new ones per week from those two catalogs. Fields: id "plugin-<catalog name>", name, by (maker as the catalog or README says), jobs (as in step 5), url (https page of the plugin), cmd (copy the pattern of the existing objects for that catalog), sum (Thai, 1 sentence, only what the catalog says), sum_en, checked.
+   - Mention in the final reply how many skills and plugins were updated/added.
 6. Summarise in your own words; never copy long passages from any source.
 7. Final reply (Thai, ≤5 lines): how many items added with their titles, or "วันนี้ไม่มีข่าวใหม่ค่ะ". Mention any source that failed to load (including Facebook/Chrome).
 
-Rules: the only GitHub write allowed is pushing data/news.json and data/skills.json to Longlen-PP/claude-update main. Everything else on GitHub is read-only (gh api GET only: never star, fork, comment, open issues, change repo settings or install anything). Do not post or message anyone, do not change any other file.
+Rules: the only GitHub write allowed is pushing data/news.json, data/skills.json and data/plugins.json to Longlen-PP/claude-update main. Everything else on GitHub is read-only (gh api GET only: never star, fork, comment, open issues, change repo settings or install anything). Do not post or message anyone, do not change any other file.

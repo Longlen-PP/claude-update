@@ -1,0 +1,296 @@
+[
+ {
+  "id": "plugin-hyperframes",
+  "name": "HyperFrames",
+  "by": "HeyGen",
+  "jobs": [
+   "video"
+  ],
+  "url": "https://github.com/heygen-com/hyperframes",
+  "cmd": "/plugin install hyperframes@claude-plugins-official",
+  "sum": "เขียนหน้าเว็บแล้วเรนเดอร์ออกมาเป็นวิดีโอ ใส่แอนิเมชัน ซับ และเสียงพากย์ได้",
+  "sum_en": "Write HTML and render it as video, with animation, captions and voiceovers.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-adobe-for-creativity",
+  "name": "Adobe for Creativity",
+  "by": "Adobe",
+  "jobs": [
+   "video",
+   "design"
+  ],
+  "url": "https://github.com/adobe/skills/tree/main/plugins/creative-cloud/adobe-for-creativity",
+  "cmd": "/plugin install adobe-for-creativity@claude-plugins-official",
+  "sum": "ใช้เครื่องมือของ Adobe แต่งภาพผ่าน Claude เช่น ลบพื้นหลัง แปลงเป็นเวกเตอร์ และรีทัช",
+  "sum_en": "Edit images with Adobe tools through Claude: remove backgrounds, vectorize and retouch.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-runway-api",
+  "name": "Runway",
+  "by": "Runway",
+  "jobs": [
+   "video"
+  ],
+  "url": "https://github.com/runwayml/skills",
+  "cmd": "/plugin install runway-api@claude-plugins-official",
+  "sum": "ช่วยเขียนโปรแกรมที่สร้างวิดีโอ ภาพ และเสียงผ่าน Runway API ต้องมีบัญชี Runway สำหรับนักพัฒนา",
+  "sum_en": "Helps you build video, image and audio generation with the Runway API. Connects to a Runway Dev account.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-data",
+  "name": "Data",
+  "by": "Anthropic",
+  "jobs": [
+   "data"
+  ],
+  "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/data",
+  "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install data@knowledge-work-plugins",
+  "sum": "เขียน SQL สำรวจข้อมูล ทำกราฟและแดชบอร์ด แล้วเล่าผลให้คนอ่านเข้าใจ",
+  "sum_en": "Write SQL, explore datasets, build charts and dashboards, and explain the results.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-databricks",
+  "name": "Databricks",
+  "by": "Databricks",
+  "jobs": [
+   "data",
+   "dev"
+  ],
+  "url": "https://github.com/databricks/databricks-agent-skills",
+  "cmd": "/plugin install databricks@claude-plugins-official",
+  "sum": "สอน Claude ใช้งาน Databricks ทั้งงานตั้งเวลา ท่อข้อมูล และแอป",
+  "sum_en": "Teaches Claude to work with Databricks jobs, pipelines and apps.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-finance",
+  "name": "Finance",
+  "by": "Anthropic",
+  "jobs": [
+   "data",
+   "docs"
+  ],
+  "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/finance",
+  "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install finance@knowledge-work-plugins",
+  "sum": "งานบัญชีการเงิน เช่น ลงรายการ กระทบยอด ทำงบ และวิเคราะห์ผลต่าง",
+  "sum_en": "Finance and accounting work: journal entries, reconciliation, statements and variance analysis.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-frontend-design",
+  "name": "Frontend Design",
+  "by": "Anthropic",
+  "jobs": [
+   "design",
+   "dev"
+  ],
+  "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design",
+  "cmd": "/plugin install frontend-design@claude-plugins-official",
+  "sum": "ให้ Claude ออกแบบหน้าเว็บให้มีเอกลักษณ์ ไม่ดูเป็นงาน AI สำเร็จรูป",
+  "sum_en": "Helps Claude build distinctive web interfaces that avoid the generic AI look.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-design",
+  "name": "Design",
+  "by": "Anthropic",
+  "jobs": [
+   "design"
+  ],
+  "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design",
+  "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install design@knowledge-work-plugins",
+  "sum": "ช่วยวิจารณ์งานดีไซน์ ดูแล design system เขียนข้อความบนหน้าจอ และตรวจการเข้าถึง",
+  "sum_en": "Design critique, design system upkeep, UX writing and accessibility audits.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-figma",
+  "name": "Figma",
+  "by": "Figma",
+  "jobs": [
+   "design",
+   "dev"
+  ],
+  "url": "https://github.com/figma/mcp-server-guide",
+  "cmd": "/plugin install figma@claude-plugins-official",
+  "sum": "เปิดไฟล์ Figma ดึงข้อมูลคอมโพเนนต์และสี แล้วแปลงดีไซน์เป็นโค้ด",
+  "sum_en": "Open Figma files, read components and tokens, and turn designs into code.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-canva",
+  "name": "Canva",
+  "by": "Canva",
+  "jobs": [
+   "design",
+   "write"
+  ],
+  "url": "https://github.com/canva-sdks/canva-skills",
+  "cmd": "/plugin install canva@claude-plugins-official",
+  "sum": "สร้าง แก้ ย่อขยาย และตรวจงาน Canva ให้ตรงแบรนด์ผ่าน Claude",
+  "sum_en": "Create, edit, resize and brand-check Canva designs.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-marketing",
+  "name": "Marketing",
+  "by": "Anthropic",
+  "jobs": [
+   "write"
+  ],
+  "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing",
+  "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install marketing@knowledge-work-plugins",
+  "sum": "คิดคอนเทนต์ วางแคมเปญ ดูคู่แข่ง และสรุปผลแต่ละช่องทาง",
+  "sum_en": "Create content, plan campaigns, track competitors and report on results.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-brand-voice",
+  "name": "Brand Voice",
+  "by": "Tribe AI",
+  "jobs": [
+   "write"
+  ],
+  "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/partner-built/brand-voice",
+  "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install brand-voice@knowledge-work-plugins",
+  "sum": "หาน้ำเสียงของแบรนด์จากเอกสารที่มี แล้วใช้ตรวจงานเขียนของ AI",
+  "sum_en": "Finds your brand voice in existing documents and checks AI-written content against it.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-postiz",
+  "name": "Postiz",
+  "by": "Postiz",
+  "jobs": [
+   "write",
+   "video"
+  ],
+  "url": "https://github.com/gitroomhq/postiz-agent",
+  "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install postiz@knowledge-work-plugins",
+  "sum": "ตั้งเวลาโพสต์ อัปโหลดสื่อ และดูสถิติโซเชียลกว่า 28 แพลตฟอร์ม เช่น YouTube, TikTok และ Instagram",
+  "sum_en": "Schedule posts, upload media and track analytics on 28+ platforms, including YouTube, TikTok and Instagram.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-pdf-viewer",
+  "name": "PDF Viewer",
+  "by": "Anthropic",
+  "jobs": [
+   "docs"
+  ],
+  "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/pdf-viewer",
+  "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install pdf-viewer@knowledge-work-plugins",
+  "sum": "เปิด PDF มาขีดเขียน กรอกฟอร์ม และเซ็นชื่อ แล้วโหลดไฟล์กลับ",
+  "sum_en": "View, annotate, fill in and sign PDFs, then download the marked-up copy.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-notion",
+  "name": "Notion",
+  "by": "Notion",
+  "jobs": [
+   "docs",
+   "work"
+  ],
+  "url": "https://github.com/makenotion/claude-code-notion-plugin",
+  "cmd": "/plugin install notion@claude-plugins-official",
+  "sum": "ค้นหา สร้าง และแก้หน้าเอกสารหรือฐานข้อมูลใน Notion จาก Claude Code",
+  "sum_en": "Search, create and update Notion pages and databases from Claude Code.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-productivity",
+  "name": "Productivity",
+  "by": "Anthropic",
+  "jobs": [
+   "work"
+  ],
+  "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/productivity",
+  "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install productivity@knowledge-work-plugins",
+  "sum": "จัดการงาน วางแผนวัน และจำเรื่องสำคัญเกี่ยวกับงานของเรา",
+  "sum_en": "Manage tasks, plan your day and keep track of important work context.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-zapier",
+  "name": "Zapier",
+  "by": "Zapier",
+  "jobs": [
+   "work"
+  ],
+  "url": "https://github.com/zapier/zapier-mcp/tree/main/plugins/zapier",
+  "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install zapier@knowledge-work-plugins",
+  "sum": "ต่อ Claude เข้ากับแอปอื่นกว่า 8,000 แอปผ่าน Zapier",
+  "sum_en": "Connect Claude to 8,000+ apps through Zapier.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-superpowers",
+  "name": "Superpowers",
+  "by": "obra",
+  "jobs": [
+   "dev"
+  ],
+  "url": "https://github.com/obra/superpowers",
+  "cmd": "/plugin install superpowers@claude-plugins-official",
+  "sum": "สอน Claude ให้ทำงานเป็นขั้น ตั้งแต่คิดแผน เขียนเทสต์ แก้บั๊ก จนถึงรีวิวโค้ด",
+  "sum_en": "Teaches Claude a step-by-step way of working: brainstorming, tests, debugging and code review.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-code-review",
+  "name": "Code Review",
+  "by": "Anthropic",
+  "jobs": [
+   "dev"
+  ],
+  "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-review",
+  "cmd": "/plugin install code-review@claude-plugins-official",
+  "sum": "ใช้ผู้ช่วยหลายตัวตรวจ pull request และคัดเรื่องที่น่าจะแจ้งผิดออก",
+  "sum_en": "Several agents review a pull request, with scoring to filter out false alarms.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-commit-commands",
+  "name": "Commit Commands",
+  "by": "Anthropic",
+  "jobs": [
+   "dev"
+  ],
+  "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/commit-commands",
+  "cmd": "/plugin install commit-commands@claude-plugins-official",
+  "sum": "คำสั่งช่วย commit, push และเปิด pull request",
+  "sum_en": "Commands to commit, push and open a pull request.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-context7",
+  "name": "Context7",
+  "by": "Upstash",
+  "jobs": [
+   "dev"
+  ],
+  "url": "https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/context7",
+  "cmd": "/plugin install context7@claude-plugins-official",
+  "sum": "ดึงคู่มือและตัวอย่างโค้ดที่ตรงเวอร์ชันมาให้ Claude อ่านก่อนเขียน",
+  "sum_en": "Brings version-specific docs and code examples into Claude's context.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "plugin-playwright",
+  "name": "Playwright",
+  "by": "Microsoft",
+  "jobs": [
+   "dev"
+  ],
+  "url": "https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/playwright",
+  "cmd": "/plugin install playwright@claude-plugins-official",
+  "sum": "ให้ Claude เปิดเบราว์เซอร์ กดปุ่ม กรอกฟอร์ม และทดสอบเว็บเอง",
+  "sum_en": "Lets Claude drive a browser: click, fill in forms, take screenshots and test sites.",
+  "checked": "2026-12-25"
+ }
+]

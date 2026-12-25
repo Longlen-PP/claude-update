@@ -69,6 +69,22 @@ svg{flex:none;display:block}
 .chip svg{width:16px;height:16px;color:var(--cink)}
 .chip[aria-pressed=true]{background:var(--cfill);color:#fff;border-color:var(--cfill)}
 .chip[aria-pressed=true] svg{color:#fff}
+.jobs{gap:10px;padding:4px 2px 8px}
+.job{flex:none;width:104px;padding:0 0 9px;border:0;border-radius:16px;background:var(--card);box-shadow:var(--shadow);overflow:hidden;font:inherit;font-size:13px;font-weight:500;line-height:1.25;color:var(--ink);cursor:pointer}
+.job img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:7px}
+.job[aria-pressed=true]{outline:3px solid var(--cfill);outline-offset:-1px;color:var(--cink);font-weight:700}
+.seg.k3{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:8px}
+.tile.dev{background:light-dark(#efe5dd,#3a2c24);color:light-dark(#5a3a28,#f0c4a8)}
+.kh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:22px 4px 0}
+.kh h2{font-size:19px;margin:0}
+.kh span{font-size:13px;color:var(--mut)}
+.kinfo{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;align-items:center;background:var(--card);border-radius:18px;box-shadow:var(--shadow);overflow:hidden;margin-top:12px;font-size:14px;color:var(--mut)}
+.kinfo img{width:100%;height:100%;min-height:92px;object-fit:cover;display:block}
+.kinfo p{margin:0;padding:10px 12px 10px 0}
+.kinfo b{color:var(--ink)}
+.kd{flex:none;font-size:12px;font-weight:600;padding:3px 9px;border-radius:10px;background:var(--peach);color:var(--cink)}
+.empty img{width:min(260px,70%);height:auto;border-radius:22px;margin:0 auto 14px;display:block}
+.vhead img{width:clamp(100px,28vw,140px);aspect-ratio:3/2;object-fit:cover;border-radius:18px;display:block}
 .jl{font-size:13px;color:var(--mut);font-weight:500;margin:14px 0 -4px}
 .jsk{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:14px 16px 6px;margin-top:14px}
 .jsk h2{font-size:16px;margin:0 0 4px}
@@ -95,6 +111,11 @@ svg{flex:none;display:block}
 .card.unread::before,.feat.unread::before{content:"";position:absolute;right:14px;top:16px;width:9px;height:9px;border-radius:5px;background:var(--clay);box-shadow:0 0 0 3px var(--card)}
 .card>*:not(.tile){grid-column:2}
 .tile{grid-row:1/span 3;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--peach);color:var(--cink)}
+.card>.ph{grid-column:1/-1;display:block;width:calc(100% + 22px);height:auto;aspect-ratio:2/1;object-fit:cover;margin:-14px -8px 14px -14px;border-radius:20px 20px 0 0}
+.card.hp .tile{grid-row:2/span 3}
+.card.hp.unread::before{box-shadow:0 0 0 4px var(--card)}
+.compact .card>.ph{display:none}
+.cap{position:absolute;left:12px;bottom:10px;background:rgba(30,20,15,.62);color:#fff;font-size:12px;line-height:1;padding:6px 9px;border-radius:9px}
 .tile svg{width:26px;height:26px}
 .tile.skill{background:light-dark(#ffe9c7,#4a3518);color:light-dark(#9a5a00,#ffc46b)}
 .tile.news{background:light-dark(#fde0e0,#4a2224);color:light-dark(#b0303a,#ff9aa2)}
@@ -278,7 +299,7 @@ svg{flex:none;display:block}
   <div class="wrap ctl" id="ctl">
     <div class="seg" id="seg" role="group"></div>
     <div class="jl" data-i18n="jobL"></div>
-    <div class="row" id="jobs" role="group"></div>
+    <div class="row jobs" id="jobs" role="group"></div>
     <div class="row" id="chips" role="group"></div>
     <div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" data-i18n-ph="searchPh" data-i18n-aria="search"></div>
     <div class="filt" id="filt" role="status" hidden></div>
@@ -289,7 +310,9 @@ svg{flex:none;display:block}
 <section id="v-skills" hidden><div class="wrap">
   <div class="vhead"><div><h1 class="vt" data-i18n="skillsT"></h1><p class="vsub" data-i18n="skillsSub"></p></div><div id="skArt" aria-hidden="true"></div></div>
   <div class="jl" data-i18n="jobL"></div>
-  <div class="row" id="skg" role="group"></div>
+  <div class="row jobs" id="skg" role="group"></div>
+  <div class="seg k3" id="kseg" role="group"></div>
+  <div class="kinfo" id="kinfo"></div>
   <div class="warn" id="skWarn"></div>
   <div id="list-skills"></div>
 </div></section>
@@ -297,7 +320,7 @@ svg{flex:none;display:block}
 <section id="v-try" hidden><div class="wrap">
   <div class="vhead"><div><h1 class="vt" data-i18n="try"></h1><p class="vsub" data-i18n="trySub"></p></div><div id="tryArt" aria-hidden="true"></div></div>
   <div class="jl" data-i18n="jobL"></div>
-  <div class="row" id="tryg" role="group"></div>
+  <div class="row jobs" id="tryg" role="group"></div>
   <div id="list-try"></div>
 </div></section>
 
@@ -335,7 +358,7 @@ const LINKS=`<a href="https://claude.com/changelog" target="_blank" rel="noopene
 const FB='<a href="https://www.facebook.com/profile.php?id=61567201152137" target="_blank" rel="noopener">Claude Work TH</a>';
 const S={
 th:{locale:'th-TH',app:'Claude อัปเดต',heroSub:'ข่าว ฟีเจอร์ และสกิลใหม่ของ Claude สรุปไทยทุกวัน',loading:'กำลังโหลดข่าวล่าสุด…',daily:'อัปเดตทุกวัน',search:'ค้นหา',searchPh:'ค้นหา เช่น สกิล, Claude Code',
- feed:'ฟีด',exT:'ตัวอย่างการใช้งาน',exSim:'จำลอง',exYou:'คุณพิมพ์',exDo:'Claude ทำ',exGet:'ได้ผลลัพธ์',seeEx:'ดูตัวอย่างการใช้งาน',hasEx:'มีตัวอย่าง',skills:'สกิลดัง',skillsT:'สกิลดังจาก GitHub',skillsSub:'สกิลของ Claude ที่คนกดดาวเยอะที่สุด แยกตามสายงาน พร้อมคำสั่งติดตั้ง',jobL:'เลือกสายงานของคุณ',jobSk:n=>`สกิลดังสาย${n}`,jobAll:'ดูสกิลสายนี้ทั้งหมด →',grp:{all:'ทุกสาย',video:'ตัดต่อ/วิดีโอ',data:'Data',design:'ดีไซน์',write:'เขียน/การตลาด',docs:'เอกสาร/ออฟฟิศ',dev:'เขียนโค้ด',work:'ทั่วไป'},skWarn:'สกิลส่วนใหญ่ทำโดยคนนอก ไม่ใช่ Anthropic อ่าน README และดูโค้ดก่อนติดตั้งทุกครั้ง · พิมพ์คำสั่งใน Claude Code',onGh:'เปิดบน GitHub',offSk:'ทางการ',starsAt:d=>`ดาว ณ ${d}`,copyInst:'คัดลอกคำสั่งติดตั้ง',skEmptyT:'ยังไม่มีรายการสกิล',skEmptyS:'รายการจะขึ้นหลังงานอัปเดตรอบถัดไป',stars:'ดาว',try:'ลองเลย',saved:'เก็บไว้',set:'ตั้งค่า',menu:'เมนูหลัก',cats:'หมวด',filters:'ตัวกรอง',
+ feed:'ฟีด',exT:'ตัวอย่างการใช้งาน',exSim:'จำลอง',exYou:'คุณพิมพ์',exDo:'Claude ทำ',exGet:'ได้ผลลัพธ์',seeEx:'ดูตัวอย่างการใช้งาน',hasEx:'มีตัวอย่าง',skills:'เครื่องมือ',skillsT:'สกิลและปลั๊กอิน',skillsSub:'ของเสริมให้ Claude แยกตามสายงาน พร้อมคำสั่งติดตั้ง',kind:{all:'ทั้งหมด',skill:'สกิล',plugin:'ปลั๊กอิน'},kdH:{skill:'สกิลดังจาก GitHub',plugin:'ปลั๊กอินน่าใช้'},kdS:{skill:'เรียงตามดาว',plugin:'จากคลังของ Anthropic'},kInfo:'<b>สกิล</b> สอนวิธีทำงานเรื่องหนึ่งให้ Claude<br><b>ปลั๊กอิน</b> เป็นชุดสำเร็จ อาจมีทั้งสกิล คำสั่ง และตัวเชื่อมกับแอปอื่น',byL:n=>`โดย ${n}`,chkAt:d=>`ตรวจเมื่อ ${d}`,openPl:'ดูรายละเอียด',aiPic:'ภาพประกอบสร้างด้วย AI',jobL:'เลือกสายงานของคุณ',jobSk:n=>`เครื่องมือสาย ${n}`,jobAll:'ดูสกิลและปลั๊กอินสายนี้ →',grp:{all:'ทุกสาย',video:'ตัดต่อ/วิดีโอ',data:'Data',design:'ดีไซน์',write:'เขียน/การตลาด',docs:'เอกสาร/ออฟฟิศ',dev:'เขียนโค้ด',work:'ทั่วไป'},skWarn:'สกิลและปลั๊กอินหลายตัวทำโดยคนนอก ไม่ใช่ Anthropic อ่าน README และดูโค้ดก่อนติดตั้งทุกครั้ง · พิมพ์คำสั่งใน Claude Code',onGh:'เปิดบน GitHub',offSk:'ทางการ',starsAt:d=>`ดาว ณ ${d}`,copyInst:'คัดลอกคำสั่งติดตั้ง',skEmptyT:'ยังไม่มีรายการสกิล',skEmptyS:'รายการจะขึ้นหลังงานอัปเดตรอบถัดไป',stars:'ดาว',try:'ลองเลย',saved:'เก็บไว้',set:'ตั้งค่า',menu:'เมนูหลัก',cats:'หมวด',filters:'ตัวกรอง',
  trySub:'ทิปและคำสั่งจากข่าวล่าสุด กดคัดลอกแล้วเอาไปลองใน Claude ได้ทันที',savedSub:'เรื่องที่อยากกลับมาลอง จำไว้ในเครื่องนี้',
  langH:'ภาษา',langL:'ภาษาของแอปและเนื้อข่าว',display:'การแสดงผล',manage:'จัดการ',sources:'แหล่งข่าว',
  allRead:'ทำเครื่องหมายว่าอ่านแล้วทั้งหมด',showHelp:'แสดงคำอธิบายสัญลักษณ์อีกครั้ง',clrSaved:'ล้างรายการที่เก็บไว้',
@@ -355,7 +378,7 @@ th:{locale:'th-TH',app:'Claude อัปเดต',heroSub:'ข่าว ฟี�
  tRemoved:'เอาออกจากที่เก็บแล้ว',tSaved:'เก็บไว้แล้ว',tLink:'คัดลอกลิงก์แล้ว',tCopied:'คัดลอกแล้ว เอาไปวางใน Claude ได้เลย',tFail:'คัดลอกไม่ได้ ลองกดค้างที่ข้อความแทน',tAllRead:'อ่านแล้วทั้งหมด',undo:'เลิกทำ',tHelp:'คำอธิบายจะขึ้นที่หน้าฟีด',tNoSaved:'ยังไม่มีรายการที่เก็บไว้',tCleared:n=>`ล้าง ${n} รายการแล้ว`,
  cnt:(n,d)=>`มีทั้งหมด ${n} เรื่อง · อัปเดตถึง ${d}`,noEn:''},
 en:{locale:'en-GB',app:'Claude Updates',heroSub:'A daily digest of Claude news, features and skills',loading:'Loading the latest news…',daily:'Updated daily',search:'Search',searchPh:'Search, e.g. skills, Claude Code',
- feed:'Feed',exT:'How it works',exSim:'Example',exYou:'You type',exDo:'Claude does',exGet:'You get',seeEx:'See an example',hasEx:'Example',skills:'Top skills',skillsT:'Top skills on GitHub',skillsSub:'The most-starred Claude skills, grouped by field, with install commands',jobL:'Pick your field',jobSk:n=>`Top skills: ${n}`,jobAll:'See all skills in this field →',grp:{all:'All fields',video:'Video editing',data:'Data',design:'Design',write:'Writing/Marketing',docs:'Docs/Office',dev:'Coding',work:'General'},skWarn:'Most skills are made by third parties, not Anthropic. Read the README and check the code before installing · Run the commands in Claude Code',onGh:'Open on GitHub',offSk:'Official',starsAt:d=>`Stars as of ${d}`,copyInst:'Copy install command',skEmptyT:'No skills listed yet',skEmptyS:'The list fills in after the next update.',stars:'stars',try:'Try it',saved:'Saved',set:'Settings',menu:'Main menu',cats:'Categories',filters:'Filters',
+ feed:'Feed',exT:'How it works',exSim:'Example',exYou:'You type',exDo:'Claude does',exGet:'You get',seeEx:'See an example',hasEx:'Example',skills:'Tools',skillsT:'Skills and plugins',skillsSub:'Add-ons for Claude, grouped by field, with install commands',kind:{all:'All',skill:'Skills',plugin:'Plugins'},kdH:{skill:'Top skills on GitHub',plugin:'Useful plugins'},kdS:{skill:'By stars',plugin:'From Anthropic catalogs'},kInfo:'<b>A skill</b> teaches Claude how to do one kind of work<br><b>A plugin</b> is a bundle that can hold skills, commands and connections to other apps',byL:n=>`By ${n}`,chkAt:d=>`Checked ${d}`,openPl:'View details',aiPic:'AI-generated picture',jobL:'Pick your field',jobSk:n=>`Tools: ${n}`,jobAll:'See skills and plugins in this field →',grp:{all:'All fields',video:'Video editing',data:'Data',design:'Design',write:'Writing/Marketing',docs:'Docs/Office',dev:'Coding',work:'General'},skWarn:'Many skills and plugins are made by third parties, not Anthropic. Read the README and check the code before installing · Run the commands in Claude Code',onGh:'Open on GitHub',offSk:'Official',starsAt:d=>`Stars as of ${d}`,copyInst:'Copy install command',skEmptyT:'No skills listed yet',skEmptyS:'The list fills in after the next update.',stars:'stars',try:'Try it',saved:'Saved',set:'Settings',menu:'Main menu',cats:'Categories',filters:'Filters',
  trySub:'Tips and commands from recent news. Copy one and try it in Claude right away.',savedSub:'Things to come back to, kept on this device',
  langH:'Language',langL:'App and news language',display:'Display',manage:'Manage',sources:'Sources',
  allRead:'Mark all as read',showHelp:'Show the legend again',clrSaved:'Clear saved items',
@@ -441,8 +464,8 @@ const HERO=`<svg viewBox="0 0 200 170">
  <g filter="url(#sh)" class="flt"><rect x="128" y="34" width="60" height="34" rx="11" fill="#fff"/><circle cx="145" cy="51" r="4" fill="#e8794f"/><circle cx="158" cy="51" r="4" fill="#f2a283"/><circle cx="171" cy="51" r="4" fill="#f6d3c1"/></g>
  <g filter="url(#sh)" class="flt2"><rect x="4" y="92" width="58" height="34" rx="11" fill="#2b1d16"/><path d="M22 103l-7 6 7 6M44 103l7 6-7 6" stroke="#ff9f78" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
  ${spark(170,110,1.1,'#e8794f')}${spark(18,40,.8,'#f2a283')}${spark(186,150,.5,'#e8794f')}</svg>`;
-const EMPTY=`<svg class="big" viewBox="0 0 200 130"><ellipse cx="100" cy="118" rx="70" ry="8" fill="#e8794f" opacity=".15"/><g filter="url(#sh)"><rect x="50" y="20" width="100" height="86" rx="14" fill="url(#gW)"/>${lines(64,40,72,3)}<rect x="64" y="80" width="40" height="14" rx="7" fill="#e8794f"/></g><g class="flt"><circle cx="150" cy="30" r="18" fill="#fff" filter="url(#sh)"/><path d="M143 30h14M150 23v14" stroke="#e8794f" stroke-width="3.5" stroke-linecap="round"/></g>${spark(36,50,.9,'#f2a283')}${spark(170,90,.6,'#e8794f')}</svg>`;
-const SKART=`<svg viewBox="0 0 130 100"><g filter="url(#sh)"><rect x="14" y="20" width="80" height="62" rx="12" fill="#fff"/><rect x="24" y="32" width="18" height="18" rx="5" fill="#dff1ea"/><rect x="48" y="34" width="36" height="6" rx="3" fill="#f2a283"/><rect x="48" y="44" width="24" height="5" rx="2.5" fill="#f6d3c1"/><rect x="24" y="58" width="60" height="14" rx="5" fill="#2b1d16"/><rect x="30" y="63" width="34" height="4" rx="2" fill="#ffd9a8"/></g><g class="flt" filter="url(#sh)"><circle cx="100" cy="28" r="20" fill="#fff3d6"/><path transform="translate(88 16) scale(1)" d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="#f0a92e"/></g>${spark(116,80,.7,'#e8794f')}${spark(8,16,.6,'#f2a283')}</svg>`;
+const EMPTY='<img src="img/empty.webp" alt="" width="960" height="640" decoding="async">';
+const SKART='<img src="img/cat-plugin.webp" alt="" decoding="async">';
 const MOCK={
  chart:`<svg viewBox="0 0 300 140"><rect width="300" height="140" fill="#fff8f3"/><g>${[0,1,2].map(i=>`<rect x="${14+i*94}" y="12" width="84" height="34" rx="8" fill="#fff" stroke="#f6d3c1"/><rect x="${22+i*94}" y="20" width="30" height="5" rx="2.5" fill="#f2a283"/><rect x="${22+i*94}" y="30" width="44" height="9" rx="4" fill="${['#e8794f','#2b1d16','#3fa37c'][i]}"/>`).join('')}</g><rect x="14" y="56" width="178" height="72" rx="8" fill="#fff" stroke="#f6d3c1"/>${[30,44,26,52,40,58,48].map((h,i)=>`<rect x="${26+i*23}" y="${120-h}" width="14" height="${h}" rx="3" fill="${i===5?'#e8794f':'#f6c3aa'}"/>`).join('')}<rect x="200" y="56" width="86" height="72" rx="8" fill="#fff" stroke="#f6d3c1"/>${[0,1,2,3].map(i=>`<rect x="208" y="${66+i*15}" width="${62-i*12}" height="8" rx="4" fill="${i?'#f6d3c1':'#e8794f'}"/>`).join('')}</svg>`,
  video:`<svg viewBox="0 0 300 140"><rect width="300" height="140" fill="#231914"/><rect x="60" y="10" width="180" height="88" rx="8" fill="url(#gA)"/><circle cx="150" cy="54" r="18" fill="#fff" opacity=".92"/><path d="M144 45l15 9-15 9z" fill="#e8794f"/><rect x="88" y="80" width="124" height="10" rx="5" fill="#231914" opacity=".55"/><rect x="14" y="108" width="272" height="22" rx="5" fill="#3a2a22"/>${[[18,60,'#e8794f'],[82,90,'#f2a283'],[176,50,'#ffbd4a'],[230,52,'#e8794f']].map(([x,w,c])=>`<rect x="${x}" y="112" width="${w}" height="14" rx="3" fill="${c}"/>`).join('')}<rect x="140" y="104" width="2" height="30" fill="#fff"/></svg>`,
@@ -468,7 +491,9 @@ const TRYART=`<svg viewBox="0 0 130 100"><g filter="url(#sh)"><rect x="10" y="16
 const GRPK=['all','video','data','design','write','docs','dev','work'];P.dev=P.code;
 const jobsOf=x=>Array.isArray(x.jobs)&&x.jobs.length?x.jobs:[x.group||'work'];
 const inJob=x=>skGrp==='all'||jobsOf(x).includes(skGrp);
-let skills=[],skGrp='all',items=[],state='loading',view='home',cat='all',prods=[],flt={},q='',saved=[],read=[],pref={tips:true},helpOff=false,cur=null,lastSeen='';
+P.plugin='<path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/>';
+const KINDS=['all','skill','plugin'];
+let kind='all',skills=[],skGrp='all',items=[],state='loading',view='home',cat='all',prods=[],flt={},q='',saved=[],read=[],pref={tips:true},helpOff=false,cur=null,lastSeen='';
 try{
   saved=JSON.parse(localStorage.getItem('cn-saved')||'[]');
   read=JSON.parse(localStorage.getItem('cn-read')||'[]');
@@ -494,6 +519,7 @@ const OFF=['claude.com','anthropic.com','claude.ai'];
 const official=it=>it.src?it.src==='official':OFF.some(h=>host(it.url)===h||host(it.url).endsWith('.'+h));
 const srcLabel=it=>it.srcName||(official(it)?'Anthropic':host(it.url));
 const catK=c=>T('cat')[c]?c:'feature';
+const photo=it=>/^ph-[a-z0-9-]+$/.test(it.photo||'')?it.photo:'';
 const PIC=k=>`<img src="img/${k}.webp" alt="" decoding="async">`;
 const catL=c=>({th:{feature:'ฟีเจอร์',skill:'สกิล',news:'ข่าว'},en:{feature:'Feature',skill:'Skill',news:'News'}})[lang][c]||c;
 const L=(it,f)=>lang==='en'&&it[f+'_en']?it[f+'_en']:it[f];
@@ -531,12 +557,12 @@ const tipBox=it=>`<div class="tip">${sv(P.bulb,0,18)}<span><b>${T('howTry')}</b>
 const term=it=>`<div class="term"><div class="tb"><i></i><i></i><i></i><span>${esc(T('prod')[it.prod]||'Claude')}</span><button class="ib" data-cp="${esc(it.id)}" aria-label="${T('copyCmd')}">${sv(P.copy,0,20)}</button></div><code>${esc(it.cmd)}</code></div>`;
 function card(it){
   const k=catK(it.cat);
-  return `<article class="card${read.includes(it.id)?'':' unread'}"><div class="tile ${k}">${I(k)}</div>
+  return `<article class="card${photo(it)?' hp':''}${read.includes(it.id)?'':' unread'}">${photo(it)?`<img class="ph" src="img/${photo(it)}.webp" alt="" width="1080" height="720" loading="lazy" decoding="async">`:''}<div class="tile ${k}">${I(k)}</div>
 ${tagHTML(it)}<h3><button class="open" data-id="${esc(it.id)}">${unv(it)}${esc(L(it,'title'))}</button></h3><p>${esc(L(it,'sum'))}</p>${pref.tips&&it.tip?tipBox(it):''}
 ${actHTML(it)}</article>`;
 }
 function feat(it){
-  return `<article class="feat${read.includes(it.id)?'':' unread'}"><div class="pic" aria-hidden="true">${PIC('cat-'+catK(it.cat))}</div><div class="body"><span class="lbl">${sv(P.feature,0,14)}${T('latest')} · ${esc(dayName(it.date))}</span>${tagHTML(it)}<h3><button class="open" data-id="${esc(it.id)}">${unv(it)}${esc(L(it,'title'))}</button></h3><p>${esc(L(it,'sum'))}</p></div>${actHTML(it)}</article>`;
+  return `<article class="feat${read.includes(it.id)?'':' unread'}"><div class="pic" aria-hidden="true">${PIC(photo(it)||'cat-'+catK(it.cat))}</div><div class="body"><span class="lbl">${sv(P.feature,0,14)}${T('latest')} · ${esc(dayName(it.date))}</span>${tagHTML(it)}<h3><button class="open" data-id="${esc(it.id)}">${unv(it)}${esc(L(it,'title'))}</button></h3><p>${esc(L(it,'sum'))}</p></div>${actHTML(it)}</article>`;
 }
 function days(list){
   let last='',h='';
@@ -552,12 +578,16 @@ function gate(){
   if(state==='empty')return emptyBox(T('emptyT'),T('emptyS'));
   return '';
 }
-function jobRow(id){const e=$(id),l=e.scrollLeft;e.setAttribute('aria-label',T('jobL'));e.innerHTML=GRPK.map(k=>`<button class="chip" data-grp="${k}" aria-pressed="${skGrp===k}">${k==='all'?'':sv(P[k],0,16)}${T('grp')[k]}</button>`).join('');e.scrollLeft=l}
+function jobRow(id){const e=$(id),l=e.scrollLeft;e.setAttribute('aria-label',T('jobL'));if(!e.firstChild)e.innerHTML=GRPK.map(k=>`<button class="job" data-grp="${k}"><img src="img/th-${k}.webp" alt="" width="264" height="176" decoding="async"><span></span></button>`).join('');for(const b of e.children){b.setAttribute('aria-pressed',skGrp===b.dataset.grp);b.lastChild.textContent=T('grp')[b.dataset.grp]}e.scrollLeft=l}
+const byStar=l=>[...l].sort((a,b)=>(b.stars||0)-(a.stars||0));
+const toolG=x=>{const g=jobsOf(x)[0];return x.group||(P[g]?g:'work')};
+const toolU=x=>safe(x.url)||'https://github.com/'+x.repo;
 function jobSkills(){
   if(skGrp==='all'||q||cat==='news'||cat==='feature')return '';
-  const s=skills.filter(inJob).sort((a,b)=>(b.stars||0)-(a.stars||0)).slice(0,3);if(!s.length)return '';
-  return `<div class="jsk"><h2>${esc(T('jobSk')(T('grp')[skGrp]))}</h2>${s.map(x=>`<button class="js" data-skex="${esc(x.id)}"><b>${esc(x.name)}<span>${sv(P.star,'currentColor',13)}${esc(kfmt(x.stars))}</span></b><small>${esc(lang==='en'&&x.sum_en?x.sum_en:x.sum)}</small></button>`).join('')}<button class="jm" data-view="skills">${T('jobAll')}</button></div>`;
+  const f=skills.filter(inJob),s=[...byStar(f.filter(x=>x.kind!=='plugin')).slice(0,2),...f.filter(x=>x.kind==='plugin').slice(0,2)];if(!s.length)return '';
+  return `<div class="jsk"><h2>${esc(T('jobSk')(T('grp')[skGrp]))}</h2>${s.map(x=>`<button class="js" data-skex="${esc(x.id)}"><b>${esc(x.name)}<span>${x.kind==='plugin'?`${sv(P.plugin,0,14)}${T('kind').plugin}`:`${sv(P.star,'currentColor',13)}${esc(kfmt(x.stars))}`}</span></b><small>${esc(lang==='en'&&x.sum_en?x.sum_en:x.sum)}</small></button>`).join('')}<button class="jm" data-view="skills">${T('jobAll')}</button></div>`;
 }
+function toolCard(x,i){const pl=x.kind==='plugin',u=toolU(x);return `<div class="sk">${pl?'':`<span class="rk">${i+1}</span>`}<div class="hd"><div class="tile ${esc(toolG(x))}">${I(toolG(x))}</div><div><h2>${esc(x.name)}</h2><div class="repo">${pl?esc(T('byL')(x.by)):esc(x.repo)}${x.official?` · <b style="color:var(--cink)">${T('offSk')}</b>`:''}</div></div>${pl?`<span class="kd">${T('kind').plugin}</span>`:`<span class="stars" aria-label="${esc(kfmt(x.stars))} ${T('stars')}">${sv(P.star,'currentColor',15)}${esc(kfmt(x.stars))}</span>`}</div><p>${esc(lang==='en'&&x.sum_en?x.sum_en:x.sum)}</p>${x.ex?`<button class="exb" data-skex="${esc(x.id)}">${sv(P.feature,0,16)}${T('seeEx')}</button>`:''}${x.cmd?`<div class="term"><div class="tb"><i></i><i></i><i></i><span>Claude Code</span><button class="ib" data-skcp="${esc(x.id)}" aria-label="${T('copyInst')}">${sv(P.copy,0,20)}</button></div><code>${esc(x.cmd)}</code></div>`:''}<div class="ft"><a href="${esc(u)}" target="_blank" rel="noopener">${sv(P.gh,0,18)}${pl?T('openPl'):T('onGh')} ${sv(P.out,0,16)}</a><small>${x.checked?esc(T(pl?'chkAt':'starsAt')(fmt(x.checked))):''}</small></div></div>`}
 function render(){
   items.sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(a.id).localeCompare(String(b.id)));
   document.body.classList.toggle('compact',!!pref.compact);
@@ -591,8 +621,11 @@ function render(){
     jobRow('skg');
     $('skWarn').innerHTML=`${I('shield')}<span>${T('skWarn')}</span>`;
     $('skWarn').hidden=!!g;
-    const list=skills.filter(inJob).sort((a,b)=>(b.stars||0)-(a.stars||0));
-    $('list-skills').innerHTML=g||(list.length?list.map((x,i)=>{const u='https://github.com/'+x.repo;return `<div class="sk"><span class="rk">${i+1}</span><div class="hd"><div class="tile ${esc(x.group)}">${I(P[x.group]?x.group:'skill')}</div><div><h2>${esc(x.name)}</h2><div class="repo">${esc(x.repo)}${x.official?` · <b style="color:var(--cink)">${T('offSk')}</b>`:''}</div></div><span class="stars" aria-label="${esc(kfmt(x.stars))} ${T('stars')}">${sv(P.star,'currentColor',15)}${esc(kfmt(x.stars))}</span></div><p>${esc(lang==='en'&&x.sum_en?x.sum_en:x.sum)}</p>${x.ex?`<button class="exb" data-skex="${esc(x.id)}">${sv(P.feature,0,16)}${T('seeEx')}</button>`:''}${x.cmd?`<div class="term"><div class="tb"><i></i><i></i><i></i><span>Claude Code</span><button class="ib" data-skcp="${esc(x.id)}" aria-label="${T('copyInst')}">${sv(P.copy,0,20)}</button></div><code>${esc(x.cmd)}</code></div>`:''}<div class="ft"><a href="${esc(u)}" target="_blank" rel="noopener">${sv(P.gh,0,18)}${T('onGh')} ${sv(P.out,0,16)}</a><small>${x.checked?esc(T('starsAt')(fmt(x.checked))):''}</small></div></div>`}).join(''):emptyBox(T('skEmptyT'),T('skEmptyS')));
+    $('kseg').setAttribute('aria-label',T('skillsT'));
+    $('kseg').innerHTML=KINDS.map(k=>`<button data-kind="${k}" aria-pressed="${kind===k}">${sv(P[k],0,16)}${T('kind')[k]}</button>`).join('');
+    $('kinfo').innerHTML=`<img src="img/cat-skill.webp" alt="" decoding="async"><p>${T('kInfo')}</p>`;$('kinfo').hidden=!!g||kind!=='all'||skGrp!=='all';
+    const list=skills.filter(inJob),sec=k=>{const l=list.filter(x=>(x.kind||'skill')===k);return (kind==='all'||kind===k)&&l.length?`<div class="kh"><h2>${T('kdH')[k]}</h2><span>${T('kdS')[k]}</span></div>`+(k==='skill'?byStar(l):l).map(toolCard).join(''):''},out=sec('plugin')+sec('skill');
+    $('list-skills').innerHTML=g||(out||emptyBox(T('skEmptyT'),T('skEmptyS')));
   }
   if(view==='try'){
     jobRow('tryg');
@@ -620,7 +653,7 @@ function openSheet(id,refresh){
   cur=id;markRead(id);
   const u=safe(it.url),on=saved.includes(id);
   const sh=$('sheet');
-  sh.innerHTML=`<div class="pic" aria-hidden="true">${PIC('cat-'+catK(it.cat))}<div class="grab"></div></div><button class="ib sh-x" data-close="1" aria-label="${T('close')}">${I('x')}</button><div class="in">${tagHTML(it,1)}
+  sh.innerHTML=`<div class="pic" aria-hidden="true">${PIC(photo(it)||'cat-'+catK(it.cat))}<div class="grab"></div>${photo(it)?`<span class="cap">${T('aiPic')}</span>`:''}</div><button class="ib sh-x" data-close="1" aria-label="${T('close')}">${I('x')}</button><div class="in">${tagHTML(it,1)}
 <h2 id="sh-t">${esc(L(it,'title'))}</h2><p>${esc(L(it,'sum'))}</p>${infog(it)}${it.tip?tipBox(it):''}${it.cmd?term(it):''}<div class="host">${T('source')}${esc(srcLabel(it))}${official(it)?'':T('extNote')}</div>
 <div class="acts">${u?`<a class="pri" href="${esc(u)}" target="_blank" rel="noopener">${T('openSrc')} ${sv(P.out,0,18)}</a>`:'<span></span>'}<button class="sec${on?' on-save':''}" data-save="${esc(id)}" aria-pressed="${on}">${sv(P.save,on?'currentColor':'none',20)}${on?T('isSaved'):T('saveBtn')}</button><button class="sec" data-copy="${esc(id)}">${sv(P.link,0,20)}${T('linkBtn')}</button></div></div>`;
   sh.inert=false;sh.classList.add('on');$('scrim').classList.add('on');
@@ -632,9 +665,9 @@ function openSkill(id,refresh){
   const x=skills.find(i=>i.id===id);if(!x)return;
   if(!refresh)lastFocus=document.activeElement;
   cur='sk:'+id;
-  const u='https://github.com/'+x.repo,g=P[x.group]?x.group:'skill';
+  const pl=x.kind==='plugin',u=toolU(x),g=toolG(x);
   const sh=$('sheet');
-  sh.innerHTML=`<div class="pic" aria-hidden="true">${PIC('grp-'+(['data','video','design','docs','write','work'].includes(x.group)?x.group:'work'))}<div class="grab"></div></div><button class="ib sh-x" data-close="1" aria-label="${T('close')}">${I('x')}</button><div class="in"><div class="sk-h"><div class="tile ${esc(g)}">${I(g)}</div><div><h2 id="sh-t" style="margin:0">${esc(x.name)}</h2><div class="repo" style="color:var(--mut);font-size:13px">${esc(x.repo)} · ${sv(P.star,'currentColor',13).replace('<svg','<svg style="display:inline;vertical-align:-1px"')} ${esc(kfmt(x.stars))}</div></div></div><p>${esc(lang==='en'&&x.sum_en?x.sum_en:x.sum)}</p>${infog(x)}${x.cmd?`<div class="term" style="margin-bottom:14px"><div class="tb"><i></i><i></i><i></i><span>Claude Code</span><button class="ib" data-skcp="${esc(x.id)}" aria-label="${T('copyInst')}">${sv(P.copy,0,20)}</button></div><code>${esc(x.cmd)}</code></div>`:''}<div class="acts" style="grid-template-columns:1fr"><a class="pri" href="${esc(u)}" target="_blank" rel="noopener">${sv(P.gh,0,18)}${T('onGh')} ${sv(P.out,0,18)}</a></div></div>`;
+  sh.innerHTML=`<div class="pic" aria-hidden="true">${PIC(pl?'cat-plugin':'grp-'+(GRPK.includes(x.group)?x.group:'work'))}<div class="grab"></div></div><button class="ib sh-x" data-close="1" aria-label="${T('close')}">${I('x')}</button><div class="in"><div class="sk-h"><div class="tile ${esc(g)}">${I(g)}</div><div><h2 id="sh-t" style="margin:0">${esc(x.name)}</h2><div class="repo" style="color:var(--mut);font-size:13px">${pl?`${T('kind').plugin} · ${esc(T('byL')(x.by))}`:`${esc(x.repo)} · ${sv(P.star,'currentColor',13).replace('<svg','<svg style="display:inline;vertical-align:-1px"')} ${esc(kfmt(x.stars))}`}</div></div></div><p>${esc(lang==='en'&&x.sum_en?x.sum_en:x.sum)}</p>${infog(x)}${x.cmd?`<div class="term" style="margin-bottom:14px"><div class="tb"><i></i><i></i><i></i><span>Claude Code</span><button class="ib" data-skcp="${esc(x.id)}" aria-label="${T('copyInst')}">${sv(P.copy,0,20)}</button></div><code>${esc(x.cmd)}</code></div>`:''}<div class="acts" style="grid-template-columns:1fr"><a class="pri" href="${esc(u)}" target="_blank" rel="noopener">${sv(P.gh,0,18)}${T('onGh')} ${sv(P.out,0,18)}</a></div></div>`;
   sh.inert=false;sh.classList.add('on');$('scrim').classList.add('on');
   for(const s of document.querySelectorAll('main,.nav,.bar'))s.inert=true;
   if(!refresh){sh.scrollTop=0;sh.focus()}
@@ -647,7 +680,7 @@ function closeSheet(){
 }
 
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-lang],[data-grp],[data-skcp],[data-skex],[data-save],[data-copy],[data-cp],[data-view],[data-cat],[data-prod],[data-flt],[data-pref],[data-clear],[data-help],[data-retry],[data-undo],[data-close],[data-id]');
+  const t=e.target.closest('[data-lang],[data-kind],[data-grp],[data-skcp],[data-skex],[data-save],[data-copy],[data-cp],[data-view],[data-cat],[data-prod],[data-flt],[data-pref],[data-clear],[data-help],[data-retry],[data-undo],[data-close],[data-id]');
   if(!t)return;
   const d=t.dataset;
   if(d.lang){lang=d.lang;keep();applyStatic();render();if(cur)String(cur).startsWith('sk:')?openSkill(cur.slice(3),true):openSheet(cur,true);return}
@@ -657,6 +690,7 @@ document.addEventListener('click',e=>{
   if(d.close){closeSheet();return}
   if(d.view){view=d.view;closeSheet();render();scrollTo({top:0});return}
   if(d.cat){cat=d.cat;keep();render();return}
+  if(d.kind){kind=d.kind;render();return}
   if(d.grp){skGrp=d.grp;keep();render();return}
   if(d.skex){openSkill(d.skex);return}
   if(d.skcp){const x=skills.find(i=>i.id===d.skcp);if(x)copyText(x.cmd,T('tCopied'));return}
@@ -704,9 +738,9 @@ const getJ=n=>fetch(`data/${n}.json?t=${Date.now()}`,{cache:'no-store'}).then(r=
 let loadedAt=0;
 async function load(first){
   try{
-    const [n,s]=await Promise.all([getJ('news'),getJ('skills').catch(()=>skills)]);
+    const [n,s,p]=await Promise.all([getJ('news'),getJ('skills').catch(()=>skills.filter(x=>x.kind!=='plugin')),getJ('plugins').catch(()=>skills.filter(x=>x.kind==='plugin'))]);
     clearTimeout(timer);loadedAt=Date.now();
-    skills=Array.isArray(s)?s:[];items=Array.isArray(n)?n:[];
+    skills=[...(Array.isArray(s)?s:[]),...(Array.isArray(p)?p:[]).map(x=>({...x,kind:'plugin'}))];items=Array.isArray(n)?n:[];
     state=items.length?'ready':'empty';
     if(cur&&!String(cur).startsWith('sk:')&&!items.some(i=>i.id===cur))closeSheet();
     render();
