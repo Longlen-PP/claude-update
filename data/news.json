@@ -42,7 +42,22 @@
   "url": "https://platform.claude.com/docs/en/release-notes/overview",
   "jobs": [
    "work"
-  ]
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "แก้โค้ดนี้ให้เรียก Fable 5.2 แบบโหมดเร็ว",
+   "ask_en": "Update this code to call Fable 5.2 in fast mode",
+   "do": [
+    "เปลี่ยนชื่อโมเดลเป็น Fable 5.2",
+    "ใส่ค่า speed: \"fast\""
+   ],
+   "do_en": [
+    "Switches the model to Fable 5.2",
+    "Adds speed: \"fast\""
+   ],
+   "out": "โค้ดที่เรียก Fable 5.2 โหมดเร็ว",
+   "out_en": "Code that calls Fable 5.2 in fast mode"
+  }
  },
  {
   "id": "2026-11-12-code-mode",
@@ -87,7 +102,22 @@
   "url": "https://platform.claude.com/docs/en/release-notes/overview",
   "jobs": [
    "dev"
-  ]
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "หาให้หน่อยว่าโปรเจกต์นี้ยังเรียก Opus 4.5 ตรงไหนบ้าง",
+   "ask_en": "Find where this project still calls Opus 4.5",
+   "do": [
+    "ค้นชื่อโมเดลในทุกไฟล์",
+    "บอกจุดที่ต้องเปลี่ยนก่อน 22 ม.ค. 2027"
+   ],
+   "do_en": [
+    "Searches every file for the model name",
+    "Lists what to change before 22 Jan 2027"
+   ],
+   "out": "รายการจุดที่ต้องย้ายไปรุ่นใหม่",
+   "out_en": "A list of places to move to a newer model"
+  }
  },
  {
   "id": "2026-11-24-mcp-skills",
@@ -132,7 +162,22 @@
   "url": "https://platform.claude.com/docs/en/release-notes/overview",
   "jobs": [
    "dev"
-  ]
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "โค้ดนี้ยังใช้ Sonnet 4.5 อยู่ เปลี่ยนเป็นรุ่นใหม่ให้หน่อย",
+   "ask_en": "This code still uses Sonnet 4.5. Move it to a newer model",
+   "do": [
+    "หาจุดที่เรียก Sonnet 4.5",
+    "เปลี่ยนเป็นรุ่นที่ยังใช้ได้"
+   ],
+   "do_en": [
+    "Finds calls to Sonnet 4.5",
+    "Switches them to a current model"
+   ],
+   "out": "โค้ดที่ไม่เรียกรุ่นที่ปิดไปแล้ว",
+   "out_en": "Code that no longer calls the retired model"
+  }
  },
  {
   "id": "2026-12-03-cc-repo-skills",
@@ -242,7 +287,22 @@
   "url": "https://claude.com/changelog",
   "jobs": [
    "work"
-  ]
+  ],
+  "ex": {
+   "k": "chat",
+   "ask": "@Claude ช่วยสรุปเธรดนี้และบอกว่าใครต้องทำอะไรต่อ",
+   "ask_en": "@Claude summarise this thread and list who does what next",
+   "do": [
+    "อ่านคำขอในเธรด",
+    "ลงเช็กลิสต์และอัปเดตให้เห็นระหว่างทำ"
+   ],
+   "do_en": [
+    "Reads the request in the thread",
+    "Posts a checklist and keeps it updated"
+   ],
+   "out": "ผลงานตอบกลับในเธรดเดิม ทั้งทีมเห็นพร้อมกัน",
+   "out_en": "The result in the same thread, where the team can see it"
+  }
  },
  {
   "id": "2026-12-09-async-tools",
@@ -381,7 +441,24 @@
   "url": "https://claude.com/changelog",
   "jobs": [
    "work"
-  ]
+  ],
+  "ex": {
+   "k": "chat",
+   "ask": "ช่วยดูอีเมลกับปฏิทินของฉัน มีอะไรต้องจัดการบ้าง",
+   "ask_en": "Watch my email and calendar. What needs handling?",
+   "do": [
+    "เช็กเครื่องมือที่เชื่อมไว้ เช่น อีเมลและปฏิทิน",
+    "หยิบงานที่ควรทำขึ้นมา",
+    "ถามก่อนทำเรื่องสำคัญ เช่น ส่งอีเมล"
+   ],
+   "do_en": [
+    "Checks connected tools such as email and calendar",
+    "Picks up tasks that need doing",
+    "Checks with you before important steps such as sending email"
+   ],
+   "out": "งานที่ต้องจัดการ พร้อมจุดที่รอให้คุณตัดสินใจ",
+   "out_en": "Tasks to handle, with the ones waiting for your decision"
+  }
  },
  {
   "id": "2026-12-11-cc-2-1-346",
@@ -424,7 +501,22 @@
   "url": "https://claude.com/changelog",
   "jobs": [
    "work"
-  ]
+  ],
+  "ex": {
+   "k": "ui",
+   "ask": "เปิด Settings > Desktop app ในเครื่องที่เคยใช้ Dispatch",
+   "ask_en": "Open Settings > Desktop app on the computer you used with Dispatch",
+   "do": [
+    "แสดงตัวเลือกเก็บข้อมูลเดิม",
+    "งานตั้งเวลาที่ Dispatch สร้างไว้จะไม่ทำงานแล้ว"
+   ],
+   "do_en": [
+    "Shows options for saving your data",
+    "Scheduled tasks made by Dispatch no longer run"
+   ],
+   "out": "ข้อมูลเดิมที่เก็บไว้ แล้วย้ายไปใช้ Cowork บนคลาวด์หรือ Projects",
+   "out_en": "Your saved data, ready to move to cloud Cowork or Projects"
+  }
  },
  {
   "id": "2026-12-11-m365-full-files",
@@ -439,7 +531,22 @@
   "url": "https://claude.com/changelog",
   "jobs": [
    "docs"
-  ]
+  ],
+  "ex": {
+   "k": "doc",
+   "ask": "เปิดไฟล์รายงานยอดขายใน Microsoft 365 แล้วสรุปให้หน่อย",
+   "ask_en": "Open the sales report in Microsoft 365 and summarise it",
+   "do": [
+    "ขอไฟล์เต็มจาก Microsoft 365",
+    "ทำงานบนสำเนาที่บันทึกไว้ในแชท"
+   ],
+   "do_en": [
+    "Requests the full file from Microsoft 365",
+    "Works from a copy saved in the session"
+   ],
+   "out": "สรุปจากไฟล์เต็ม ไม่ใช่แค่ข้อความที่ดึงออกมา",
+   "out_en": "A summary based on the full file, not just its text"
+  }
  },
  {
   "id": "2026-12-13-vscode-build",
@@ -521,7 +628,22 @@
   "url": "https://code.claude.com/docs/en/changelog",
   "jobs": [
    "dev"
-  ]
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "/eval-builder",
+   "ask_en": "/eval-builder",
+   "do": [
+    "หยิบ PR เก่าในโปรเจกต์มาเป็นข้อสอบ",
+    "ลองให้ /code-review ตรวจ PR เหล่านั้น"
+   ],
+   "do_en": [
+    "Uses past pull requests as test cases",
+    "Runs /code-review against them"
+   ],
+   "out": "ผลว่า /code-review ตรวจโค้ดของคุณได้ดีแค่ไหน",
+   "out_en": "How well /code-review does on your code"
+  }
  },
  {
   "id": "2026-12-14-claude-design-built-in",
@@ -536,7 +658,22 @@
   "url": "https://claude.com/changelog/claude-design-built-into-claude",
   "jobs": [
    "design"
-  ]
+  ],
+  "ex": {
+   "k": "ui",
+   "ask": "ออกแบบหน้าเมนูร้านกาแฟให้หน่อย",
+   "ask_en": "Design a menu page for a coffee shop",
+   "do": [
+    "เริ่มงานออกแบบจากแชทได้เลย",
+    "เปิดงานบนผืนผ้าใบเต็มจอ"
+   ],
+   "do_en": [
+    "Starts the design right from the chat",
+    "Opens it on a full canvas"
+   ],
+   "out": "หน้าเมนูที่ดูและแก้ต่อได้ใน Claude",
+   "out_en": "A menu page you can view and keep editing in Claude"
+  }
  },
  {
   "id": "2026-12-14-free-artifacts-charts",
@@ -551,12 +688,27 @@
   "tip_en": "Ask Claude to turn your data into a chart Artifact, then reuse it by changing only the numbers.",
   "title": "แพ็กเกจฟรีก็สร้างกราฟและอินโฟกราฟิกเคลื่อนไหวด้วย Artifacts ได้",
   "title_en": "Free plan can make charts and animated infographics with Artifacts",
-  "url": "https://www.facebook.com/profile.php?id=61567201152137",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Hxtu1Q1RhLau8PZNvQwTECW9D7rX4KDfdbc5NwYU69dvorZaKqhQ2E26YqFfogf4l&id=61567201152137",
   "jobs": [
    "data",
    "design",
    "video"
-  ]
+  ],
+  "ex": {
+   "k": "chart",
+   "ask": "ทำกราฟแท่งยอดขาย 6 เดือนจากตัวเลขนี้ให้หน่อย",
+   "ask_en": "Make a bar chart of six months of sales from these numbers",
+   "do": [
+    "อ่านตัวเลขที่วางไว้",
+    "สร้างกราฟเป็น Artifact"
+   ],
+   "do_en": [
+    "Reads the numbers you paste",
+    "Builds the chart as an Artifact"
+   ],
+   "out": "กราฟที่เปลี่ยนแค่ตัวเลขแล้วใช้ซ้ำได้",
+   "out_en": "A chart you can reuse by changing only the numbers"
+  }
  },
  {
   "id": "2026-12-14-home-screen-widget",
@@ -573,7 +725,22 @@
   "url": "https://claude.com/changelog",
   "jobs": [
    "work"
-  ]
+  ],
+  "ex": {
+   "k": "ui",
+   "ask": "ทำวิดเจ็ตหน้าจอโฮมที่โชว์นัดวันนี้ให้หน่อย",
+   "ask_en": "Make a Home Screen widget that shows today's appointments",
+   "do": [
+    "สร้างวิดเจ็ตจากที่คุณบอก",
+    "ขออนุญาตก่อนต่อกับแอปที่เชื่อมไว้"
+   ],
+   "do_en": [
+    "Builds the widget you describe",
+    "Asks before using a connected app"
+   ],
+   "out": "วิดเจ็ตบนหน้าจอโฮมของมือถือ",
+   "out_en": "A widget on your phone's Home Screen"
+  }
  },
  {
   "id": "2026-12-14-move-chats-projects",
@@ -588,7 +755,22 @@
   "url": "https://claude.com/changelog",
   "jobs": [
    "work"
-  ]
+  ],
+  "ex": {
+   "k": "chat",
+   "ask": "เปิดเมนูของแชท แล้วเลือก Move to project",
+   "ask_en": "Open the chat's options menu and select Move to project",
+   "do": [
+    "ให้เลือกโปรเจกต์ปลายทาง",
+    "ย้ายแชทเข้าไป (ย้ายแล้วเอากลับไม่ได้)"
+   ],
+   "do_en": [
+    "Lets you choose a project",
+    "Moves the chat there (this can't be undone)"
+   ],
+   "out": "แชทไปอยู่รวมกับงานเรื่องเดียวกัน",
+   "out_en": "The chat sits with related work"
+  }
  },
  {
   "id": "2026-12-14-plugins-api-ga",
@@ -603,7 +785,22 @@
   "url": "https://platform.claude.com/docs/en/release-notes/overview",
   "jobs": [
    "dev"
-  ]
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "เขียนสคริปต์ดูรายการปลั๊กอินขององค์กรผ่าน Plugins API",
+   "ask_en": "Write a script that lists our org's plugins through the Plugins API",
+   "do": [
+    "เรียก API โดยไม่ต้องใส่ beta header แล้ว",
+    "ใช้ชื่อเหตุผลแบบขีดล่าง เช่น credential_exposure"
+   ],
+   "do_en": [
+    "Calls the API without the beta header",
+    "Uses underscore reasons such as credential_exposure"
+   ],
+   "out": "สคริปต์ให้แอดมินดูแลปลั๊กอินขององค์กร",
+   "out_en": "A script for admins to manage org plugins"
+  }
  },
  {
   "id": "2026-12-15-context-claude-md-tokens",
@@ -619,10 +816,25 @@
   "tip_en": "Start a new Claude Code chat, type /context and look at the Memory files row.",
   "title": "เช็กว่า CLAUDE.md กิน token เท่าไหร่ด้วย /context",
   "title_en": "Check how many tokens CLAUDE.md uses with /context",
-  "url": "https://www.facebook.com/profile.php?id=61567201152137",
+  "url": "https://www.facebook.com/reel/1604018621532618/",
   "jobs": [
    "dev"
-  ]
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "/context",
+   "ask_en": "/context",
+   "do": [
+    "แสดงว่าอะไรใช้พื้นที่ในแชทอยู่บ้าง",
+    "ดูที่แถว Memory files"
+   ],
+   "do_en": [
+    "Shows what is taking up space in the chat",
+    "Look at the Memory files row"
+   ],
+   "out": "รู้ว่า CLAUDE.md กินไปกี่โทเคน แล้วค่อยตัดส่วนที่ไม่จำเป็น",
+   "out_en": "How many tokens CLAUDE.md uses, so you can trim it"
+  }
  },
  {
   "id": "2026-12-15-projects-upgrade",
@@ -635,10 +847,25 @@
   "sum_en": "The post says the new Projects add a Manager Agent that splits work into parallel threads, shared project memory, scheduled tasks, pinned artifacts and cloud execution. Not yet found in the official changelog.",
   "title": "Claude Projects รูปแบบใหม่ (ข้อมูลจากแหล่งรอง)",
   "title_en": "New Claude Projects experience (secondary source)",
-  "url": "https://www.facebook.com/profile.php?id=61567201152137",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid03xbJcQq1kh346pKszpvJ1uTQ1fDULJi3665PPS5PF5prvqWRWx5NbjPTSJqK61pyl&id=61567201152137",
   "jobs": [
    "work"
-  ]
+  ],
+  "ex": {
+   "k": "diagram",
+   "ask": "วางแผนเปิดตัวสินค้าใหม่ แบ่งงานให้ครบทุกส่วน",
+   "ask_en": "Plan a product launch and split up all the work",
+   "do": [
+    "ตัวจัดการแบ่งงานเป็นหลายสายทำพร้อมกัน",
+    "ทุกสายใช้ความจำของโปรเจกต์ร่วมกัน"
+   ],
+   "do_en": [
+    "A manager agent splits the work into parallel threads",
+    "Every thread shares the project's memory"
+   ],
+   "out": "งานแต่ละส่วนรวมอยู่ในโปรเจกต์เดียว",
+   "out_en": "All the pieces in one project"
+  }
  },
  {
   "id": "2026-12-15-cc-voice",
@@ -655,7 +882,22 @@
   "tip_en": "Open a session and select Talk to Claude",
   "jobs": [
    "dev"
-  ]
+  ],
+  "ex": {
+   "k": "chat",
+   "ask": "กด Talk to Claude แล้วพูดว่า \"ช่วยแก้ปุ่มที่กดไม่ติดหน้าแรก\"",
+   "ask_en": "Select Talk to Claude and say \"Fix the button that doesn't work on the home page\"",
+   "do": [
+    "ลงมือทำตามที่พูด",
+    "เล่าความคืบหน้าให้ฟังระหว่างทำ"
+   ],
+   "do_en": [
+    "Does what you ask",
+    "Reports back as it works"
+   ],
+   "out": "งานเดินต่อโดยไม่ต้องพิมพ์",
+   "out_en": "Work moves forward without typing"
+  }
  },
  {
   "id": "2026-12-15-buddy-back",
@@ -673,7 +915,20 @@
   "cmd": "/buddy",
   "jobs": [
    "dev"
-  ]
+  ],
+  "ex": {
+   "k": "chat",
+   "ask": "/buddy",
+   "ask_en": "/buddy",
+   "do": [
+    "ฟักเพื่อนตัวเล็กขึ้นมาใน Claude Code"
+   ],
+   "do_en": [
+    "Hatches a small companion in Claude Code"
+   ],
+   "out": "เพื่อนร่วมหน้าจอ เริ่มฟักได้ถึง 3 ม.ค.",
+   "out_en": "A companion on screen; hatching is open through Jan 3"
+  }
  },
  {
   "id": "2026-12-16-docs-links-no-account",
@@ -690,7 +945,22 @@
   "tip_en": "Open the doc, click Share, then choose Anyone with the link",
   "jobs": [
    "docs"
-  ]
+  ],
+  "ex": {
+   "k": "doc",
+   "ask": "กด Share ในเอกสาร แล้วเลือก Anyone with the link",
+   "ask_en": "Click Share in the doc, then choose Anyone with the link",
+   "do": [
+    "สร้างลิงก์ที่เปิดได้โดยไม่ต้องมีบัญชี Claude",
+    "คนที่เปิดลิงก์ดูได้อย่างเดียว"
+   ],
+   "do_en": [
+    "Makes a link that opens without a Claude account",
+    "People with the link can only view"
+   ],
+   "out": "ลิงก์เอกสารที่ส่งให้ลูกค้าอ่านได้เลย",
+   "out_en": "A doc link you can send to a client"
+  }
  },
  {
   "id": "2026-12-17-sheets-ga",
@@ -878,7 +1148,20 @@
   "tip_en": "Open Your library in the sidebar",
   "jobs": [
    "work"
-  ]
+  ],
+  "ex": {
+   "k": "ui",
+   "ask": "กด Your library ที่แถบด้านข้าง",
+   "ask_en": "Open Your library in the sidebar",
+   "do": [
+    "รวมแชทเก่ากับ artifact ไว้หน้าเดียว"
+   ],
+   "do_en": [
+    "Shows older chats and artifacts in one place"
+   ],
+   "out": "เจองานเก่าโดยไม่ต้องไล่หาหลายที่",
+   "out_en": "Find old work without looking in several places"
+  }
  },
  {
   "id": "2026-12-18-connector-files",
@@ -925,7 +1208,22 @@
   "src": "official",
   "jobs": [
    "dev"
-  ]
+  ],
+  "ex": {
+   "k": "diagram",
+   "ask": "เชื่อม MCP server แล้วสั่งงานตามปกติ",
+   "ask_en": "Connect an MCP server, then ask as usual",
+   "do": [
+    "รับเครื่องมือและสกิลมาจาก server",
+    "ใช้สกิลนั้นช่วยทำงานที่ขอ"
+   ],
+   "do_en": [
+    "Gets tools and skills from the server",
+    "Uses those skills for your request"
+   ],
+   "out": "Claude ใช้เครื่องมือนั้นเป็น โดยไม่ต้องลงสกิลแยก",
+   "out_en": "Claude knows how to use the tool, with no separate skill install"
+  }
  },
  {
   "id": "2026-12-18-auto-mode-feb-16",
@@ -940,7 +1238,22 @@
   "src": "official",
   "jobs": [
    "dev"
-  ]
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "claude --version",
+   "ask_en": "claude --version",
+   "do": [
+    "บอกรุ่นที่ใช้อยู่",
+    "เทียบกับ 2.1.345 ถ้าต่ำกว่าให้อัปเดตก่อน 16 ก.พ. 2027"
+   ],
+   "do_en": [
+    "Shows your current version",
+    "Compare with 2.1.345 and update before Feb 16, 2027 if it is lower"
+   ],
+   "out": "รู้ว่า auto mode จะใช้ต่อได้ไหม",
+   "out_en": "You know whether auto mode will keep working"
+  }
  },
  {
   "id": "2026-12-21-opus-sonnet-56",
@@ -958,7 +1271,22 @@
   "jobs": [
    "work",
    "dev"
-  ]
+  ],
+  "ex": {
+   "k": "chat",
+   "ask": "เลือก Sonnet 5.6 ในเมนูโมเดล แล้วพิมพ์ \"ร่างอีเมลตอบลูกค้าให้หน่อย\"",
+   "ask_en": "Pick Sonnet 5.6 in the model menu and type \"Draft a reply to this customer\"",
+   "do": [
+    "Sonnet 5.6 รับงานประจำวัน",
+    "ถ้างานซับซ้อนและใช้เวลานาน ให้สลับเป็น Opus 5.6"
+   ],
+   "do_en": [
+    "Sonnet 5.6 handles everyday work",
+    "Switch to Opus 5.6 for long, complex jobs"
+   ],
+   "out": "ร่างอีเมลจากรุ่นที่เหมาะกับงาน",
+   "out_en": "A draft from the model that suits the job"
+  }
  },
  {
   "id": "2026-12-21-56-api-changes",
@@ -975,7 +1303,22 @@
   "tip_en": "Work through each model's migration checklist before you switch",
   "jobs": [
    "dev"
-  ]
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "เช็กโค้ดนี้ก่อนย้ายไป Sonnet 5.6 ว่ามีอะไรจะพังบ้าง",
+   "ask_en": "Check what would break if this code moved to Sonnet 5.6",
+   "do": [
+    "หาจุดที่หวังให้ structured outputs ตรง schema เสมอ",
+    "หาจุดที่รอรับ thinking summaries แบบสตรีม"
+   ],
+   "do_en": [
+    "Finds code that expects structured outputs to always match the schema",
+    "Finds code that waits for streamed thinking summaries"
+   ],
+   "out": "รายการจุดที่ต้องแก้ก่อนเปลี่ยนรุ่น",
+   "out_en": "A list of fixes to make before switching"
+  }
  },
  {
   "id": "2026-12-21-3d-builds",
@@ -1025,7 +1368,22 @@
   "src": "official",
   "jobs": [
    "work"
-  ]
+  ],
+  "ex": {
+   "k": "diagram",
+   "ask": "บอกโปรเจกต์การตลาดให้หน่อยว่าวันเปิดตัวเลื่อนแล้ว",
+   "ask_en": "Tell the Marketing project that the launch date moved",
+   "do": [
+    "ขออนุญาตก่อนส่งครั้งแรก",
+    "ส่งข้อความไปอีกโปรเจกต์"
+   ],
+   "do_en": [
+    "Asks permission the first time",
+    "Messages the other project"
+   ],
+   "out": "อีกโปรเจกต์รู้เรื่อง ไม่ต้องก๊อปไปวางเอง",
+   "out_en": "The other project knows, with no copy and paste"
+  }
  },
  {
   "id": "2026-12-16-powerpoint-parallel",
@@ -1040,7 +1398,22 @@
   "sum": "สร้างสไลด์หลายหน้าพร้อมกันเลยได้ทั้งชุดเร็วขึ้น และทำตามหน้าตาของเทมเพลตที่ใช้อยู่ ใช้ได้ใน Pro, Max, Team และ Enterprise",
   "sum_en": "Several slides are built at once, so a full deck comes back sooner, and Claude follows the look of your template. On Pro, Max, Team and Enterprise.",
   "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
-  "src": "official"
+  "src": "official",
+  "ex": {
+   "k": "doc",
+   "ask": "ทำสไลด์สรุปผลงานไตรมาสนี้ 8 หน้า ตามแม่แบบนี้",
+   "ask_en": "Make an 8-slide review of this quarter using this template",
+   "do": [
+    "สร้างหลายหน้าพร้อมกัน",
+    "ใช้หน้าตาตามแม่แบบและเลือกกราฟให้เข้ากับข้อมูล"
+   ],
+   "do_en": [
+    "Builds several slides at once",
+    "Follows your template and picks charts that fit the data"
+   ],
+   "out": "สไลด์ทั้งชุดใน PowerPoint แก้ต่อได้",
+   "out_en": "A full deck in PowerPoint, ready to edit"
+  }
  },
  {
   "id": "2026-12-17-motion-ga",
@@ -1057,6 +1430,1793 @@
   "sum_en": "Turn charts, text, shapes and images into animations. Claude writes them as code, so you can change any word, number or timing later.",
   "url": "https://claude.com/changelog/claude-motion-is-now-generally-available",
   "src": "official",
-  "photo": "ph-motion"
+  "photo": "ph-motion",
+  "ex": {
+   "k": "video",
+   "ask": "ทำกราฟนี้ให้ขยับ ให้แท่งค่อยๆ ขึ้นทีละเดือน",
+   "ask_en": "Animate this chart so the bars rise month by month",
+   "do": [
+    "เขียนแอนิเมชันเป็นโค้ดจากกราฟของคุณ",
+    "แก้คำ ตัวเลข หรือจังหวะทีหลังได้"
+   ],
+   "do_en": [
+    "Writes the animation as code from your chart",
+    "Lets you change words, numbers or timing later"
+   ],
+   "out": "กราฟเคลื่อนไหวที่แก้ต่อได้",
+   "out_en": "An animated chart you can still edit"
+  }
+ },
+ {
+  "id": "2026-12-30-pdf-only-needed-pages",
+  "cat": "feature",
+  "date": "2026-12-30",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "แนบ PDF เฉพาะหน้าที่ต้องใช้ ประหยัดโทเคนได้มาก",
+  "title_en": "Attach only the PDF pages you need to save tokens",
+  "sum": "เพจทดลองถามเรื่องเดียวจากคู่มือ 20 หน้า แนบทั้งเล่มใช้ 40,403 โทเคน ส่งเฉพาะหน้าที่มีคำตอบเหลือ 2,887 และได้วิธีแก้เหมือนกัน เป็นการวัดเองกับไฟล์เดียว ไฟล์ของคุณอาจได้เลขต่างไป",
+  "sum_en": "The page asked one question about a 20-page manual. The whole file used 40,403 tokens; only the page with the answer used 2,887, with the same fix. It was one test on one file, so your numbers may differ.",
+  "tip": "เปิด PDF กดพิมพ์ ใส่เลขหน้าที่ต้องการ แล้วเลือกบันทึกเป็น PDF ค่อยแนบไฟล์ใหม่",
+  "tip_en": "Open the PDF, choose Print, enter the pages you need, save as PDF, then attach the new file",
+  "url": "https://www.facebook.com/reel/1946047510159731/",
+  "jobs": [
+   "docs",
+   "work"
+  ],
+  "ex": {
+   "k": "doc",
+   "ask": "จากหน้านี้ของคู่มือ เครื่องขึ้น E4 ต้องแก้ยังไง (แนบเฉพาะหน้า 14)",
+   "ask_en": "From this manual page, how do I fix error E4? (attach page 14 only)",
+   "do": [
+    "อ่านเฉพาะหน้าที่แนบ",
+    "หาวิธีแก้จากหน้านั้น"
+   ],
+   "do_en": [
+    "Reads only the attached page",
+    "Finds the fix on that page"
+   ],
+   "out": "วิธีแก้ที่ต้องการ โดยใช้โทเคนน้อยลง",
+   "out_en": "The fix you need, with fewer tokens"
+  }
+ },
+ {
+  "id": "2026-12-29-ads-profit-by-channel",
+  "cat": "feature",
+  "date": "2026-12-29",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ให้ Claude เทียบค่าแอดแต่ละช่องทาง ว่าอันไหนเหลือกำไรจริง",
+  "title_en": "Have Claude compare ad channels by the profit they leave",
+  "sum": "ช่องทางที่ค่าแอดต่อออเดอร์ถูกที่สุดอาจไม่ได้กำไรมากที่สุด โพสต์แนะนำให้ส่งรายงานโฆษณาพร้อมข้อมูลต้นทุนให้ Claude หาเงินที่เหลือจริงก่อนเพิ่มงบ",
+  "sum_en": "The channel with the cheapest cost per order may not leave the most profit. The post suggests giving Claude your ad reports and costs to see what is left before raising a budget.",
+  "tip": "โหลดรายงานแต่ละช่องทางเป็น Excel หรือ CSV แล้วแนบพร้อมบอกต้นทุนสินค้า",
+  "tip_en": "Download each channel’s report as Excel or CSV, then attach them and state your product costs",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid09wfKjFjgGkRpDcbzXXLWnsvaL8UXZ6MkuGD5bxjoaUuTbFkCdVWj7XcmikQyKG75l&id=61567201152137",
+  "jobs": [
+   "write",
+   "data"
+  ],
+  "ex": {
+   "k": "chart",
+   "ask": "เทียบรายงานแอด 3 ช่องทางนี้ หักต้นทุนแล้วช่องทางไหนเหลือเงินมากสุด",
+   "ask_en": "Compare these three ad reports. After costs, which channel leaves the most money?",
+   "do": [
+    "รวมยอดขายและค่าแอดของแต่ละช่องทาง",
+    "หักต้นทุนแล้วคำนวณเงินที่เหลือ",
+    "หาแคมเปญที่ใช้งบเยอะแต่ผลตอบแทนต่ำ"
+   ],
+   "do_en": [
+    "Adds up sales and ad spend per channel",
+    "Takes off costs to find what is left",
+    "Finds campaigns that spend a lot for little return"
+   ],
+   "out": "ตารางเทียบกำไรพร้อมแผนแบ่งงบเดือนหน้า",
+   "out_en": "A profit comparison and a budget plan for next month"
+  }
+ },
+ {
+  "id": "2026-12-29-claude-video-director",
+  "cat": "feature",
+  "date": "2026-12-29",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ใช้ Claude เป็นผู้กำกับวิดีโอ AI วางแผนก่อนกดเจน",
+  "title_en": "Use Claude as the director of your AI video, and plan before generating",
+  "sum": "ให้ Claude เขียนบท แบ่งช็อต และเตรียมภาพอ้างอิงตัวละครกับเสียงก่อน แล้วค่อยเจนทีละช็อตด้วยเครื่องมือวิดีโอ เช่น Higgsfield ที่ต่อผ่าน MCP ช่วยลดหน้าตัวละครเปลี่ยนและเครดิตที่เสียเปล่า",
+  "sum_en": "Claude writes the script, splits it into shots and prepares character and voice references first. You then generate shot by shot in a video tool such as Higgsfield, connected through MCP, to cut down on changing faces and wasted credits.",
+  "tip": "ลองงานเล็กก่อน เช่น คลิป 3 ช็อต แล้วเก็บทุกเทคไว้เทียบกัน",
+  "tip_en": "Start small, such as a three-shot clip, and keep every take to compare",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02WvhSEZbxbGDrcoRgCxdXM2LMZ8pxCYDxi5av7i9j21NTh7BYNjfcpacEmEaFPk4ul&id=61567201152137",
+  "jobs": [
+   "video"
+  ],
+  "ex": {
+   "k": "video",
+   "ask": "วางแผนคลิป 30 วินาทีเรื่องร้านกาแฟ แบ่งช็อตพร้อมพรอมป์ตของแต่ละช็อต",
+   "ask_en": "Plan a 30-second clip about a coffee shop, with shots and a prompt for each",
+   "do": [
+    "เขียนบทและแบ่งช็อต",
+    "กำหนดมุมกล้อง ความยาว และพรอมป์ต",
+    "ทำรายการภาพอ้างอิงของตัวละครและฉาก"
+   ],
+   "do_en": [
+    "Writes the script and splits it into shots",
+    "Sets camera angles, lengths and prompts",
+    "Lists reference images for characters and places"
+   ],
+   "out": "สตอรีบอร์ดพร้อมพรอมป์ตให้เอาไปเจนทีละช็อต",
+   "out_en": "A storyboard with prompts to generate shot by shot"
+  }
+ },
+ {
+  "id": "2026-12-28-code-cowork-duet-roles",
+  "cat": "feature",
+  "date": "2026-12-28",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "Code, Cowork, Duet ต่างกันยังไง ใช้ตัวไหนกับงานอะไร",
+  "title_en": "Code, Cowork or Duet: which one for which job",
+  "sum": "เพจสรุปคลิปของช่อง BoomBigNose ไว้ว่า Claude Code เหมาะกับสร้างเว็บและระบบ Cowork เหมาะกับเอกสาร ตาราง และสไลด์ ส่วน Duet คอยดูอีเมล ปฏิทิน และเตือนงาน",
+  "sum_en": "The page recaps a BoomBigNose video: Claude Code suits building sites and systems, Cowork suits documents, sheets and slides, and Duet watches email and calendar and reminds you.",
+  "tip": "เลือกงานที่ทำซ้ำทุกสัปดาห์มา 1 อย่าง แล้วดูว่าเข้ากับตัวไหน",
+  "tip_en": "Pick one job you repeat every week and see which tool fits it",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02gchA9VUByqTYmhkeKVHy45w4m5NhpaDXNDih43St9QZ5ViMwrimt7tN3S9vPoxNYl&id=61567201152137",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "diagram",
+   "ask": "ฉันต้องเทียบใบกำกับกับ Statement ทุกเดือน ควรใช้ Code, Cowork หรือ Duet",
+   "ask_en": "I match invoices to bank statements every month. Should I use Code, Cowork or Duet?",
+   "do": [
+    "ถามว่าไฟล์มาจากไหนและต้องได้อะไร",
+    "เทียบว่าเครื่องมือไหนเหมาะกับงานนี้"
+   ],
+   "do_en": [
+    "Asks where the files come from and what you need",
+    "Compares which tool suits the job"
+   ],
+   "out": "คำแนะนำว่าควรเริ่มที่ตัวไหน พร้อมขั้นตอนแรก",
+   "out_en": "Which tool to start with, and the first step"
+  }
+ },
+ {
+  "id": "2026-12-27-ai-side-business-ideas",
+  "cat": "news",
+  "date": "2026-12-27",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "5 ไอเดียรายได้เสริมด้วย AI สำหรับคนทำงานประจำ",
+  "title_en": "Five AI side-income ideas for people with a day job",
+  "sum": "เพจสรุปจากคลิป AI Side Hustle: รับวางระบบ AI ให้ธุรกิจ ขายสินค้าพิมพ์ลายตามสั่ง ช่วยแบรนด์ให้ AI ค้นเจอ รับเขียนคอนเทนต์ และทำสื่อโฆษณา แนะนำให้เลือกอย่างเดียวที่ตรงกับทักษะเดิม เป็นความเห็น ไม่ได้รับประกันรายได้",
+  "sum_en": "The page recaps an AI side hustle video: setting up AI for businesses, print on demand, helping brands get found by AI, ghostwriting and ad creative. It suggests picking one that fits skills you already have. This is opinion, with no promise of income.",
+  "tip": "เริ่มจากทักษะที่มีอยู่ แล้วให้ Claude ช่วยคิดบริการแรกที่ลองขายได้",
+  "tip_en": "Start from a skill you have and ask Claude to help shape a first service to offer",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0o8TAjjzneQ31Ln2eN4fimyWsnft6NeQiRJwdvQSPHskJf3gbyFfoJhQ4jtKczynVl&id=61567201152137",
+  "jobs": [
+   "work",
+   "write"
+  ],
+  "ex": {
+   "k": "text",
+   "ask": "ฉันเขียนเก่งและมีเวลาสัปดาห์ละ 10 ชั่วโมง ช่วยคิดบริการแรกที่ลองเสนอลูกค้าได้",
+   "ask_en": "I write well and have 10 hours a week. Help me plan a first service to offer",
+   "do": [
+    "ถามทักษะและคนที่อยากช่วย",
+    "ร่างบริการ ขอบเขตงาน และข้อความเสนอลูกค้า"
+   ],
+   "do_en": [
+    "Asks about your skills and who you want to help",
+    "Drafts the service, its scope and a message to clients"
+   ],
+   "out": "ร่างบริการ 1 อย่างที่เอาไปลองคุยกับลูกค้าได้",
+   "out_en": "One draft service to try with clients"
+  }
+ },
+ {
+  "id": "2026-12-26-ambitious-prompting",
+  "cat": "feature",
+  "date": "2026-12-26",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ตั้งเป้าให้ Claude สูงขึ้น เพื่อให้คิดวิธีใหม่ทั้งกระบวนการ",
+  "title_en": "Set Claude a bigger goal so it rethinks the whole process",
+  "sum": "แทนที่จะสั่งว่า \"ทำให้เร็วขึ้น\" ให้ระบุเป้าใหญ่ เช่น เร็วขึ้น 100 เท่าโดยคุณภาพไม่ลด Claude จะได้ทบทวนทั้งขั้นตอน เพจเล่าว่าช่อง Chase AI ลองกับระบบตัดต่อของตัวเองแล้วบางขั้นเร็วขึ้นถึง 315 เท่า เป็นผลจากการทดลองของช่องนั้นเอง",
+  "sum_en": "Instead of \"make it faster\", state a big goal such as 100 times faster with no loss of quality, so Claude reviews the whole process. The page says the Chase AI channel tried it on its own editing system and some steps ran up to 315 times faster. That is the channel’s own test.",
+  "tip": "บอกเป้าที่สูง พร้อมสิ่งที่ห้ามแย่ลง เช่น คุณภาพหรืองบ",
+  "tip_en": "Give a high target and say what must not get worse, such as quality or cost",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02JMwSDPtyRPwGUWV5TgzDDB7W2cU9nfNJniHiapS4bvkiWscPsK4PysBNxqMEYzHAl&id=61567201152137",
+  "jobs": [
+   "work",
+   "video"
+  ],
+  "ex": {
+   "k": "text",
+   "ask": "งานทำรายงานนี้ใช้ 3 ชั่วโมงทุกสัปดาห์ หาวิธีให้เหลือ 10 นาที โดยข้อมูลต้องถูกต้องเหมือนเดิม",
+   "ask_en": "This report takes 3 hours every week. Find a way to do it in 10 minutes, with the data still correct",
+   "do": [
+    "ดูทุกขั้นตอนว่าอะไรซ้ำหรือตัดได้",
+    "เสนอวิธีทำใหม่ พร้อมจุดที่ต้องตรวจ"
+   ],
+   "do_en": [
+    "Looks at every step for repeats and cuts",
+    "Suggests a new way, with points to check"
+   ],
+   "out": "แผนทำรายงานแบบใหม่ให้ลองเทียบกับวิธีเดิม",
+   "out_en": "A new plan for the report to test against the old way"
+  }
+ },
+ {
+  "id": "2026-12-25-claude-code-for-non-coders",
+  "cat": "feature",
+  "date": "2026-12-25",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "Claude Code ใช้ได้แม้ไม่ใช่โปรแกรมเมอร์",
+  "title_en": "Claude Code works for people who don't code",
+  "sum": "เพจสรุปคลิปของ Jeff Su ว่าคนทำงานทั่วไปใช้ Claude Code เป็นที่ทำงานได้ เริ่มจากบอกวิธีทำงานของเราไว้ครั้งเดียว แล้วให้มันทำงานกับโฟลเดอร์ในเครื่อง",
+  "sum_en": "The page recaps a Jeff Su video: office workers can use Claude Code as a workspace. Describe how you work once, then let it work with a folder on your computer.",
+  "tip": "เริ่มจากโฟลเดอร์งานเดียวที่มีไฟล์ไม่เยอะ",
+  "tip_en": "Start with one work folder that has few files",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0aYP8gubQVf3vMJQwSfq26F3T6dud8ZVHtEkCPP4kc4GDAvd8RS7P4nR55wiaKbH7l&id=61567201152137",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "doc",
+   "ask": "ดูไฟล์ในโฟลเดอร์นี้ แล้วสรุปว่ามีงานอะไรค้างอยู่",
+   "ask_en": "Look at the files in this folder and list what is still open",
+   "do": [
+    "อ่านไฟล์ในโฟลเดอร์",
+    "จัดเป็นรายการงานค้าง"
+   ],
+   "do_en": [
+    "Reads the files in the folder",
+    "Sorts them into open tasks"
+   ],
+   "out": "รายการงานค้างจากไฟล์จริงของคุณ",
+   "out_en": "A list of open tasks from your own files"
+  }
+ },
+ {
+  "id": "2026-12-25-read-the-question-at-the-end",
+  "cat": "feature",
+  "date": "2026-12-25",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "อ่านคำถามท้ายคำตอบก่อนเอาตัวเลขไปใช้",
+  "title_en": "Read the question at the end before you use the number",
+  "sum": "เพจลองให้ Claude คาดยอดขายจากไฟล์ตัวอย่าง ได้ตัวเลขที่ดูดี แต่ท้ายคำตอบ Claude ถามถึงเดือนที่ยอดพุ่งผิดปกติ ซึ่งคำตอบของเราทำให้ตัวเลขต่างกันเกือบแสนบาท",
+  "sum_en": "The page had Claude forecast sales from a sample file. The number looked fine, but Claude ended by asking about an unusual month, and the answer moved the forecast by almost 100,000 baht.",
+  "tip": "ใส่คอลัมน์หมายเหตุในไฟล์ บอกว่าเดือนที่ยอดแปลกเกิดอะไรขึ้น",
+  "tip_en": "Add a notes column that explains unusual months",
+  "url": "https://www.facebook.com/reel/1172756008679628/",
+  "jobs": [
+   "data"
+  ],
+  "ex": {
+   "k": "chart",
+   "ask": "คาดยอดขายเดือนหน้าจากไฟล์นี้ ถ้ามีอะไรที่ต้องถามผมก่อน ให้ถามมาเลย",
+   "ask_en": "Forecast next month's sales from this file, and ask me anything you need first",
+   "do": [
+    "หาเดือนที่ยอดผิดปกติแล้วถามสาเหตุ",
+    "คำนวณใหม่ตามคำตอบ"
+   ],
+   "do_en": [
+    "Finds unusual months and asks why",
+    "Recalculates with your answer"
+   ],
+   "out": "ตัวเลขคาดการณ์ที่รวมเหตุผลที่มีแต่คุณรู้",
+   "out_en": "A forecast that includes what only you know"
+  }
+ },
+ {
+  "id": "2026-12-25-documentary-animation-skills",
+  "cat": "skill",
+  "date": "2026-12-25",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "สกิลทำแอนิเมชันสารคดีด้วย Claude Code",
+  "title_en": "Skills for documentary animation in Claude Code",
+  "sum": "เพจรวมสกิลฟรีจากหลายช่องสำหรับทำคลิปเล่าเรื่องแบบไม่เปิดหน้า เช่น แผนที่เคลื่อนไหว กระดานสืบคดี แฟ้มหลักฐาน 3D และการ์ตูนก้าง เลือกแบบให้เข้ากับเนื้อหาแต่ละช่วงได้",
+  "sum_en": "The page gathers free skills from several channels for faceless storytelling: moving maps, evidence boards, 3D case files and stick figures. You can match a style to each part of the story.",
+  "tip": "เลือกสไตล์เดียวลองทำคลิป 30 วินาทีก่อน",
+  "tip_en": "Try one style on a 30-second clip first",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02gpNv7BE5KLcLaMqGr56CBEKgXrWVrV7HtPSTHHCL571wuKN5vTvug5D2WHcphukil&id=61567201152137",
+  "jobs": [
+   "video"
+  ],
+  "ex": {
+   "k": "video",
+   "ask": "แบ่งสคริปต์นี้เป็นฉาก แล้วเลือกแบบแอนิเมชันที่เหมาะกับแต่ละฉาก",
+   "ask_en": "Split this script into scenes and pick an animation style for each",
+   "do": [
+    "วิเคราะห์สคริปต์แล้วแบ่งฉาก",
+    "เสนอสไตล์ เช่น แผนที่หรือกระดานสืบคดี"
+   ],
+   "do_en": [
+    "Reads the script and splits it into scenes",
+    "Suggests styles such as a map or an evidence board"
+   ],
+   "out": "แผนฉากพร้อมสไตล์ภาพของแต่ละช่วง",
+   "out_en": "A scene plan with a visual style for each part"
+  }
+ },
+ {
+  "id": "2026-12-24-supermetrics-monthly-report",
+  "cat": "feature",
+  "date": "2026-12-24",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "เคสเอเจนซีทำรายงานการตลาดจาก 10 ชั่วโมงเหลือ 20 นาที",
+  "title_en": "An agency cut a marketing report from 10 hours to 20 minutes",
+  "sum": "เพจเล่ากรณีศึกษาของ Layer เอเจนซีในนอร์เวย์ ที่ต่อ Claude กับ Supermetrics ให้ดึงข้อมูลจากหลายช่องทางมาวิเคราะห์และสรุป เวลาส่วนใหญ่หมดไปกับการเอาข้อมูลลงชีตของลูกค้า",
+  "sum_en": "The page shares a case study of Layer, an agency in Norway. It connected Claude to Supermetrics to pull and analyse data from several channels. Most of the time went on putting data into the client's sheet.",
+  "tip": "ถ้ายังไม่มี Supermetrics ให้โหลดรายงานแต่ละช่องทางมาแนบแทน",
+  "tip_en": "No Supermetrics? Download each channel's report and attach it instead",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0pVQnWGfqrh5DdiQshdYDXf2aFJy2dZXhbtvFWj7yjsqnYSYEjUrDAjxJjmzShqx2l&id=61567201152137",
+  "jobs": [
+   "write",
+   "data"
+  ],
+  "ex": {
+   "k": "chart",
+   "ask": "รวมข้อมูลแอดเดือนนี้จากทุกช่องทาง แล้วบอกว่าแคมเปญไหนดีขึ้นหรือแย่ลง",
+   "ask_en": "Combine this month's ad data from every channel and say which campaigns improved or got worse",
+   "do": [
+    "รวมข้อมูลหลายแหล่งให้อยู่รูปแบบเดียว",
+    "เทียบกับเดือนก่อนแล้วสรุป"
+   ],
+   "do_en": [
+    "Puts data from several sources in one format",
+    "Compares with last month and sums it up"
+   ],
+   "out": "ร่างรายงานประจำเดือนให้ตรวจก่อนส่งลูกค้า",
+   "out_en": "A draft monthly report to check before sending"
+  }
+ },
+ {
+  "id": "2026-12-23-long-chat-compacts-sooner",
+  "cat": "feature",
+  "date": "2026-12-23",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "แชตยาวใน Claude Code ถูกย่อเร็วขึ้น ข้อตกลงกลางทางอาจหาย",
+  "title_en": "Long Claude Code chats are compacted sooner, so mid-chat rules can get lost",
+  "sum": "เพจพบว่าตั้งแต่เวอร์ชัน 2.1.334 รุ่นที่รับได้หนึ่งล้านโทเคนจะสรุปย่อแชตที่ราว 367K จากเดิมราว 967K ข้อตกลงเล็กๆ ที่บอกไว้กลางแชตจึงอาจตกหล่น",
+  "sum_en": "The page found that since version 2.1.334, models with a one-million-token window compact the chat at about 367K, down from about 967K. Small rules you set mid-chat may drop out.",
+  "tip": "กฎที่ต้องใช้ตลอดให้เขียนลง CLAUDE.md อย่าบอกแค่ในแชต",
+  "tip_en": "Put lasting rules in CLAUDE.md, not only in the chat",
+  "url": "https://www.facebook.com/reel/1835952177675490/",
+  "jobs": [
+   "dev"
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "จดลง CLAUDE.md ว่าไฟล์ใหม่ทุกไฟล์ให้ขึ้นต้นชื่อด้วย v2_",
+   "ask_en": "Add to CLAUDE.md that every new file name starts with v2_",
+   "do": [
+    "เขียนกฎลงไฟล์ของโปรเจกต์",
+    "อ่านกฎนี้ทุกครั้งที่เริ่มแชต"
+   ],
+   "do_en": [
+    "Writes the rule in the project file",
+    "Reads it at the start of every chat"
+   ],
+   "out": "กฎที่ยังอยู่แม้แชตถูกย่อ",
+   "out_en": "A rule that stays even after the chat is compacted"
+  }
+ },
+ {
+  "id": "2026-12-22-check-privacy-settings",
+  "cat": "feature",
+  "date": "2026-12-22",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "เช็กการตั้งค่าความเป็นส่วนตัวก่อนใช้ข้อมูลงาน",
+  "title_en": "Check your privacy setting before using work data",
+  "sum": "ถ้าไม่อยากให้บทสนทนาใหม่ถูกนำไปช่วยพัฒนาโมเดล ปิดได้ที่หน้า Privacy ในการตั้งค่า เพจแนะนำให้เช็กก่อนใส่เอกสารบริษัทหรือข้อมูลลูกค้า",
+  "sum_en": "If you don't want new chats used to help improve the models, you can turn that off on the Privacy page in Settings. The page suggests checking before you add company or client files.",
+  "tip": "ไปที่ Settings > Privacy > Help improve our AI models",
+  "tip_en": "Go to Settings > Privacy > Help improve our AI models",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02zqJQnJXhxY9AQk4qLwzSA4CsE3c6theQVA8gKbcNyQF7j9htgh3SMN41XHbr15kBl&id=61567201152137",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "ui",
+   "ask": "เปิด Settings > Privacy แล้วดู Help improve our AI models",
+   "ask_en": "Open Settings > Privacy and find Help improve our AI models",
+   "do": [
+    "แสดงสถานะว่าเปิดหรือปิดอยู่",
+    "ให้ปิดได้ถ้าไม่ต้องการ"
+   ],
+   "do_en": [
+    "Shows whether it is on or off",
+    "Lets you turn it off"
+   ],
+   "out": "รู้ว่าบทสนทนาใหม่ของคุณถูกใช้อย่างไร",
+   "out_en": "You know how your new chats are used"
+  }
+ },
+ {
+  "id": "2026-12-22-3d-animation-with-higgsfield",
+  "cat": "feature",
+  "date": "2026-12-22",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ทำแอนิเมชัน 3D ให้ Claude กำกับ Higgsfield ผลิต",
+  "title_en": "3D animation: Claude directs, Higgsfield produces",
+  "sum": "เพจสรุปคลิปของ Zinho Automates ที่ต่อ Claude กับ Higgsfield ผ่าน MCP ใช้ทำคลิปอธิบายแอป สารคดี โฆษณาสินค้า และแอนิเมชันแยกชิ้นส่วนได้ โดยล็อกสไตล์ให้เหมือนกันทั้งชุด",
+  "sum_en": "The page recaps a Zinho Automates video that links Claude to Higgsfield through MCP for app explainers, documentaries, product ads and exploded views, with one locked style across the set.",
+  "tip": "เขียนสไตล์ที่ต้องการลงไฟล์เดียว แล้วให้ทุกช็อตอ้างไฟล์นั้น",
+  "tip_en": "Write the style in one file and have every shot refer to it",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Mg3Jbsjc1wrW4y5SjLD9QxrXrHNtoaiEdWc6z5w7Vmri1NJF6qWGK2HVfMLM7vHPl&id=61567201152137",
+  "jobs": [
+   "video"
+  ],
+  "ex": {
+   "k": "video",
+   "ask": "วางแผนคลิป 3D แยกชิ้นส่วนนาฬิกา 5 ช็อต ใช้สไตล์เดียวกันทุกช็อต",
+   "ask_en": "Plan a five-shot 3D exploded view of a watch, in one style",
+   "do": [
+    "กำหนดสไตล์ สี และแสงกลาง",
+    "เขียนพรอมป์ตของแต่ละช็อต"
+   ],
+   "do_en": [
+    "Sets the shared style, colour and light",
+    "Writes a prompt for each shot"
+   ],
+   "out": "รายการช็อตที่พร้อมส่งไปสร้างใน Higgsfield",
+   "out_en": "A shot list ready to generate in Higgsfield"
+  }
+ },
+ {
+  "id": "2026-12-18-office-prompts-ask-for-cells",
+  "cat": "feature",
+  "date": "2026-12-18",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "พรอมป์ตงานออฟฟิศ: ให้ Claude บอกชื่อชีตกับเซลล์ด้วย",
+  "title_en": "Office prompts: ask Claude for the sheet and cell too",
+  "sum": "เพจรวมคำสั่งสำหรับอีเมลลูกค้า สรุปประชุม และเช็ก Excel จุดสำคัญคือบอกว่าต้องการผลแบบไหน และให้ถามก่อนเมื่อข้อมูลยังไม่ยืนยัน",
+  "sum_en": "The page collects prompts for client emails, meeting notes and Excel checks. The key is to say what result you want and have Claude ask when something isn't confirmed.",
+  "tip": "ช่องที่ไม่มีข้อมูล ให้สั่งใส่คำว่า \"รอยืนยัน\" แทนการเดา",
+  "tip_en": "Tell it to write \"to be confirmed\" instead of guessing",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02xaU4BWMhmjBbokt6TZyn4bsbBqoUg4ZuxDmsN2QrKWGhA52oDCSQpGRdmm2kadWMl&id=61567201152137",
+  "jobs": [
+   "docs"
+  ],
+  "ex": {
+   "k": "doc",
+   "ask": "เช็กตัวเลขในไฟล์นี้ ถ้าเจอจุดผิดให้บอกชื่อชีตกับตำแหน่งเซลล์",
+   "ask_en": "Check the numbers in this file and give the sheet and cell of any error",
+   "do": [
+    "ตรวจตัวเลขและสูตร",
+    "ระบุตำแหน่งของแต่ละจุด"
+   ],
+   "do_en": [
+    "Checks numbers and formulas",
+    "Gives the place of each issue"
+   ],
+   "out": "รายการจุดผิดที่เปิดไปแก้ได้ตรงเซลล์",
+   "out_en": "A list of errors you can go straight to"
+  }
+ },
+ {
+  "id": "2026-12-18-overnight-news-agent",
+  "cat": "feature",
+  "date": "2026-12-18",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ให้ Claude Code หาข่าวและสรุปรอไว้ทุกเช้า",
+  "title_en": "Have Claude Code gather and sum up news every morning",
+  "sum": "เพจสรุปคลิปของช่อง AI Master ที่ทำผู้ช่วยหาข่าว 5 เรื่องทุกเช้า สรุปเรื่องละประโยคพร้อมลิงก์ เช็กไม่ให้ซ้ำเมื่อวาน แล้วบันทึกลง Google Docs แม้ปิดคอมไว้",
+  "sum_en": "The page recaps an AI Master video: a helper finds five stories each morning, sums each up in a sentence with a link, skips yesterday's and saves them to Google Docs, even with your computer off.",
+  "tip": "ลองรันเองให้ได้ผลดีสัก 2-3 วันก่อนตั้งเวลา",
+  "tip_en": "Run it by hand for a few days before you schedule it",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02G25ga3NEgyttAJ7rKBbMUXGAp5sB3Av3AWdQEZx5giA2wZ8z2SjgqALSKayS1xq5l&id=61567201152137",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "doc",
+   "ask": "ทุกเช้า 7 โมง หาข่าว AI 5 เรื่อง สรุปเรื่องละประโยค ใส่ลิงก์ และห้ามซ้ำเมื่อวาน",
+   "ask_en": "Every day at 7 am, find five AI stories, one sentence each with a link, none from yesterday",
+   "do": [
+    "ค้นข่าวและตัดเรื่องซ้ำ",
+    "สรุปแล้วบันทึกลงเอกสาร"
+   ],
+   "do_en": [
+    "Searches and drops repeats",
+    "Sums up and saves to a document"
+   ],
+   "out": "เอกสารข่าวสั้นรอให้อ่านตอนเช้า",
+   "out_en": "A short news document waiting in the morning"
+  }
+ },
+ {
+  "id": "2026-12-18-cache-expires-after-a-break",
+  "cat": "feature",
+  "date": "2026-12-18",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "พักเกินชั่วโมงแล้วกลับมาแชตเดิม ข้อความแรกจะแพง",
+  "title_en": "Come back after an hour and the first message costs more",
+  "sum": "เพจวัดใน Claude Code ว่าถามคำเดิมหลังพัก 63 นาที ใช้โควตาราว 32 เท่าของการถามต่อทันที เพราะสำเนาที่ช่วยให้อ่านแชตได้ถูกลงหมดอายุ เป็นผลจากการวัดครั้งเดียว",
+  "sum_en": "The page measured the same question in Claude Code after a 63-minute break: about 32 times the usage of asking right away, because the cached copy of the chat had expired. It was a single test.",
+  "tip": "ก่อนพักยาว ให้สรุปงานไว้ แล้วกลับมาเริ่มแชตใหม่จากสรุป",
+  "tip_en": "Before a long break, save a summary and restart from it",
+  "url": "https://www.facebook.com/reel/1820725949040163/",
+  "jobs": [
+   "dev"
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "สรุปงานที่ทำถึงตอนนี้เป็นไฟล์สั้นๆ ให้เอาไปต่อในแชตใหม่ได้",
+   "ask_en": "Sum up the work so far in a short file I can continue from in a new chat",
+   "do": [
+    "รวมสิ่งที่ตัดสินใจและที่ยังค้าง",
+    "เขียนเป็นไฟล์ส่งต่อ"
+   ],
+   "do_en": [
+    "Collects decisions and open items",
+    "Writes a handover file"
+   ],
+   "out": "ไฟล์สั้นที่เริ่มแชตใหม่ได้โดยไม่ลากแชตยาว",
+   "out_en": "A short file to start fresh without the long chat"
+  }
+ },
+ {
+  "id": "2026-12-17-unexpected-uses",
+  "cat": "feature",
+  "date": "2026-12-17",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ไอเดียใช้ Claude ที่หลายคนคิดไม่ถึง",
+  "title_en": "Uses for Claude you may not have thought of",
+  "sum": "เพจรวมตัวอย่างจากหลายคน เช่น วิเคราะห์บิลค่าไฟ แก้ Wi-Fi ช้า ปรับเรซูเม่ให้ตรงงาน ทำแอปให้คนในบ้าน ไปจนถึงใช้หูฟังแทนเมาส์",
+  "sum_en": "The page collects real examples: studying power bills, fixing slow Wi-Fi, fitting a CV to a job, making an app for the family, even using earphones as a mouse.",
+  "tip": "เริ่มจากเรื่องกวนใจในบ้าน 1 เรื่อง แล้วเล่าให้ Claude ฟัง",
+  "tip_en": "Pick one small annoyance at home and tell Claude about it",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid025u5TRwJiYWzmxpft7BgQenKG7kmqXZA2tEayQXS9TKY4Hn7nh3zTz6Jaqmr993Hsl&id=61567201152137",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "chat",
+   "ask": "นี่คือบิลค่าไฟ 6 เดือน ช่วยหาว่าควรลดตรงไหนก่อน (แนบรูปบิล)",
+   "ask_en": "Here are six months of power bills. Where should I cut first? (attach photos)",
+   "do": [
+    "อ่านตัวเลขจากบิลแล้วเทียบแต่ละเดือน",
+    "ถามเรื่องเครื่องใช้ไฟฟ้าในบ้าน"
+   ],
+   "do_en": [
+    "Reads the bills and compares months",
+    "Asks about your appliances"
+   ],
+   "out": "รายการสิ่งที่ควรลองลด เรียงตามที่น่าจะเห็นผล",
+   "out_en": "A list of things to cut, most useful first"
+  }
+ },
+ {
+  "id": "2026-12-13-claude-feels-slow",
+  "cat": "feature",
+  "date": "2026-12-13",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "Claude ช้า เช็ก 5 เรื่องนี้ก่อนซื้อคอมใหม่",
+  "title_en": "Claude feels slow? Check five things before buying a computer",
+  "sum": "คำตอบของ Claude ไม่ได้คำนวณบนคอมของเรา ความช้ามักมาจากไฟล์ใหญ่ แชตยาว คำสั่งที่รวมหลายงาน เปิดเครื่องมือไว้เยอะ หรือเน็ตและเซิร์ฟเวอร์มีปัญหา",
+  "sum_en": "Claude's answers aren't computed on your machine. Slowness usually comes from big files, long chats, many jobs in one prompt, extra tools left on, or a network or server problem.",
+  "tip": "เปิดแชตใหม่แล้วลองคำสั่งสั้นๆ และดู status.claude.com",
+  "tip_en": "Try a short prompt in a new chat and check status.claude.com",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid037q1uuDNSrFUq8zhBDK9x1vqcUDknesWGb85CA18rYeLd1Xmh2ukVtGaJZ4wfAHtPl&id=61567201152137",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "chat",
+   "ask": "เปิดแชตใหม่ แล้วพิมพ์ \"สวัสดี\" เพื่อเทียบความเร็ว",
+   "ask_en": "Open a new chat and type \"Hello\" to compare the speed",
+   "do": [
+    "ตอบเร็วแปลว่าแชตเดิมยาวหรือหนักเกินไป",
+    "ยังช้าอยู่ให้เช็กเน็ตและสถานะระบบ"
+   ],
+   "do_en": [
+    "A fast reply means the old chat is too long or heavy",
+    "If it is still slow, check your network and the status page"
+   ],
+   "out": "รู้ว่าช้าเพราะอะไร โดยยังไม่ต้องเสียเงิน",
+   "out_en": "You know the cause before spending money"
+  }
+ },
+ {
+  "id": "2026-12-12-install-artifact-as-app",
+  "cat": "feature",
+  "date": "2026-12-12",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ทำเครื่องมือใน Claude แล้วติดตั้งเป็นแอปบนคอมได้",
+  "title_en": "Turn a tool made in Claude into an app on your computer",
+  "sum": "เครื่องมือที่สร้างเป็น Artifact ติดตั้งเป็นแอปแยกบน Mac และ Windows ได้ มีไอคอนและหน้าต่างของตัวเอง เพจยกตัวอย่างเช่นจออ่านบทลอยหน้าจอและคิวโพสต์",
+  "sum_en": "A tool built as an artifact can be installed as its own app on Mac and Windows, with an icon and a window. Examples on the page include a floating teleprompter and a posting queue.",
+  "tip": "เปิด Artifact แล้วเลือก Share > Install as app",
+  "tip_en": "Open the artifact and choose Share > Install as app",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02uDrY2MRKRBS9KBHySDxNxReXV6qTGSpbdLXF22eEjTeYYEag4qMS677KGZHXnk5Zl&id=61567201152137",
+  "jobs": [
+   "work",
+   "dev"
+  ],
+  "ex": {
+   "k": "ui",
+   "ask": "ทำจออ่านบทแบบลอย ปรับความเร็วและขนาดตัวอักษรได้",
+   "ask_en": "Make a floating teleprompter with speed and text size controls",
+   "do": [
+    "สร้างเครื่องมือเป็น Artifact",
+    "ให้กด Share > Install as app"
+   ],
+   "do_en": [
+    "Builds the tool as an artifact",
+    "You choose Share > Install as app"
+   ],
+   "out": "แอปเล็กๆ ที่เปิดจากไอคอนบนคอมได้",
+   "out_en": "A small app you open from an icon"
+  }
+ },
+ {
+  "id": "2026-12-08-teach-claude-with-skills",
+  "cat": "skill",
+  "date": "2026-12-08",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "สอนวิธีทำงานของเราให้ Claude ครั้งเดียวด้วยสกิล",
+  "title_en": "Teach Claude your way of working once, with a skill",
+  "sum": "ถ้าต้องอธิบายรูปแบบงานซ้ำทุกแชต ให้เก็บขั้นตอนนั้นเป็นสกิล เพจเล่าจากคลิปของ Kevin ที่ใช้กับธุรกิจคุกกี้ ตั้งแต่พื้นฐานไปจนถึงทำงานอัตโนมัติ",
+  "sum_en": "If you explain the same format in every chat, save it as a skill. The page draws on a video by Kevin, who uses skills in a cookie business, from the basics to automation.",
+  "tip": "เลือกงานที่ทำซ้ำบ่อยสุด แล้วแนบตัวอย่างงานที่ชอบ 2-3 ชิ้น",
+  "tip_en": "Pick your most repeated job and attach two or three good examples",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02xUu1fAsCRdjgNhqqVRcnoYMcnkRoNyJ1eMGeuhPjaLKfzne5ZPsKcddAr5atbxnMl&id=61567201152137",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "text",
+   "ask": "ทำสกิลเขียนแคปชั่นตามสไตล์ตัวอย่าง 3 โพสต์นี้",
+   "ask_en": "Make a skill that writes captions in the style of these three posts",
+   "do": [
+    "ถามกฎที่ต้องทำและห้ามทำ",
+    "เขียนเป็นสกิลให้ลองใช้"
+   ],
+   "do_en": [
+    "Asks what to do and avoid",
+    "Writes the skill for you to try"
+   ],
+   "out": "สกิลที่เรียกใช้ซ้ำได้ ไม่ต้องอธิบายใหม่",
+   "out_en": "A skill you can reuse without explaining again"
+  }
+ },
+ {
+  "id": "2026-12-07-gemini-notebook-mcp",
+  "cat": "feature",
+  "date": "2026-12-07",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ต่อ Claude กับ Gemini Notebook เพื่อเก็บงานค้นคว้า",
+  "title_en": "Link Claude to Gemini Notebook for research",
+  "sum": "เพจเล่าว่า Google เปิด MCP ของ Gemini Notebook ให้ Claude ช่วยค้น รวบรวมแหล่งข้อมูล และส่งต่อเข้าคลังความรู้ได้ และต่อกับ Obsidian เพื่อเก็บระยะยาวได้ด้วย",
+  "sum_en": "The page says Google released an MCP server for Gemini Notebook, so Claude can research, gather sources and pass them into a knowledge base. It can also work with Obsidian for long-term notes.",
+  "tip": "เริ่มจากหัวข้อเดียวและแหล่งข้อมูลที่เชื่อถือได้ 5 แหล่ง",
+  "tip_en": "Start with one topic and five sources you trust",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02CutJNshCimDFk8MfgpchRm341vvRhkwWjrN4kBBBGMXwVU9TDM9h3G3stingS8ARl&id=61567201152137",
+  "jobs": [
+   "work",
+   "docs"
+  ],
+  "ex": {
+   "k": "diagram",
+   "ask": "หาแหล่งข้อมูลเรื่องรถไฟฟ้าในไทย 5 แหล่ง แล้วเก็บลง Notebook ของฉัน",
+   "ask_en": "Find five sources on EVs in Thailand and save them to my notebook",
+   "do": [
+    "ค้นและคัดแหล่งข้อมูล",
+    "ส่งเข้า Notebook ที่เชื่อมไว้"
+   ],
+   "do_en": [
+    "Finds and picks sources",
+    "Sends them to the connected notebook"
+   ],
+   "out": "คลังข้อมูลที่กลับมาถามต่อได้",
+   "out_en": "A knowledge base you can come back to"
+  }
+ },
+ {
+  "id": "2026-12-06-first-digital-product",
+  "cat": "feature",
+  "date": "2026-12-06",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "เริ่มขายสินค้าดิจิทัลหรือบริการแรกโดยให้ Claude ช่วยวางแผน",
+  "title_en": "Plan a first digital product or service with Claude",
+  "sum": "เพจรวมแนวทางตั้งแต่หาไอเดีย ดูตลาด ทำ E-book หรือเทมเพลต จนถึงเขียนหน้าขาย และเล่าการทดลอง 7 วันของ Mark Tilbury ที่เริ่มจากหาคนที่พร้อมจ่ายก่อนทำแบรนด์ AI ช่วยได้แต่ไม่ได้รับประกันยอดขาย",
+  "sum_en": "The page covers finding an idea, checking the market, making an e-book or template and writing a sales page. It also retells Mark Tilbury's 7-day test, which looked for paying customers before branding. AI helps, but sales aren't guaranteed.",
+  "tip": "คุยกับคนที่อาจซื้อ 5 คนก่อนลงมือทำสินค้า",
+  "tip_en": "Talk to five possible buyers before making anything",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0tL6DUkDQeE4X8xDi6Bm4nvARmjQHmaGutr4MLGb1CchEaHE6TPAdfQeXE9wX6uNWl&id=61567201152137",
+  "jobs": [
+   "write",
+   "work"
+  ],
+  "ex": {
+   "k": "text",
+   "ask": "ฉันทำตารางงานเก่ง ช่วยคิดเทมเพลตขายได้ 3 แบบ พร้อมบอกว่าใครจะซื้อ",
+   "ask_en": "I'm good at planning sheets. Suggest three templates to sell and who would buy them",
+   "do": [
+    "เสนอไอเดียและกลุ่มลูกค้า",
+    "ร่างคำถามไว้ถามลูกค้าจริง"
+   ],
+   "do_en": [
+    "Suggests ideas and buyers",
+    "Drafts questions for real customers"
+   ],
+   "out": "ไอเดีย 3 แบบพร้อมวิธีเช็กว่ามีคนอยากซื้อไหม",
+   "out_en": "Three ideas and a way to check demand"
+  }
+ },
+ {
+  "id": "2026-12-05-managed-agents-brain-and-hands",
+  "cat": "feature",
+  "date": "2026-12-05",
+  "prod": "api",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "Anthropic ออกแบบ AI ให้ทำงานหลายชั่วโมงยังไง",
+  "title_en": "How Anthropic designs agents that run for hours",
+  "sum": "เพจสรุปบทสัมภาษณ์ทีมวิศวกรเรื่อง Claude Managed Agents ว่าเคยสร้างระบบใหม่ถึง 3 ครั้ง และแยกส่วนที่คิดออกจากเครื่องมือที่ลงมือทำ เช่น จัดการไฟล์หรือรันคำสั่ง",
+  "sum_en": "The page sums up an interview with the engineers behind Claude Managed Agents. They rebuilt the system three times and split the part that thinks from the tools that act, such as handling files or running commands.",
+  "tip": "ออกแบบให้งานเริ่มต่อจากจุดที่ค้างได้ ไม่ต้องเริ่มใหม่",
+  "tip_en": "Design jobs so they can resume where they stopped",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid05gr4bE32A3HZTYNJA8nJ7PMUWPrWAYweeuzAUVGkrjeQSDmEJ6XXQ9vAkvRaJy9sl&id=61567201152137",
+  "jobs": [
+   "dev"
+  ],
+  "ex": {
+   "k": "diagram",
+   "ask": "ออกแบบ agent ที่ประมวลผลไฟล์ 500 ไฟล์ และทำต่อได้ถ้าหยุดกลางทาง",
+   "ask_en": "Design an agent that processes 500 files and can resume if it stops",
+   "do": [
+    "แยกส่วนวางแผนออกจากส่วนทำงาน",
+    "เพิ่มจุดบันทึกความคืบหน้า"
+   ],
+   "do_en": [
+    "Splits planning from doing",
+    "Adds saved progress points"
+   ],
+   "out": "ผังระบบที่หยุดแล้วทำต่อได้",
+   "out_en": "A system plan that can stop and resume"
+  }
+ },
+ {
+  "id": "2026-12-04-faceless-youtube-workflow",
+  "cat": "feature",
+  "date": "2026-12-04",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ทำช่อง YouTube แบบไม่เปิดหน้าให้เป็นระบบ",
+  "title_en": "A set process for a faceless YouTube channel",
+  "sum": "เพจสรุปหลายคลิปเรื่องนี้ แกนเดียวกันคือวางหัวข้อเป็นซีรีส์ เขียนบท ใช้ตัวละครหน้าตาคงที่ และเตรียมคลิปไว้หลายตอนก่อนเริ่มลง ส่วนตัวเลขเปิดรายได้ใน 7 วันเป็นคำบอกเล่าของเจ้าของคลิป",
+  "sum_en": "The page recaps several videos with one shared idea: plan topics as a series, write scripts, keep the same character and prepare several episodes before launch. The claim of earning in 7 days comes from the video's maker.",
+  "tip": "วางแผน 10 ตอนแรกก่อนทำตอนที่ 1",
+  "tip_en": "Plan the first ten episodes before making episode one",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0p2mF6pWqLDeFnjRcDwDhTR8jxLrLQCAe99NeVUrSU73nufETvogRcLkKxtSmTUw7l&id=61567201152137",
+  "jobs": [
+   "video"
+  ],
+  "ex": {
+   "k": "video",
+   "ask": "วางซีรีส์ YouTube เรื่องประวัติศาสตร์ไทย 10 ตอน แบบไม่เปิดหน้า",
+   "ask_en": "Plan a ten-episode faceless YouTube series on Thai history",
+   "do": [
+    "เรียงหัวข้อให้ต่อกันเป็นซีรีส์",
+    "เขียนฮุกและโครงบทของแต่ละตอน"
+   ],
+   "do_en": [
+    "Orders topics as a series",
+    "Writes a hook and outline for each episode"
+   ],
+   "out": "แผน 10 ตอนที่หยิบไปเขียนบทต่อได้",
+   "out_en": "A ten-episode plan ready for scripting"
+  }
+ },
+ {
+  "id": "2026-12-02-reflect-monthly-usage",
+  "cat": "feature",
+  "date": "2026-12-02",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ดูว่าเดือนนี้เราใช้ Claude ทำอะไรบ้างด้วย Reflect",
+  "title_en": "See what you used Claude for this month with Reflect",
+  "sum": "Reflect สรุปว่าเราใช้ Claude กับเรื่องไหนบ่อย ช่วงเวลาไหน และควรลองอะไรเพิ่ม เพจบอกว่าใช้ได้ทั้งแบบฟรีและเสียเงิน แต่ต้องเปิด Memory และบางบัญชีอาจยังไม่เห็น",
+  "sum_en": "Reflect sums up what you use Claude for, when, and what to try next. The page says it works on free and paid plans, needs Memory on, and may not show in every account yet.",
+  "tip": "ไปที่ Settings > Wellbeing > Reflect > View",
+  "tip_en": "Go to Settings > Wellbeing > Reflect > View",
+  "url": "https://www.facebook.com/reel/1169111792247285/",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "chart",
+   "ask": "เปิด Settings > Wellbeing > Reflect แล้วกด View",
+   "ask_en": "Open Settings > Wellbeing > Reflect and press View",
+   "do": [
+    "สรุปเรื่องที่ใช้บ่อยและช่วงเวลา",
+    "แนะนำสิ่งที่ควรลอง"
+   ],
+   "do_en": [
+    "Shows common topics and times",
+    "Suggests things to try"
+   ],
+   "out": "ภาพรวมการใช้ Claude ของเดือนนั้น",
+   "out_en": "An overview of your month with Claude"
+  }
+ },
+ {
+  "id": "2026-11-30-docs-sheets-whiteboards-in-claude",
+  "cat": "feature",
+  "date": "2026-11-30",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ทำเอกสาร ตาราง และกระดานไอเดียจบใน Claude",
+  "title_en": "Documents, sheets and whiteboards inside Claude",
+  "sum": "เพจรวมเครื่องมือที่ทำงานต่อได้ใน Claude เลย เช่น Docs, Sheets, Slides, Design และ Whiteboards ช่วยลดการก๊อปคำตอบไปทำต่อในแอปอื่น",
+  "sum_en": "The page rounds up tools that let you keep working inside Claude, such as Docs, Sheets, Slides, Design and Whiteboards, with less copying into other apps.",
+  "tip": "งานที่ต้องแก้หลายรอบ ให้สั่งทำเป็น Docs หรือ Sheets ตั้งแต่แรก",
+  "tip_en": "For work you will edit often, ask for a Doc or Sheet from the start",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid09bTVum7NXMKWJoATBywwJN9qPxhG2rR8haupahUhRUm3y8yjpvfHgqoJWbaYxpFcl&id=61567201152137",
+  "jobs": [
+   "work",
+   "docs"
+  ],
+  "ex": {
+   "k": "doc",
+   "ask": "เอาโน้ตนี้ทำเป็นตารางงบทริป แล้วรวมยอดให้ด้วย",
+   "ask_en": "Turn these notes into a trip budget sheet with totals",
+   "do": [
+    "สร้างตารางและสูตร",
+    "ให้แก้ตัวเลขต่อได้ใน Claude"
+   ],
+   "do_en": [
+    "Builds the sheet and formulas",
+    "Lets you edit it in Claude"
+   ],
+   "out": "ตารางงบที่แก้แล้วยอดรวมเปลี่ยนตาม",
+   "out_en": "A budget sheet whose totals update"
+  }
+ },
+ {
+  "id": "2026-11-30-limit-runs-out-fast",
+  "cat": "feature",
+  "date": "2026-11-30",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "โควตาหมดไว ลองปรับคำสั่งพวกนี้ใน Claude Code",
+  "title_en": "Limits running out? Try these Claude Code commands",
+  "sum": "เพจแนะนำให้เลือกรุ่นให้พอดีงาน ลดระดับการคิดในงานง่าย ล้างแชตเมื่อเปลี่ยนงาน ย่อแชตที่ยาว และดูว่าอะไรกินพื้นที่ รวมถึงปิดเครื่องมือที่ไม่ได้ใช้",
+  "sum_en": "The page suggests matching the model to the job, lowering effort for easy work, clearing the chat when you switch jobs, compacting long chats and checking what fills the space. Turn off unused tools too.",
+  "tip": "เริ่มจาก /context เพื่อดูว่าอะไรกินที่มากสุด",
+  "tip_en": "Start with /context to see what takes the most space",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0uLJK5XrBcwJzabXfGC2qsGVH7G7d1PAm3TyFjz1CcL8Nr7CbzNqHu14PP7zG4qLkl&id=61567201152137",
+  "jobs": [
+   "dev",
+   "work"
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "/context",
+   "ask_en": "/context",
+   "do": [
+    "แสดงว่าอะไรใช้พื้นที่ในแชต",
+    "จากนั้นใช้ /clear หรือ /compact ตามที่เห็น"
+   ],
+   "do_en": [
+    "Shows what fills the chat",
+    "Then use /clear or /compact as needed"
+   ],
+   "out": "รู้ว่าควรตัดอะไรก่อน",
+   "out_en": "You know what to cut first"
+  },
+  "cmd": "/context"
+ },
+ {
+  "id": "2026-11-29-small-automation-first",
+  "cat": "feature",
+  "date": "2026-11-29",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "เริ่มทำงานอัตโนมัติจากงานเล็กที่ใช้ได้จริง",
+  "title_en": "Start automating with one small job that works",
+  "sum": "เพจสรุปกรอบ 6 ขั้นสำหรับเปลี่ยนงานซ้ำเป็นงานอัตโนมัติ ใจความคือลองทำให้ได้ผลก่อน และอย่าสร้างระบบใหญ่จนต้องมาคอยดูแล",
+  "sum_en": "The page outlines six steps for turning repeated work into automation. The main point: prove it works first, and don't build something so big that it needs constant care.",
+  "tip": "เลือกงานที่ทำทุกวันและใช้เวลาไม่เกิน 15 นาที",
+  "tip_en": "Pick a daily job that takes under 15 minutes",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid021RhmGboyfb7PYgcjTxXMJSX1SqDjwZJ1GZpNV5SEcrrg7WzsfTvqiHWjKVpSfM3Tl&id=61567201152137",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "diagram",
+   "ask": "ฉันรวมยอดขายจากอีเมลทุกเช้า ช่วยออกแบบให้ทำอัตโนมัติแบบง่ายที่สุด",
+   "ask_en": "I total sales from emails every morning. Design the simplest way to automate it",
+   "do": [
+    "ถามขั้นตอนที่ทำอยู่ตอนนี้",
+    "เสนอแบบเล็กสุดที่ลองได้วันนี้"
+   ],
+   "do_en": [
+    "Asks how you do it now",
+    "Suggests the smallest version to try today"
+   ],
+   "out": "แผนอัตโนมัติขั้นแรก พร้อมจุดที่คนต้องตรวจ",
+   "out_en": "A first automation plan, with points to check"
+  }
+ },
+ {
+  "id": "2026-11-27-motion-graphics-scene-by-scene",
+  "cat": "feature",
+  "date": "2026-11-27",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ทำโมชันกราฟิกด้วย Claude Code ให้แยกทีละฉาก",
+  "title_en": "Make motion graphics in Claude Code one scene at a time",
+  "sum": "สั่งทั้งคลิปในพรอมป์ตเดียวมักได้งานที่ดูสำเร็จรูป และพอแก้คำเดียวกลับถูกรื้อทั้งคลิป เพจแนะนำแนวคิดจากช่อง AI LABS ให้วางแบบและแยกงานเป็นส่วนก่อนลงมือ",
+  "sum_en": "One prompt for a whole clip often gives generic work, and changing one word can rebuild everything. The page shares an idea from the AI LABS channel: design first and split the job into parts.",
+  "tip": "ให้แต่ละฉากเป็นคนละไฟล์ จะได้แก้ฉากเดียวโดยไม่กระทบฉากอื่น",
+  "tip_en": "Keep each scene in its own file so one fix leaves the rest alone",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid09a9VKL45PGb8YkR7FMBpRrLdkD5KgaLwh1VqeJoo4QaZFXCBiruuDjSp34aLfTVrl&id=61567201152137",
+  "jobs": [
+   "video"
+  ],
+  "ex": {
+   "k": "video",
+   "ask": "ทำคลิป 4 ฉาก แยกไฟล์ทีละฉาก ให้ดูฉากแรกก่อนทำต่อ",
+   "ask_en": "Make a four-scene clip, one file per scene, and show me the first before going on",
+   "do": [
+    "วางแบบภาพและแบ่งฉาก",
+    "ทำฉากแรกให้ตรวจ"
+   ],
+   "do_en": [
+    "Plans the look and scenes",
+    "Builds the first for review"
+   ],
+   "out": "คลิปที่แก้ทีละฉากได้",
+   "out_en": "A clip you can fix scene by scene"
+  }
+ },
+ {
+  "id": "2026-11-27-shorts-with-higgsfield",
+  "cat": "feature",
+  "date": "2026-11-27",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ทำคลิปสั้นด้วย Claude คู่กับ Higgsfield เลือกได้ว่าจะคุมแค่ไหน",
+  "title_en": "Short clips with Claude and Higgsfield, with as much control as you want",
+  "sum": "เพจสรุปวิธีให้ Claude คิดบทและวางโครง แล้วสั่ง Higgsfield สร้างภาพและวิดีโอผ่าน MCP แบ่งเป็น 5 แบบ ตั้งแต่ปล่อยให้ทำเองจนถึงคุมเองทีละขั้น",
+  "sum_en": "The page explains having Claude write and plan, then Higgsfield create images and video through MCP. It lists five approaches, from hands-off to step by step.",
+  "tip": "เช็กเครดิตของ Higgsfield ก่อนกดสร้างหลายคลิป",
+  "tip_en": "Check your Higgsfield credits before making many clips",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0fchnnLF8HnXsAijrK9mrzdjPfLVhWspPHciBRLwcFh5BCxx8iZeiQyMchm9Mx92Cl&id=61567201152137",
+  "jobs": [
+   "video"
+  ],
+  "ex": {
+   "k": "video",
+   "ask": "คิดบทคลิปสั้น 30 วินาทีเรื่องกาแฟดริป พร้อมพรอมป์ตภาพทีละช็อต",
+   "ask_en": "Write a 30-second short on drip coffee with an image prompt per shot",
+   "do": [
+    "เขียนฮุกและบท",
+    "แตกเป็นช็อตพร้อมพรอมป์ต"
+   ],
+   "do_en": [
+    "Writes the hook and script",
+    "Splits it into shots with prompts"
+   ],
+   "out": "บทและพรอมป์ตที่พร้อมส่งไปสร้างคลิป",
+   "out_en": "A script and prompts ready for making the clip"
+  }
+ },
+ {
+  "id": "2026-11-27-data-prompts-excel-to-dashboard",
+  "cat": "feature",
+  "date": "2026-11-27",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ให้ Claude ตรวจ Excel ก่อนวิเคราะห์และทำแดชบอร์ด",
+  "title_en": "Have Claude check the Excel file before analysis and dashboards",
+  "sum": "เพจทำชุดพรอมป์ตสำหรับคนทำข้อมูล ไล่ตั้งแต่ตรวจไฟล์ หาความผิดปกติ วิเคราะห์ สรุปให้คนอื่นเข้าใจ จนถึงวางแผนแดชบอร์ด",
+  "sum_en": "The page made a prompt set for data work: check the file, find oddities, analyse, explain to others and plan a dashboard.",
+  "tip": "สั่งให้ตรวจคุณภาพข้อมูลก่อนเสมอ อย่าเพิ่งถามหาคำตอบ",
+  "tip_en": "Always ask for a data check before asking for answers",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02bJghGtdkswnMLdZsQd3rXq86hnC3pUCSnjVB9nJZfHvPNT27VmHH6j1C4BKoCv4l&id=61567201152137",
+  "jobs": [
+   "data"
+  ],
+  "ex": {
+   "k": "chart",
+   "ask": "ตรวจไฟล์นี้ก่อนว่ามีค่าว่าง ค่าซ้ำ หรือค่าผิดปกติตรงไหน ยังไม่ต้องวิเคราะห์",
+   "ask_en": "First check this file for blanks, duplicates or odd values. Don't analyse yet",
+   "do": [
+    "ไล่ตรวจทีละคอลัมน์",
+    "สรุปปัญหาและวิธีแก้"
+   ],
+   "do_en": [
+    "Checks each column",
+    "Lists problems and fixes"
+   ],
+   "out": "รายการข้อมูลที่ต้องแก้ก่อนทำกราฟ",
+   "out_en": "What to fix before making charts"
+  }
+ },
+ {
+  "id": "2026-11-26-scope-lock-edits",
+  "cat": "feature",
+  "date": "2026-11-26",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "สั่งแก้จุดเดียว ให้บอกด้วยว่าอะไรห้ามแตะ",
+  "title_en": "For a small edit, say what must not change",
+  "sum": "ถ้าไม่บอกขอบเขต Claude อาจเปลี่ยนส่วนอื่นไปด้วย ให้ระบุทั้งส่วนที่ให้แก้และส่วนที่ต้องคงเดิม แล้วขอสรุปว่าแก้อะไรไปบ้าง",
+  "sum_en": "Without limits, Claude may change other parts too. Say what to edit and what to keep, then ask for a list of changes.",
+  "tip": "ปิดท้ายคำสั่งด้วย \"สรุปสิ่งที่แก้ให้ด้วย\"",
+  "tip_en": "End with \"list what you changed\"",
+  "url": "https://www.facebook.com/reel/2070244250345593/",
+  "jobs": [
+   "docs",
+   "write"
+  ],
+  "ex": {
+   "k": "text",
+   "ask": "แก้แค่ย่อหน้าที่ 2 ให้สั้นลง ตารางและตัวเลขทั้งหมดห้ามเปลี่ยน แล้วสรุปว่าแก้อะไร",
+   "ask_en": "Shorten paragraph 2 only. Leave the table and all numbers alone, then list your changes",
+   "do": [
+    "แก้เฉพาะย่อหน้าที่ระบุ",
+    "แจ้งรายการที่เปลี่ยน"
+   ],
+   "do_en": [
+    "Edits only that paragraph",
+    "Lists what changed"
+   ],
+   "out": "เอกสารเดิมที่เปลี่ยนแค่จุดเดียว",
+   "out_en": "The same document with one change"
+  }
+ },
+ {
+  "id": "2026-11-25-learn-from-corrections",
+  "cat": "feature",
+  "date": "2026-11-25",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ให้ Claude จำสิ่งที่เราแก้ จะได้ไม่ต้องสอนซ้ำ",
+  "title_en": "Have Claude keep your corrections so you don't repeat them",
+  "sum": "เพจสรุปแนวคิดที่ต่อยอดจากคอร์ส Stanford ว่าให้เก็บข้อผิดพลาดและวิธีที่ถูกเป็นกฎ แล้วใช้กฎนั้นกับงานรอบต่อไป งานจะตรงใจขึ้นเรื่อยๆ",
+  "sum_en": "The page sums up an idea built on a Stanford course: save mistakes and their fixes as rules, then apply them next time so work gets closer to what you want.",
+  "tip": "หลังแก้งานเสร็จ ให้ถามว่า \"ควรจดกฎอะไรจากรอบนี้\"",
+  "tip_en": "After a round of edits, ask \"what rule should we save from this?\"",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Butt9FBwM7ziHNYRpgDyFxni9rMaWqBUTwN5SjRdAUAqf6ZRYeEhTXdJma7oqn25l&id=61567201152137",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "text",
+   "ask": "จากที่ฉันแก้อีเมลนี้ไป 3 จุด สรุปเป็นกฎไว้ใช้กับอีเมลครั้งหน้า",
+   "ask_en": "From the three edits I made to this email, write rules for next time",
+   "do": [
+    "เทียบก่อนและหลังแก้",
+    "เขียนเป็นกฎสั้นๆ"
+   ],
+   "do_en": [
+    "Compares before and after",
+    "Writes short rules"
+   ],
+   "out": "กฎการเขียนที่เอาไปใช้ซ้ำได้",
+   "out_en": "Writing rules you can reuse"
+  }
+ },
+ {
+  "id": "2026-11-25-prompt-chaining",
+  "cat": "feature",
+  "date": "2026-11-25",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "งานใหญ่ให้แบ่งเป็นขั้น แล้วส่งผลต่อกัน",
+  "title_en": "Split big jobs into steps that feed each other",
+  "sum": "เทคนิค Prompt Chaining จากบทความของ Anthropic คือไม่สั่งทุกอย่างในครั้งเดียว ให้ทำทีละขั้นแล้วเอาผลไปใช้ขั้นต่อไป จะตรวจและแก้ได้ง่ายกว่า",
+  "sum_en": "Prompt chaining, from an Anthropic article, means not asking for everything at once. Do one step, then use its result in the next, so it's easier to check and fix.",
+  "tip": "ตรวจผลของแต่ละขั้นก่อนสั่งขั้นต่อไป",
+  "tip_en": "Check each step before asking for the next",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0ZiSRdwGLwW9sqjyZhZmeTbkyfqbZq5XqdD559NKuAV86GL2nuDC97GCdCiyNzmr4l&id=61567201152137",
+  "jobs": [
+   "work",
+   "docs"
+  ],
+  "ex": {
+   "k": "diagram",
+   "ask": "ขั้นแรก ดึงเฉพาะมติและงานที่ต้องทำจากโน้ตประชุมนี้ ยังไม่ต้องเขียนรายงาน",
+   "ask_en": "Step one: pull only decisions and tasks from these notes. No report yet",
+   "do": [
+    "ดึงข้อมูลสำคัญให้ตรวจก่อน",
+    "ใช้ผลที่ตรวจแล้วเขียนรายงาน"
+   ],
+   "do_en": [
+    "Pulls the key facts for you to check",
+    "Writes the report from them"
+   ],
+   "out": "รายงานที่แก้น้อยลง เพราะตรวจมาทีละขั้น",
+   "out_en": "A report that needs fewer fixes"
+  }
+ },
+ {
+  "id": "2026-11-24-what-expert-users-do",
+  "cat": "feature",
+  "date": "2026-11-24",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "คนที่ใช้ Claude เก่งทำอะไรต่างจากคนทั่วไป",
+  "title_en": "What skilled Claude users do differently",
+  "sum": "เพจสรุปงานศึกษาของ Anthropic จากผู้ใช้กว่า 235,000 คน พบว่าผู้ใช้ที่เชี่ยวชาญได้งานที่ตรวจแล้วใช้ได้จริงมากกว่าผู้ใช้ทั่วไปเกิน 2 เท่า จุดต่างอยู่ที่วิธีทำงานร่วมกันมากกว่าการเขียนพรอมป์ตเก่ง",
+  "sum_en": "The page sums up an Anthropic study of over 235,000 users. Experts got more than twice as much verified, usable work as typical users. How they work with Claude mattered more than clever prompts.",
+  "tip": "บอก Claude ตั้งแต่ต้นว่างานที่เสร็จแล้วต้องผ่านอะไรบ้าง",
+  "tip_en": "Tell Claude up front what finished work must pass",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Dm2fCqggeX2kwie23qi5bRDLxWkZ1MQaTn4h5tdwJfA4yFdsRJHuH8tSBx1ThcPdl&id=61567201152137",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "chat",
+   "ask": "งานนี้ถือว่าเสร็จเมื่อผ่าน 3 ข้อนี้ ช่วยตรวจตัวเองก่อนส่งให้ฉัน",
+   "ask_en": "This is done when it passes these three checks. Test it yourself before you show me",
+   "do": [
+    "ทำงานตามเกณฑ์ที่ให้",
+    "ตรวจทีละข้อแล้วรายงาน"
+   ],
+   "do_en": [
+    "Works to your criteria",
+    "Checks each one and reports"
+   ],
+   "out": "งานพร้อมผลตรวจว่าผ่านข้อไหนบ้าง",
+   "out_en": "The work, with a result for each check"
+  }
+ },
+ {
+  "id": "2026-11-23-separate-facts-from-guesses",
+  "cat": "feature",
+  "date": "2026-11-23",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ให้ Claude แยกข้อเท็จจริงออกจากสิ่งที่เดา",
+  "title_en": "Have Claude separate facts from guesses",
+  "sum": "คำตอบที่ฟังน่าเชื่ออาจมีส่วนที่ผิดปนอยู่ เพจแนะนำให้สั่งแยกเป็นข้อมูลที่ยืนยันได้ ข้อสันนิษฐาน และสิ่งที่ต้องตรวจต่อ พร้อมอนุญาตให้ตอบว่าไม่รู้",
+  "sum_en": "A convincing answer can still be partly wrong. The page suggests asking Claude to split it into confirmed facts, assumptions and things to check, and letting it say it doesn't know.",
+  "tip": "เรื่องสำคัญให้เปิดแหล่งอ้างอิงดูเองอีกครั้ง",
+  "tip_en": "For anything important, open the sources yourself",
+  "url": "https://www.facebook.com/reel/4432565717053592/",
+  "jobs": [
+   "work",
+   "data"
+  ],
+  "ex": {
+   "k": "text",
+   "ask": "ตอบโดยแยก 3 ส่วน: ยืนยันได้ (ใส่แหล่ง), สันนิษฐาน, ต้องตรวจเพิ่ม ถ้าไม่รู้ให้บอกว่าไม่รู้",
+   "ask_en": "Answer in three parts: confirmed (with source), assumed, needs checking. Say so if you don't know",
+   "do": [
+    "แยกคำตอบตามความแน่ใจ",
+    "ใส่แหล่งให้ส่วนที่ยืนยันได้"
+   ],
+   "do_en": [
+    "Sorts the answer by certainty",
+    "Adds sources to confirmed parts"
+   ],
+   "out": "คำตอบที่เห็นชัดว่าตรงไหนต้องตรวจ",
+   "out_en": "An answer that shows what to check"
+  }
+ },
+ {
+  "id": "2026-11-23-brief-like-a-new-colleague",
+  "cat": "feature",
+  "date": "2026-11-23",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "สั่งงาน Claude เหมือนมอบงานให้พนักงานใหม่ที่เก่ง",
+  "title_en": "Brief Claude like a capable new colleague",
+  "sum": "เพจหยิบคำแนะนำของ Anthropic มาว่า Claude เก่งแต่ยังไม่รู้วิธีทำงานของเรา ให้บอกว่าต้องการอะไร ใส่ข้อมูลที่จำเป็น และแสดงตัวอย่างงานที่ชอบ",
+  "sum_en": "The page shares Anthropic's advice: Claude is capable but doesn't know how you work. Say what you want, give the needed background and show an example you like.",
+  "tip": "ลองให้เพื่อนอ่านคำสั่ง ถ้าเพื่อนงง Claude ก็น่าจะงง",
+  "tip_en": "If a friend finds your prompt confusing, Claude may too",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02uUVKKWZ7pMjnpAQea1TbPmKohWA1VxJEdmqhHiQbpyTNh4qNPR8ejmGqmuikgv1ql&id=61567201152137",
+  "jobs": [
+   "work",
+   "write"
+  ],
+  "ex": {
+   "k": "text",
+   "ask": "เขียนโพสต์ขายสบู่ 80 คำ ให้แม่ลูกอ่อนอ่าน โทนอบอุ่น ตามตัวอย่างนี้",
+   "ask_en": "Write an 80-word soap post for new mothers, warm in tone, like this example",
+   "do": [
+    "อ่านกลุ่มคนอ่าน ความยาว และตัวอย่าง",
+    "เขียนตามแนวนั้น"
+   ],
+   "do_en": [
+    "Reads the audience, length and example",
+    "Writes to match"
+   ],
+   "out": "โพสต์ที่ใกล้เคียงกับที่ต้องการตั้งแต่รอบแรก",
+   "out_en": "A post close to what you want on the first try"
+  }
+ },
+ {
+  "id": "2026-11-23-find-hidden-formula-errors",
+  "cat": "feature",
+  "date": "2026-11-23",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ยอดรวมเกือบถูก แต่สูตรข้างในผิด ให้ Claude ไล่ตรวจ",
+  "title_en": "The total looks right but formulas are wrong: let Claude check",
+  "sum": "เพจทำไฟล์ค่าคอมตัวอย่างแล้วใส่จุดผิดไว้ 3 จุดที่หักลบกันเอง ยอดรวมจึงคลาดแค่ 444 บาท Claude ไล่ดูทีละช่องแล้วเจอครบทั้งสาม",
+  "sum_en": "The page made a sample commission file with three errors that nearly cancelled out, so the total was off by only 444 baht. Claude went through each cell and found all three.",
+  "tip": "แนบไฟล์ Excel ตัวจริงที่ยังมีสูตร อย่าส่งเป็นรูปหรือ PDF",
+  "tip_en": "Attach the real Excel file with formulas, not a picture or PDF",
+  "url": "https://www.facebook.com/reel/1120536964152409/",
+  "jobs": [
+   "data",
+   "docs"
+  ],
+  "ex": {
+   "k": "chart",
+   "ask": "ตรวจสูตรทุกช่องในไฟล์ค่าคอมนี้ มีช่องไหนอ้างผิดหรือถูกพิมพ์ทับไหม",
+   "ask_en": "Check every formula in this commission file. Any wrong references or typed-over cells?",
+   "do": [
+    "ไล่ดูสูตรทีละช่อง",
+    "บอกผลต่างของแต่ละจุด"
+   ],
+   "do_en": [
+    "Goes through each formula",
+    "Gives the effect of each error"
+   ],
+   "out": "รายการเซลล์ที่ผิดพร้อมสูตรที่ถูก",
+   "out_en": "The wrong cells with correct formulas"
+  }
+ },
+ {
+  "id": "2026-11-20-three-line-summary-for-the-boss",
+  "cat": "feature",
+  "date": "2026-11-20",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "สรุปไฟล์ยอดขายให้หัวหน้าอ่านจบใน 3 บรรทัด",
+  "title_en": "Sum up a sales file in three lines for your boss",
+  "sum": "เพจพบว่าสั่ง \"สรุปไฟล์นี้\" ได้คำตอบยาวเกือบ 20 บรรทัด แต่พอบอกว่าใครอ่าน เอาไปตัดสินใจอะไร และขอกี่บรรทัด ก็ได้สามบรรทัดที่เห็นเรื่องสำคัญชัดกว่า",
+  "sum_en": "\"Sum up this file\" gave the page almost 20 lines. Adding who will read it, what they will decide and how many lines gave three, with the key point clearer.",
+  "tip": "ใส่ 3 อย่างทุกครั้ง: ใครอ่าน ใช้ทำอะไร ยาวแค่ไหน",
+  "tip_en": "Always give three things: reader, purpose, length",
+  "url": "https://www.facebook.com/reel/2392640821545024/",
+  "jobs": [
+   "data",
+   "docs"
+  ],
+  "ex": {
+   "k": "chart",
+   "ask": "สรุปยอดขายปีนี้ 3 บรรทัด ให้หัวหน้าใช้ตัดสินใจเรื่องงบปีหน้า",
+   "ask_en": "Sum up this year's sales in three lines for my boss to decide next year's budget",
+   "do": [
+    "หาเรื่องที่กระทบการตัดสินใจ",
+    "ตัดรายละเอียดที่ไม่จำเป็น"
+   ],
+   "do_en": [
+    "Finds what affects the decision",
+    "Cuts the rest"
+   ],
+   "out": "สรุปสั้นที่อ่านจบก่อนเข้าประชุม",
+   "out_en": "A summary you can read before the meeting"
+  }
+ },
+ {
+  "id": "2026-11-19-whiteboards-to-prototype",
+  "cat": "feature",
+  "date": "2026-11-19",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "โยนภาพร่างลง Whiteboards แล้วทำเป็นต้นแบบที่กดได้",
+  "title_en": "Put a sketch on Whiteboards and turn it into a clickable prototype",
+  "sum": "เพจสรุปคลิปจากช่อง Educraft ว่า Whiteboards ให้เรากับ Claude คิดงานบนกระดานเดียวกัน และเอาไฟล์มาทำเป็นไทม์ไลน์ แผนงาน หรือต้นแบบที่ลองกดได้",
+  "sum_en": "The page recaps an Educraft video: Whiteboards lets you and Claude work on one board and turn files into a timeline, a plan or a prototype you can click.",
+  "tip": "ถ่ายรูปภาพร่างบนกระดาษแล้ววางลงบอร์ดได้เลย",
+  "tip_en": "Take a photo of a paper sketch and drop it on the board",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02KZBHUekzAexMhroKC2ufJiHtUQL9ih5eEZKdt91pP6GZKnhsRYL6pc4JCME9uE7Nl&id=61567201152137",
+  "jobs": [
+   "design",
+   "work"
+  ],
+  "ex": {
+   "k": "ui",
+   "ask": "จากภาพร่างนี้ ทำต้นแบบหน้าจองคิวร้านตัดผมที่กดเลือกเวลาได้",
+   "ask_en": "From this sketch, make a barber booking page where I can pick a time",
+   "do": [
+    "อ่านภาพร่างบนบอร์ด",
+    "สร้างต้นแบบข้างๆ ให้ลองกด"
+   ],
+   "do_en": [
+    "Reads the sketch on the board",
+    "Builds a prototype beside it"
+   ],
+   "out": "ต้นแบบที่เอาไปให้คนอื่นลองได้",
+   "out_en": "A prototype others can try"
+  }
+ },
+ {
+  "id": "2026-11-19-triage-the-inbox",
+  "cat": "feature",
+  "date": "2026-11-19",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ให้ Claude คัดอีเมลเช้านี้ว่าอันไหนต้องทำก่อน",
+  "title_en": "Have Claude sort this morning's email by what matters",
+  "sum": "ต่อ Gmail กับ Claude แล้วให้ดูอีเมล 24 ชั่วโมงล่าสุด สรุปว่าใครเรื่องอะไร และอันไหนต้องตอบก่อน ช่วยให้ไม่ต้องไล่อ่านทีละฉบับ",
+  "sum_en": "Connect Gmail and have Claude look at the last 24 hours, say who wrote about what, and which to answer first, so you don't read each one.",
+  "tip": "สั่งให้ร่างคำตอบไว้ก่อน อย่าเพิ่งให้ส่งเอง",
+  "tip_en": "Ask for drafts first, not sending",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02hVhFMNa3NNMtmWfJBkdevxjp5UXeuRiaKjAYK8TpFAY86mfSjxvTwCkfeRjCm7J8l&id=61567201152137",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "chat",
+   "ask": "ดูอีเมล 24 ชั่วโมงล่าสุด แยกเป็นต้องตอบวันนี้ รอได้ และแค่รับรู้",
+   "ask_en": "Look at my last 24 hours of email and sort it: answer today, can wait, just for information",
+   "do": [
+    "อ่านและจัดกลุ่มอีเมล",
+    "ร่างคำตอบของเรื่องด่วน"
+   ],
+   "do_en": [
+    "Reads and groups the email",
+    "Drafts replies to the urgent ones"
+   ],
+   "out": "รายการอีเมลที่ต้องจัดการตามลำดับ",
+   "out_en": "Emails to handle, in order"
+  }
+ },
+ {
+  "id": "2026-11-19-plan-camera-in-blender",
+  "cat": "feature",
+  "date": "2026-11-19",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "วางมุมกล้องใน Blender ก่อนให้ AI ทำวิดีโอ",
+  "title_en": "Plan the camera in Blender before AI makes the video",
+  "sum": "เพจสรุปวิธีของ Dan Kieft ให้ Claude สร้างฉาก 3 มิติแบบหยาบใน Blender เพื่อกำหนดกล้องและการเคลื่อนไหวก่อน แล้วค่อยใช้ AI ทำภาพจริง ช่วยลดการเจนซ้ำ",
+  "sum_en": "The page recaps Dan Kieft's method: Claude builds a rough 3D scene in Blender to set the camera and movement, then AI makes the final look, with fewer retries.",
+  "tip": "ฉากหยาบใช้กล่องและทรงง่ายๆ ก็พอ ไม่ต้องสวย",
+  "tip_en": "Boxes and simple shapes are enough for the rough scene",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02qNxTii1JcYNuMmDvNN6Q67pLUGsrm2PJZd5fW5CkZ9cwUpHbRDb76owti7ZhJGVPl&id=61567201152137",
+  "jobs": [
+   "video"
+  ],
+  "ex": {
+   "k": "video",
+   "ask": "สร้างฉากหยาบใน Blender ให้กล้องเคลื่อนรอบรถช้าๆ 5 วินาที",
+   "ask_en": "Build a rough Blender scene with the camera moving slowly round a car for 5 seconds",
+   "do": [
+    "วางวัตถุแบบง่าย",
+    "ตั้งเส้นทางกล้อง"
+   ],
+   "do_en": [
+    "Places simple objects",
+    "Sets the camera path"
+   ],
+   "out": "คลิปหยาบไว้เป็นแนวให้ AI ทำภาพจริง",
+   "out_en": "A rough clip to guide the final AI video"
+  }
+ },
+ {
+  "id": "2026-11-18-short-notes-beat-many-files",
+  "cat": "feature",
+  "date": "2026-11-18",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "จดให้น้อยแต่ตรงเรื่อง ดีกว่าจดทุกอย่าง",
+  "title_en": "Fewer, better notes beat writing everything down",
+  "sum": "เพจเล่าผลทดลองของ Anthropic ที่ให้ Claude สองรุ่นเล่นโปเกมอน รุ่นเก่าจด 413 ไฟล์ ได้ 1 เหรียญ รุ่นใหม่จดแค่ 10 ไฟล์ ได้ 4 เหรียญ บทเรียนคืออย่าจดสิ่งที่เปิดดูเองได้",
+  "sum_en": "The page shares an Anthropic test with two Claude versions playing Pokémon. The older wrote 413 files and won 1 badge; the newer wrote 10 and won 4. The lesson: don't note what can simply be looked up.",
+  "tip": "ลบบรรทัดใน CLAUDE.md ที่ Claude หาเองได้จากไฟล์",
+  "tip_en": "Delete CLAUDE.md lines Claude can find in the files",
+  "url": "https://www.facebook.com/reel/1155639207157140/",
+  "jobs": [
+   "dev",
+   "work"
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "อ่าน CLAUDE.md นี้ แล้วบอกว่าบรรทัดไหนตัดได้เพราะดูจากไฟล์ก็รู้",
+   "ask_en": "Read this CLAUDE.md and say which lines can go because the files already show them",
+   "do": [
+    "เทียบแต่ละบรรทัดกับไฟล์จริง",
+    "เสนอฉบับที่สั้นลง"
+   ],
+   "do_en": [
+    "Compares each line with the files",
+    "Suggests a shorter version"
+   ],
+   "out": "ไฟล์คำสั่งที่สั้นและตรงเรื่องขึ้น",
+   "out_en": "A shorter, sharper instruction file"
+  }
+ },
+ {
+  "id": "2026-11-17-claude-code-with-ollama",
+  "cat": "feature",
+  "date": "2026-11-17",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ใช้ Claude Code กับโมเดลในเครื่องผ่าน Ollama",
+  "title_en": "Use Claude Code with a local model through Ollama",
+  "sum": "เพจแนะนำให้ต่อ Claude Code กับ Ollama เพื่อรันโมเดลบนคอมตัวเอง ไม่เสียค่า API และใช้แบบออฟไลน์ได้ แต่เป็นโมเดลอื่น ไม่ใช่ตัว Claude ผลงานจึงขึ้นกับโมเดลและสเปกคอม",
+  "sum_en": "The page shows Claude Code linked to Ollama to run a model on your own computer, with no API cost and offline use. It is a different model, not Claude itself, so results depend on that model and your hardware.",
+  "tip": "ลองกับโปรเจกต์เล็กก่อน และเช็กแรมที่โมเดลต้องใช้",
+  "tip_en": "Try a small project and check the memory the model needs",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02HtkDtvy6Fo7qbsrXmdYjvo6vsB72s5B8fzpSBsvXQpzrLD5g85ZFvS5JspdMXSghl&id=61567201152137",
+  "jobs": [
+   "dev"
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "ทำเว็บจดรายจ่ายแบบง่าย เก็บข้อมูลไว้ในเครื่อง",
+   "ask_en": "Make a simple expense page that keeps data on this computer",
+   "do": [
+    "ใช้โมเดลในเครื่องเขียนไฟล์",
+    "แก้ต่อได้โดยไม่ต้องต่อเน็ต"
+   ],
+   "do_en": [
+    "Writes files with the local model",
+    "Keeps working offline"
+   ],
+   "out": "เว็บเล็กๆ ที่ทำโดยข้อมูลไม่ออกนอกเครื่อง",
+   "out_en": "A small page made without data leaving your computer"
+  }
+ },
+ {
+  "id": "2026-11-17-claude-in-meetings",
+  "cat": "feature",
+  "date": "2026-11-17",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ให้ Claude เข้าประชุมแล้วเริ่มทำงานต่อได้ทันที",
+  "title_en": "Bring Claude into a meeting so work starts right away",
+  "sum": "เพจเล่าว่า Claude Meetings เข้า Google Meet ได้ ช่วยจดประเด็น ตอบคำถาม และทำเอกสารระหว่างประชุม งานหลังประชุมจึงเหลือน้อยลง",
+  "sum_en": "The page says Claude Meetings can join Google Meet, take notes, answer questions and make documents during the call, leaving less to do afterwards.",
+  "tip": "บอกทุกคนในห้องก่อนว่ามี AI ช่วยจด",
+  "tip_en": "Tell everyone in the call that AI is taking notes",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ZauJkjHjT1ZjdmLag8nsPGjLnXAJQa19ZFfuSv7XBYNpwSSU7yDH2R6sWciWdteal&id=61567201152137",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "doc",
+   "ask": "สรุปมติประชุมนี้ แล้วทำตารางว่าใครต้องทำอะไรภายในวันไหน",
+   "ask_en": "Sum up this meeting's decisions and make a table of who does what by when",
+   "do": [
+    "แยกมติออกจากเรื่องที่ยังคุยไม่จบ",
+    "ทำตารางผู้รับผิดชอบ"
+   ],
+   "do_en": [
+    "Separates decisions from open points",
+    "Builds a table of owners"
+   ],
+   "out": "ตารางงานที่ส่งให้ทีมได้หลังจบประชุม",
+   "out_en": "A task table to send when the meeting ends"
+  }
+ },
+ {
+  "id": "2026-11-16-let-claude-ask-first",
+  "cat": "feature",
+  "date": "2026-11-16",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "คิดคำสั่งไม่ออก ให้ Claude ถามเราทีละข้อ",
+  "title_en": "Not sure what to ask? Let Claude question you one at a time",
+  "sum": "ไม่ต้องเขียนคำสั่งให้ครบตั้งแต่แรก เล่าทุกอย่างที่คิดออกแบบไม่ต้องเรียง แล้วให้ Claude ถามจุดที่ยังไม่ชัดทีละข้อ จนสรุปเป็นบรีฟสั้นๆ ก่อนเริ่มทำ",
+  "sum_en": "You don't need a perfect prompt. Say everything you can think of in any order, let Claude ask about unclear points one at a time, then have it write a short brief before starting.",
+  "tip": "ต่อท้ายว่า \"ถามฉันทีละข้อในจุดที่ยังไม่ชัด\"",
+  "tip_en": "End with \"ask me about anything unclear, one question at a time\"",
+  "url": "https://www.facebook.com/reel/1516480347017366/",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "chat",
+   "ask": "อยากทำงานวันเกิดแม่ งบไม่เยอะ คนราว 15 ถามฉันทีละข้อในจุดที่ยังไม่ชัด",
+   "ask_en": "I want to plan Mum's birthday, small budget, about 15 people. Ask me what's unclear, one at a time",
+   "do": [
+    "ถามทีละเรื่องจนชัด",
+    "สรุปเป็นบรีฟให้ดูก่อน"
+   ],
+   "do_en": [
+    "Asks one thing at a time",
+    "Writes a brief for you to approve"
+   ],
+   "out": "บรีฟที่ตรงใจก่อนเริ่มลงมือ",
+   "out_en": "A brief that fits before work starts"
+  }
+ },
+ {
+  "id": "2026-11-15-slides-with-less-text",
+  "cat": "feature",
+  "date": "2026-11-15",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "สไลด์ข้อความแน่น ให้ Claude คัดให้เหลือเรื่องสำคัญ",
+  "title_en": "Slides full of text? Let Claude keep what matters",
+  "sum": "ส่งสไลด์เดิมให้ Claude คัดเฉพาะประเด็นที่คนฟังควรจำ เปลี่ยนข้อความยาวเป็นหัวข้อสั้น เรียงเรื่องใหม่ และแนะนำภาพประกอบ โดยไม่ต้องเริ่มทำใหม่",
+  "sum_en": "Give Claude your old slides to keep only what listeners should remember, shorten long text, reorder the story and suggest pictures, without starting over.",
+  "tip": "กำหนดว่าหนึ่งหน้ามีได้ประเด็นเดียว",
+  "tip_en": "Set a limit of one point per slide",
+  "url": "https://www.facebook.com/reel/1169520632268287/",
+  "jobs": [
+   "docs"
+  ],
+  "ex": {
+   "k": "doc",
+   "ask": "ย่อสไลด์นี้ให้เหลือหน้าละ 1 ประเด็น ข้อความไม่เกิน 15 คำ",
+   "ask_en": "Cut this deck to one point per slide, 15 words at most",
+   "do": [
+    "คัดประเด็นและย่อข้อความ",
+    "เรียงลำดับใหม่ให้เล่าต่อเนื่อง"
+   ],
+   "do_en": [
+    "Picks points and shortens text",
+    "Reorders the story"
+   ],
+   "out": "สไลด์ที่มองแล้วเข้าใจ ไม่ต้องอ่านทั้งหน้า",
+   "out_en": "Slides people get at a glance"
+  }
+ },
+ {
+  "id": "2026-11-13-design-with-taste",
+  "cat": "feature",
+  "date": "2026-11-13",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "งาน AI หน้าตาซ้ำกัน เพราะเรายังไม่ได้บอกว่าชอบแบบไหน",
+  "title_en": "AI designs look alike when you haven't said what you like",
+  "sum": "เพจสรุปแนวคิดของช่อง Chase AI ว่าสั่งแค่ \"สวย ดูแพง\" จะได้งานกลางๆ ควรเก็บตัวอย่างที่ชอบและบอกให้ได้ว่าชอบเพราะอะไร ก่อนเริ่มสั่งออกแบบ",
+  "sum_en": "The page sums up a Chase AI idea: \"beautiful and premium\" gives average work. Collect examples you like and say why before asking for a design.",
+  "tip": "เก็บตัวอย่างที่ชอบ 3 ภาพ พร้อมเหตุผลภาพละ 1 ข้อ",
+  "tip_en": "Save three examples you like with one reason each",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0XWE7fEr2scTrYcGXg3DPHGx4p2oaDLAtXWPkSEi3Re6YNQfK6EVBpnu1SvXe4idbl&id=61567201152137",
+  "jobs": [
+   "design"
+  ],
+  "ex": {
+   "k": "ui",
+   "ask": "นี่คือ 3 เว็บที่ชอบ สรุปแนวที่เหมือนกันก่อน แล้วค่อยออกแบบหน้าร้านของฉัน",
+   "ask_en": "Here are three sites I like. Sum up what they share, then design my shop page",
+   "do": [
+    "หาแนวร่วมของตัวอย่าง",
+    "ออกแบบตามแนวนั้น"
+   ],
+   "do_en": [
+    "Finds what the examples share",
+    "Designs in that direction"
+   ],
+   "out": "หน้าเว็บที่มีสไตล์ของคุณเอง",
+   "out_en": "A page with your own style"
+  }
+ },
+ {
+  "id": "2026-11-11-dont-switch-model-mid-chat",
+  "cat": "feature",
+  "date": "2026-11-11",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "เปลี่ยนรุ่นกลางแชตเพื่อประหยัด อาจเปลืองกว่าเดิม",
+  "title_en": "Switching models mid-chat to save can cost more",
+  "sum": "แต่ละรุ่นเก็บสำเนาแชตแยกกัน พอสลับรุ่น รุ่นใหม่ต้องอ่านแชตยาวตั้งแต่ต้น และต้องอ่านซ้ำอีกเมื่อสลับกลับ เพจแนะนำให้เลือกรุ่นตั้งแต่เริ่มแล้วใช้จนจบ",
+  "sum_en": "Each model keeps its own cached copy of the chat. Switch, and the new one rereads everything, then again when you switch back. The page suggests picking a model at the start and staying with it.",
+  "tip": "คำถามง่ายที่แทรกมา ให้เปิดแชตใหม่ถามแทน",
+  "tip_en": "Ask small side questions in a new chat",
+  "url": "https://www.facebook.com/reel/1406699001454039/",
+  "jobs": [
+   "dev"
+  ],
+  "ex": {
+   "k": "code",
+   "ask": "ขอคำตอบสั้นๆ: คำสั่งนี้ทำอะไร",
+   "ask_en": "Short answer please: what does this command do?",
+   "do": [
+    "ตอบสั้นด้วยรุ่นเดิม",
+    "ไม่ต้องอ่านแชตใหม่ทั้งหมด"
+   ],
+   "do_en": [
+    "Answers briefly with the same model",
+    "Avoids rereading the whole chat"
+   ],
+   "out": "คำตอบสั้น โดยไม่เสียโควตาเพิ่มจากการสลับรุ่น",
+   "out_en": "A short answer without the cost of switching"
+  }
+ },
+ {
+  "id": "2026-11-10-connector-permissions",
+  "cat": "feature",
+  "date": "2026-11-10",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ต่อ Claude กับข้อมูลบริษัท ให้ตั้งสิทธิ์ก่อน",
+  "title_en": "Set permissions before linking Claude to company data",
+  "sum": "แต่ละเครื่องมือที่ต่อไว้ตั้งได้ว่าให้ใช้ได้เลย ต้องขออนุมัติก่อน หรือห้ามใช้ ส่วนข้อมูลที่เห็นยังขึ้นกับสิทธิ์ของบัญชีที่เชื่อมด้วย",
+  "sum_en": "For each connected tool you can allow it, require approval or block it. What Claude can see also depends on the account you connect.",
+  "tip": "ให้อ่านได้ แต่ตั้งให้ถามก่อนเมื่อจะส่งหรือแก้",
+  "tip_en": "Allow reading, but require approval to send or edit",
+  "url": "https://www.facebook.com/reel/1007002055076440/",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "ui",
+   "ask": "เปิดหน้าตั้งค่า Connector แล้วดูสิทธิ์ของ Google Drive",
+   "ask_en": "Open connector settings and check Google Drive's permissions",
+   "do": [
+    "แสดงเครื่องมือที่ใช้ได้",
+    "ให้เลือกอนุญาต ขอก่อน หรือห้าม"
+   ],
+   "do_en": [
+    "Lists the available tools",
+    "Lets you allow, require approval or block"
+   ],
+   "out": "รู้ว่า Claude ทำอะไรกับข้อมูลได้บ้าง",
+   "out_en": "You know what Claude can do with your data"
+  }
+ },
+ {
+  "id": "2026-11-10-link-bank-accounts",
+  "cat": "feature",
+  "date": "2026-11-10",
+  "prod": "app",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ต่อ Claude กับบัญชีธนาคารเพื่อดูรายจ่าย",
+  "title_en": "Link bank accounts to Claude to review spending",
+  "sum": "เพจเล่าว่า Claude ต่อข้อมูลบัญชีผ่าน Plaid ได้ เพื่อสรุปว่าเงินหมดไปกับอะไรโดยไม่ต้องรวมตัวเลขเอง ควรเช็กก่อนว่าประเทศและธนาคารของคุณรองรับไหม และอ่านสิทธิ์ที่ขอให้ละเอียด",
+  "sum_en": "The page says Claude can link account data through Plaid to show where money goes without adding it up yourself. Check that your country and bank are supported, and read the permissions closely.",
+  "tip": "ยังไม่อยากต่อบัญชี ใช้ไฟล์รายการที่ลบเลขบัญชีออกแล้วแทนได้",
+  "tip_en": "Prefer not to link? Use a statement file with account numbers removed",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid023rNCKduhQWzJvyP3sgVbzvfqRSqxFA9eD8gPndzw3W3Rq8LHvxKcATPTgBSyD3Unl&id=61567201152137",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "chart",
+   "ask": "จัดกลุ่มรายจ่ายเดือนนี้จากไฟล์นี้ แล้วบอก 3 เรื่องที่ใช้เยอะสุด",
+   "ask_en": "Group this month's spending from this file and show the top three",
+   "do": [
+    "จัดหมวดรายการ",
+    "รวมยอดและเทียบแต่ละหมวด"
+   ],
+   "do_en": [
+    "Sorts the items",
+    "Totals and compares each group"
+   ],
+   "out": "ภาพรวมรายจ่ายที่เห็นว่าเงินไปไหน",
+   "out_en": "An overview of where the money went"
+  }
+ },
+ {
+  "id": "2026-11-09-documentary-reference-first",
+  "cat": "feature",
+  "date": "2026-11-09",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "สารคดีภาพสวย เริ่มจากหาเรฟแล้วให้ Claude ทำภาพด้วยโค้ด",
+  "title_en": "Better documentaries start with references, then code by Claude",
+  "sum": "เพจสรุปคลิปของ Zane Hoyer ที่ให้ Claude ทำภาพเคลื่อนไหวทั้งหมดด้วยโค้ด เริ่มจากหาภาพอ้างอิง ใส่สคริปต์และข้อมูลจริง แล้วคุมให้ภาพช้า อ่านง่าย และตรงจังหวะเสียง",
+  "sum_en": "The page recaps a Zane Hoyer video where Claude made all the motion in code: find references, add the script and real data, then keep movement slow, readable and in time with the sound.",
+  "tip": "หาเรฟให้ครบ 3 อย่าง: สี ตัวหนังสือ และการเคลื่อนกล้อง",
+  "tip_en": "Find references for three things: colour, type and camera movement",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02B9SosY7W4vFAy282ux1P1AQtM7NsW1VE69PB9hYf9RRJzv55fgTQiEETcY8BEumzl&id=61567201152137",
+  "jobs": [
+   "video"
+  ],
+  "ex": {
+   "k": "video",
+   "ask": "จากเรฟ 3 ภาพนี้ ทำฉากเปิดสารคดี 10 วินาที กล้องช้าและข้อความอ่านทัน",
+   "ask_en": "From these three references, make a 10-second documentary opening, slow camera, readable text",
+   "do": [
+    "ถอดสีและสไตล์จากเรฟ",
+    "เขียนแอนิเมชันเป็นโค้ด"
+   ],
+   "do_en": [
+    "Takes colour and style from the references",
+    "Writes the animation in code"
+   ],
+   "out": "ฉากเปิดที่แก้จังหวะและข้อความต่อได้",
+   "out_en": "An opening whose timing and text you can edit"
+  }
+ },
+ {
+  "id": "2026-11-09-run-work-on-your-computer",
+  "cat": "feature",
+  "date": "2026-11-09",
+  "prod": "code",
+  "src": "secondary",
+  "srcName": "Claude Work TH (Facebook)",
+  "title": "ไฟล์ห้ามออกนอกเครื่อง ให้เลือกรันงานแบบ Local",
+  "title_en": "Files must stay on your computer? Choose Local",
+  "sum": "เพจบอกว่างาน Cowork ใหม่ย้ายไปรันบนคลาวด์ แต่ในแท็บ Code ยังเลือกให้งานรันบนคอมเราได้ และทำเอกสาร ตาราง สไลด์ได้เหมือนกัน",
+  "sum_en": "The page notes new Cowork jobs run in the cloud, but the Code tab still lets you run work on your own computer, including documents, sheets and slides.",
+  "tip": "เลือก Local ก่อนพิมพ์ข้อความแรกของแชต",
+  "tip_en": "Choose Local before you type the first message",
+  "url": "https://www.facebook.com/reel/4540362442870607/",
+  "jobs": [
+   "work"
+  ],
+  "ex": {
+   "k": "ui",
+   "ask": "ในแท็บ Code เลือก Local แล้วพิมพ์ \"รวมไฟล์ Excel ในโฟลเดอร์นี้เป็นไฟล์เดียว\"",
+   "ask_en": "In the Code tab choose Local, then type \"Combine the Excel files in this folder into one\"",
+   "do": [
+    "รันงานบนคอมของคุณ",
+    "บันทึกไฟล์กลับลงโฟลเดอร์เดิม"
+   ],
+   "do_en": [
+    "Runs the job on your computer",
+    "Saves the file in the same folder"
+   ],
+   "out": "ไฟล์รวมอยู่ในโฟลเดอร์ของคุณ",
+   "out_en": "The combined file in your own folder"
+  }
  }
 ]

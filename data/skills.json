@@ -25,7 +25,10 @@
   "repo": "Imbad0202/academic-research-skills",
   "stars": 60791,
   "sum": "พาทำงานวิจัยตั้งแต่ค้นข้อมูล เขียน รีวิว แก้ จนส่งงาน",
-  "sum_en": "Guides academic work from research and writing through review, revision and submission."
+  "sum_en": "Guides academic work from research and writing through review, revision and submission.",
+  "rate": 1,
+  "gain": "ทำงานวิจัยเป็นขั้น ไม่หลุดเรื่องอ้างอิงและการตรวจแก้",
+  "gain_en": "A step-by-step path through research, citations and revision"
  },
  {
   "id": "anthropics-skills",
@@ -54,7 +57,10 @@
   "repo": "anthropics/skills",
   "stars": 208068,
   "sum": "สกิลทางการจาก Anthropic ชุดเอกสารทำ Word, Excel, PowerPoint และ PDF ได้ พร้อมสกิลตัวอย่างอื่นๆ",
-  "sum_en": "Official skills from Anthropic: create and edit Word, Excel, PowerPoint and PDF files, plus example skills."
+  "sum_en": "Official skills from Anthropic: create and edit Word, Excel, PowerPoint and PDF files, plus example skills.",
+  "rate": 3,
+  "gain": "ได้ไฟล์ Word, Excel, PowerPoint และ PDF ที่เปิดใช้ต่อได้เลย",
+  "gain_en": "Word, Excel, PowerPoint and PDF files you can open and use"
  },
  {
   "id": "archify",
@@ -86,7 +92,10 @@
   "jobs": [
    "design",
    "dev"
-  ]
+  ],
+  "rate": 2,
+  "gain": "อธิบายเรื่องซับซ้อนด้วยภาพเดียว",
+  "gain_en": "Explain something complex in one picture"
  },
  {
   "id": "astronomer",
@@ -114,7 +123,10 @@
   "repo": "astronomer/agents",
   "stars": 468,
   "sum": "สกิลจากทีม Astronomer สำหรับงาน data pipeline บน Apache Airflow",
-  "sum_en": "Skills from the Astronomer team for data pipeline work on Apache Airflow."
+  "sum_en": "Skills from the Astronomer team for data pipeline work on Apache Airflow.",
+  "rate": 1,
+  "gain": "ดูแลท่อข้อมูลบน Airflow ได้ง่ายขึ้น",
+  "gain_en": "Easier work on Airflow pipelines"
  },
  {
   "id": "caveman",
@@ -142,7 +154,10 @@
   "repo": "JuliusBrussee/caveman",
   "stars": 126764,
   "sum": "ให้ Claude ตอบสั้นลงมาก ประหยัดโทเคนและอ่านเร็วขึ้น",
-  "sum_en": "Makes Claude answer far more briefly, saving tokens and reading time."
+  "sum_en": "Makes Claude answer far more briefly, saving tokens and reading time.",
+  "rate": 2,
+  "gain": "คำตอบสั้นลงและใช้โทเคนน้อยลง แลกกับสำนวนที่ห้วน",
+  "gain_en": "Shorter answers and fewer tokens, in a blunter style"
  },
  {
   "id": "claude-mem",
@@ -174,7 +189,10 @@
   "jobs": [
    "dev",
    "work"
-  ]
+  ],
+  "rate": 2,
+  "gain": "ไม่ต้องเล่างานเดิมซ้ำทุกครั้งที่เปิดแชทใหม่",
+  "gain_en": "No need to explain old work in every new chat"
  },
  {
   "id": "claude-seo",
@@ -202,7 +220,10 @@
   "repo": "AgriciDaniel/claude-seo",
   "stars": 35842,
   "sum": "ตรวจและแก้ SEO ของเว็บครบชุด มีสกิลย่อย 29 ตัว",
-  "sum_en": "Full website SEO audits and fixes, with 29 sub-skills."
+  "sum_en": "Full website SEO audits and fixes, with 29 sub-skills.",
+  "rate": 2,
+  "gain": "รู้ว่าเว็บติดปัญหา SEO ตรงไหนและควรแก้อะไรก่อน",
+  "gain_en": "Know what holds your site back in search and what to fix first"
  },
  {
   "id": "dashboard-design",
@@ -230,7 +251,10 @@
   "repo": "abdiraimov-otabek/dashboard-design-skill",
   "stars": 1476,
   "sum": "สอน Claude ออกแบบหน้า dashboard ให้อ่านง่ายและตรงไปตรงมา: การ์ดตัวเลข กราฟ ตัวเลือกวันที่ ตารางจัดอันดับ",
-  "sum_en": "Teaches Claude clean, honest dashboard UI: KPI tiles, charts, date pickers and ranked lists."
+  "sum_en": "Teaches Claude clean, honest dashboard UI: KPI tiles, charts, date pickers and ranked lists.",
+  "rate": 2,
+  "gain": "แดชบอร์ดที่คนเปิดดูแล้วเข้าใจทันที",
+  "gain_en": "Dashboards people understand at a glance"
  },
  {
   "id": "data-engineering",
@@ -258,7 +282,10 @@
   "repo": "AltimateAI/data-engineering-skills",
   "stars": 138,
   "sum": "สกิลสายวิศวกรข้อมูลสำหรับ dbt และ Snowflake ช่วยเขียนโมเดล ทดสอบ และแก้ query",
-  "sum_en": "Data engineering skills for dbt and Snowflake: write models, add tests and tune queries."
+  "sum_en": "Data engineering skills for dbt and Snowflake: write models, add tests and tune queries.",
+  "rate": 1,
+  "gain": "เขียนและทดสอบโมเดล dbt บน Snowflake ได้เร็วขึ้น",
+  "gain_en": "Faster dbt modelling and testing on Snowflake"
  },
  {
   "id": "drawio",
@@ -290,7 +317,10 @@
   "jobs": [
    "design",
    "dev"
-  ]
+  ],
+  "rate": 2,
+  "gain": "ได้ผังที่เปิดแก้ต่อใน draw.io ได้",
+  "gain_en": "Diagrams you can keep editing in draw.io"
  },
  {
   "id": "ffmpeg",
@@ -318,7 +348,10 @@
   "repo": "kajisho5/ffmpeg-skill",
   "stars": 16726,
   "sum": "ตัดต่อวิดีโอในเครื่องด้วย FFmpeg ผ่าน Claude: ตัด ต่อ ใส่ซับ แปลงไฟล์ ปรับเสียง",
-  "sum_en": "Local video editing with FFmpeg through Claude: trim, join, subtitle, convert and fix audio."
+  "sum_en": "Local video editing with FFmpeg through Claude: trim, join, subtitle, convert and fix audio.",
+  "rate": 3,
+  "gain": "ตัด ต่อ ใส่ซับ และแปลงไฟล์ได้ด้วยการพิมพ์บอก ไม่ต้องเปิดโปรแกรมตัดต่อ",
+  "gain_en": "Cut, join, caption and convert video by asking, without opening an editor"
  },
  {
   "id": "hallmark",
@@ -346,7 +379,10 @@
   "repo": "Nutlope/hallmark",
   "stars": 70307,
   "sum": "กันงานดีไซน์หน้าตาแบบ AI ทำ ให้หน้าเว็บที่ Claude สร้างดูมีเอกลักษณ์",
-  "sum_en": "An anti-AI-slop design skill so pages Claude builds don't look machine-made."
+  "sum_en": "An anti-AI-slop design skill so pages Claude builds don't look machine-made.",
+  "rate": 2,
+  "gain": "หน้าเว็บดูต่างจากงาน AI ทั่วไป",
+  "gain_en": "Pages that stand apart from typical AI work"
  },
  {
   "id": "herk-edit-kit",
@@ -374,7 +410,10 @@
   "repo": "nateherkai/herk-edit-kit",
   "stars": 3589,
   "sum": "ชุด 15 สกิลตัดต่อคลิป Reels และ YouTube Shorts ด้วย Claude Code",
-  "sum_en": "15 skills to edit Reels and YouTube Shorts with Claude Code."
+  "sum_en": "15 skills to edit Reels and YouTube Shorts with Claude Code.",
+  "rate": 2,
+  "gain": "ตัดคลิปสั้นลง Reels และ Shorts ได้เป็นขั้นตอน",
+  "gain_en": "A set process for editing Reels and Shorts"
  },
  {
   "id": "humanizer",
@@ -402,7 +441,10 @@
   "repo": "blader/humanizer",
   "stars": 80725,
   "sum": "เกลาข้อความให้ไม่ดูเป็นงานเขียนของ AI",
-  "sum_en": "Removes the signs of AI-generated writing from text."
+  "sum_en": "Removes the signs of AI-generated writing from text.",
+  "rate": 3,
+  "gain": "แคปชั่น อีเมล และบทความอ่านเหมือนคนเขียน",
+  "gain_en": "Captions, emails and articles that read like a person wrote them"
  },
  {
   "id": "karpathy",
@@ -434,7 +476,10 @@
   "jobs": [
    "dev",
    "work"
-  ]
+  ],
+  "rate": 2,
+  "gain": "Claude Code เขียนโค้ดรอบคอบขึ้นด้วยไฟล์เดียว",
+  "gain_en": "More careful code from Claude Code, with one file"
  },
  {
   "id": "marketingskills",
@@ -462,7 +507,10 @@
   "repo": "coreyhaines31/marketingskills",
   "stars": 66324,
   "sum": "ชุดสกิลการตลาด: เขียนคำโฆษณา SEO เพิ่มยอดแปลง วิเคราะห์ และ growth",
-  "sum_en": "Marketing skills: copywriting, SEO, conversion, analytics and growth."
+  "sum_en": "Marketing skills: copywriting, SEO, conversion, analytics and growth.",
+  "rate": 2,
+  "gain": "มีตัวช่วยเขียนคำโฆษณาและเพิ่มยอดขายหลายแบบ",
+  "gain_en": "A range of help with ad copy and conversion"
  },
  {
   "id": "motion-skills",
@@ -490,7 +538,10 @@
   "repo": "iart-ai/motion-skills",
   "stars": 3108,
   "sum": "56 สกิลทำโมชันกราฟิกและแอนิเมชัน เช่น ตัวหนังสือเคลื่อนไหว คลิปเปิดตัวสินค้า",
-  "sum_en": "56 skills for motion graphics and animation, such as kinetic type and launch videos."
+  "sum_en": "56 skills for motion graphics and animation, such as kinetic type and launch videos.",
+  "rate": 2,
+  "gain": "มีท่าโมชันกราฟิกให้เลือกใช้หลายแบบ",
+  "gain_en": "Many motion graphics styles to choose from"
  },
  {
   "id": "power-bi",
@@ -518,7 +569,10 @@
   "repo": "data-goblin/power-bi-agentic-development",
   "stars": 1130,
   "sum": "ชุดสกิล Power BI ให้ Claude ช่วยทำ semantic model, DAX และรายงาน ใช้คู่กับ Tabular Editor และ Power BI Desktop ได้",
-  "sum_en": "Power BI skills: Claude helps with semantic models, DAX and reports, alongside Tabular Editor and Power BI Desktop."
+  "sum_en": "Power BI skills: Claude helps with semantic models, DAX and reports, alongside Tabular Editor and Power BI Desktop.",
+  "rate": 2,
+  "gain": "ทำโมเดล สูตร DAX และรายงาน Power BI ได้เร็วขึ้น",
+  "gain_en": "Faster Power BI models, DAX and reports"
  },
  {
   "id": "scientific",
@@ -546,7 +600,10 @@
   "repo": "K-Dense-AI/scientific-agent-skills",
   "stars": 60553,
   "sum": "คลังสกิลงานวิทยาศาสตร์และวิเคราะห์ข้อมูล เช่น สถิติ ชีวสารสนเทศ เคมี ให้ Claude ทำงานแบบนักวิจัย",
-  "sum_en": "A large library of science and data-analysis skills (statistics, bioinformatics, chemistry) that make Claude work like a researcher."
+  "sum_en": "A large library of science and data-analysis skills (statistics, bioinformatics, chemistry) that make Claude work like a researcher.",
+  "rate": 1,
+  "gain": "มีผู้ช่วยด้านสถิติและงานวิทยาศาสตร์เฉพาะทาง",
+  "gain_en": "Help with statistics and specialist science work"
  },
  {
   "id": "stickman",
@@ -574,7 +631,10 @@
   "repo": "doorlessai/stickman-video-director",
   "stars": 11763,
   "sum": "เปลี่ยนสคริปต์เป็นคลิปแอนิเมชันคนก้างพร้อมเสียงพากย์และซับ เหมาะกับช่อง YouTube ไม่เปิดหน้า",
-  "sum_en": "Turns a script into a stickman animation with voiceover and captions, for faceless YouTube channels."
+  "sum_en": "Turns a script into a stickman animation with voiceover and captions, for faceless YouTube channels.",
+  "rate": 1,
+  "gain": "ทำช่องเล่าเรื่องได้โดยไม่ต้องออกกล้อง",
+  "gain_en": "Run a storytelling channel without appearing on camera"
  },
  {
   "id": "ui-ux-pro-max",
@@ -602,7 +662,10 @@
   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
   "stars": 163750,
   "sum": "ให้ Claude มีความรู้ด้านดีไซน์ เลือกสไตล์ สี ฟอนต์ และเลย์เอาต์ให้เว็บและแอปดูเป็นงานมืออาชีพ",
-  "sum_en": "Design knowledge for Claude: picks styles, colours, fonts and layouts so web and app UI looks professional."
+  "sum_en": "Design knowledge for Claude: picks styles, colours, fonts and layouts so web and app UI looks professional.",
+  "rate": 2,
+  "gain": "เลือกสี ฟอนต์ และเลย์เอาต์ได้เข้ากัน แม้ไม่ใช่ดีไซเนอร์",
+  "gain_en": "Matching colours, fonts and layouts, even if you are not a designer"
  },
  {
   "id": "unslop",
@@ -630,7 +693,10 @@
   "repo": "heydamir/unslop",
   "stars": 30201,
   "sum": "เอาหน้าเว็บที่ดูเป็น AI มาปรับให้ดูเหมือนดีไซเนอร์ออกแบบ",
-  "sum_en": "Turns AI-looking UI into an interface that feels designed."
+  "sum_en": "Turns AI-looking UI into an interface that feels designed.",
+  "rate": 2,
+  "gain": "ชุบหน้าเว็บเดิมที่ดูเป็น AI โดยไม่ต้องทำใหม่",
+  "gain_en": "Refresh an AI-looking page without rebuilding it"
  },
  {
   "id": "video-shotcraft",
@@ -658,6 +724,9 @@
   "repo": "Vincentwei1021/video-shotcraft",
   "stars": 27082,
   "sum": "ทำคลิปโปรโมตสินค้าแบบภาพยนตร์ด้วย Remotion มีสูตรช็อตให้เลือกกว่า 100 แบบ แก้ไขต่อได้เพราะเป็นโค้ด",
-  "sum_en": "Cinematic, editable product promo videos with Remotion, with over 100 shot recipes."
+  "sum_en": "Cinematic, editable product promo videos with Remotion, with over 100 shot recipes.",
+  "rate": 2,
+  "gain": "คลิปโปรโมตสินค้าที่มุมกล้องดูเป็นหนัง",
+  "gain_en": "Product promos with film-style shots"
  }
 ]

@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Claude อัปเดต</title>
 <link rel="artifact-thumbnail" href="thumb.png">
-<meta name="description" content="สรุปข่าว ฟีเจอร์ใหม่ และสกิลดังของ Claude เป็นภาษาไทย อัปเดตทุกวัน">
+<meta name="description" content="สรุปข่าว ฟีเจอร์ใหม่ และสกิลดังของ Claude เป็นภาษาไทย อัปเดตทุกสัปดาห์">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://longlen-pp.github.io/claude-update/">
 <meta property="og:title" content="Claude อัปเดต · ข่าว ฟีเจอร์ และสกิลใหม่ของ Claude">
-<meta property="og:description" content="สรุปข่าว ฟีเจอร์ใหม่ และสกิลดังของ Claude เป็นภาษาไทย อัปเดตทุกวัน">
+<meta property="og:description" content="สรุปข่าว ฟีเจอร์ใหม่ และสกิลดังของ Claude เป็นภาษาไทย อัปเดตทุกสัปดาห์">
 <meta property="og:image" content="https://longlen-pp.github.io/claude-update/thumb.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,7 +18,7 @@
 <link rel="icon" href="icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Claude อัปเดต">
-<meta name="claude:search" content="แอปข่าวภาษาไทยรวมอัปเดตของ Claude ทุกวัน: ข่าว ฟีเจอร์ใหม่ สกิลใหม่ และทิปที่กดคัดลอกไปลองได้ทันที โทนส้มพีชอบอุ่น มีภาพประกอบวาดเอง ไอคอนประจำหมวด การ์ดข่าวเด่นพร้อมภาพ กล่องคำสั่งแบบเทอร์มินัล แถบเมนูด้านล่าง ชิปกรองข่าว และแผ่นรายละเอียดเลื่อนขึ้น คล้ายแอปข่าวหรือ changelog reader บนมือถือ">
+<meta name="claude:search" content="แอปข่าวภาษาไทยรวมอัปเดตของ Claude ทุกสัปดาห์: ข่าว ฟีเจอร์ใหม่ สกิลใหม่ และทิปที่กดคัดลอกไปลองได้ทันที โทนส้มพีชอบอุ่น มีภาพประกอบวาดเอง ไอคอนประจำหมวด การ์ดข่าวเด่นพร้อมภาพ กล่องคำสั่งแบบเทอร์มินัล แถบเมนูด้านล่าง ชิปกรองข่าว และแผ่นรายละเอียดเลื่อนขึ้น คล้ายแอปข่าวหรือ changelog reader บนมือถือ">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -46,33 +46,41 @@ svg{flex:none;display:block}
 .ib{width:44px;height:44px;border:0;background:transparent;border-radius:22px;display:grid;place-items:center;position:relative;z-index:1}
 .ib:active{background:var(--fill)}
 /* hero */
-.hero{position:relative;overflow:hidden;background:linear-gradient(140deg,var(--h1) 30%,var(--h2));margin-top:-53px;padding-top:64px;padding-bottom:22px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(140deg,var(--h1) 30%,var(--h2));margin-top:-53px;padding-top:58px;padding-bottom:14px}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:8px}
-.hero h1{font-size:clamp(34px,8.5vw,48px);line-height:1.05;margin:0;font-weight:700;letter-spacing:-.01em}
+.hero h1{font-size:clamp(28px,7.4vw,42px);line-height:1.15;margin:0;font-weight:700;letter-spacing:-.01em}
 .hero .sub{margin:6px 0 0;color:var(--mut);font-size:15px}
-.hero .st{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.hero .st{margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px}
 .hero .st span{background:var(--card);border-radius:99px;padding:4px 12px;font-size:14px;box-shadow:var(--shadow)}
 .hero .st b{color:var(--cink)}
-.hero .art{width:clamp(120px,32vw,200px);margin-right:-6px}
+.hero .art{width:clamp(84px,23vw,150px);margin-right:-6px}
 .hero .ring{position:absolute;right:-60px;top:-40px;width:260px;height:260px;border-radius:50%;border:1px solid light-dark(rgba(232,121,79,.25),rgba(255,159,120,.15))}
 .hero .ring+.ring{right:-110px;top:-90px;width:360px;height:360px}
 /* controls */
 .ctl{padding-top:14px}
 .seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--fill);border-radius:14px;padding:4px;gap:3px}
-.seg button{border:0;background:transparent;border-radius:10px;min-height:40px;font-size:15px;font-weight:500;color:var(--mut);display:flex;align-items:center;justify-content:center;gap:5px}
+.seg button{border:0;background:transparent;border-radius:10px;min-height:44px;font-size:15px;font-weight:500;color:var(--mut);display:flex;align-items:center;justify-content:center;gap:5px}
 .seg button svg{width:16px;height:16px}
 .seg button[aria-pressed=true]{background:var(--card);color:var(--cink);font-weight:600;box-shadow:var(--shadow)}
 .row{display:flex;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
 .row::-webkit-scrollbar{display:none}
 .row hr{flex:none;width:1px;height:24px;align-self:center;border:0;background:var(--line);margin:0 2px}
-.chip{flex:none;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:var(--card);font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.chip{flex:none;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);font-size:14px;display:inline-flex;align-items:center;gap:6px}
 .chip svg{width:16px;height:16px;color:var(--cink)}
 .chip[aria-pressed=true]{background:var(--cfill);color:#fff;border-color:var(--cfill)}
 .chip[aria-pressed=true] svg{color:#fff}
-.jobs{gap:10px;padding:4px 2px 8px}
-.job{flex:none;width:104px;padding:0 0 9px;border:0;border-radius:16px;background:var(--card);box-shadow:var(--shadow);overflow:hidden;font:inherit;font-size:13px;font-weight:500;line-height:1.25;color:var(--ink);cursor:pointer}
-.job img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:7px}
-.job[aria-pressed=true]{outline:3px solid var(--cfill);outline-offset:-1px;color:var(--cink);font-weight:700}
+.jobs{gap:8px;padding:3px 3px 6px;margin-top:6px}
+.job{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:4px 14px 4px 4px;border:0;border-radius:24px;background:var(--card);box-shadow:var(--shadow);font:inherit;font-size:14px;font-weight:500;color:var(--ink);cursor:pointer;white-space:nowrap}
+.job img{display:block;width:40px;height:40px;border-radius:20px;object-fit:cover}
+.job[aria-pressed=true]{background:var(--cfill);color:#fff;font-weight:600}
+.jh{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px}.jh .jl{margin:0}
+.mb{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;margin-right:-8px;border:0;border-radius:12px;background:transparent;color:var(--cink);font-size:14px;font-weight:600}
+.mb[aria-expanded=true]{background:var(--peach)}
+.row.wrapc{flex-wrap:wrap;overflow:visible}.row.wrapc hr{display:none}
+.fold{margin-top:10px}.fold summary{display:flex;align-items:center;min-height:44px;color:var(--cink);font-size:14px;font-weight:600;cursor:pointer;list-style:none}
+.fold summary::-webkit-details-marker{display:none}.fold summary::after{content:"";width:8px;height:8px;margin:-4px 0 0 10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}.fold[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.fold summary:focus-visible{outline:3px solid var(--clay);outline-offset:2px;border-radius:8px}
+.sheet .ck{margin:10px 0 0;font-size:13px;color:var(--mut)}
 .seg.k3{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:8px}
 .tile.dev{background:light-dark(#efe5dd,#3a2c24);color:light-dark(#5a3a28,#f0c4a8)}
 .kh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:22px 4px 0}
@@ -123,6 +131,10 @@ svg{flex:none;display:block}
 .tag b{font-weight:600;color:var(--cink)}
 .tag .pr{display:inline-flex;align-items:center;gap:4px}
 .tag .pr svg{width:14px;height:14px}
+.rate{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;margin-top:10px;background:var(--fill);color:var(--mut)}
+.rate i{width:7px;height:7px;border-radius:50%;border:1.5px solid currentColor}.rate i.on{background:currentColor}
+.rate.r3{background:var(--cink);color:var(--peach)}.rate.r2{background:var(--peach);color:var(--cink)}
+.gain{margin:8px 0 0!important}.gain b{color:var(--cink)}
 .pill{border-radius:6px;padding:0 7px;font-weight:600;font-size:12px;background:var(--fill);color:var(--mut)}
 .card h3{font-size:17px;line-height:1.4;margin:3px 8px 4px 0;font-weight:600}
 .open{all:unset;cursor:pointer}
@@ -238,7 +250,7 @@ svg{flex:none;display:block}
 .ig-out{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
 .ig-out svg{width:100%;height:auto}
 .ig-out p{margin:0;padding:10px 12px 12px;font-size:15px;font-weight:600;color:var(--ink)}
-.exb{display:inline-flex;align-items:center;gap:6px;border:0;background:var(--peach);color:var(--cink);font-weight:600;font-size:14px;border-radius:99px;min-height:36px;padding:0 14px;margin-top:8px;position:relative;z-index:1}
+.exb{display:inline-flex;align-items:center;gap:6px;border:0;background:var(--peach);color:var(--cink);font-weight:600;font-size:14px;border-radius:99px;min-height:44px;padding:0 16px;margin-top:10px;position:relative;z-index:1}
 .exb svg{width:16px;height:16px}
 .sheet .sk-h{display:flex;align-items:center;gap:12px;margin:6px 0 10px}
 .warn{display:flex;gap:10px;align-items:flex-start;background:var(--peach);border-radius:14px;padding:12px 14px;margin-top:12px;font-size:14px}
@@ -251,7 +263,7 @@ svg{flex:none;display:block}
 /* sheet */
 .scrim{position:fixed;inset:0;z-index:8;background:rgba(40,20,10,.45);opacity:0;pointer-events:none;transition:opacity .25s}
 .scrim.on{opacity:1;pointer-events:auto}
-.sheet{position:fixed;left:0;right:0;bottom:0;z-index:9;max-width:760px;margin:0 auto;background:var(--card);border-radius:26px 26px 0 0;max-height:90vh;overflow-y:auto;transform:translateY(105%);transition:transform .32s cubic-bezier(.16,1,.3,1);padding:0 0 calc(24px + var(--safe-b));box-shadow:0 -8px 30px rgba(0,0,0,.18)}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:9;max-width:760px;margin:0 auto;background:var(--card);border-radius:26px 26px 0 0;max-height:90vh;max-height:90dvh;overscroll-behavior:contain;overflow-y:auto;transform:translateY(105%);transition:transform .32s cubic-bezier(.16,1,.3,1);padding:0 0 calc(24px + var(--safe-b));box-shadow:0 -8px 30px rgba(0,0,0,.18)}
 .sheet.on{transform:none}
 .sheet .pic{aspect-ratio:5/2;position:relative}
 .sheet .pic svg{width:100%;height:100%}
@@ -259,6 +271,8 @@ svg{flex:none;display:block}
 .sh-x{position:absolute;right:10px;top:10px;background:rgba(255,255,255,.85);color:#2b1d16}
 .sh-x:active{background:#fff}
 .grab{width:40px;height:5px;border-radius:3px;background:rgba(255,255,255,.8);position:absolute;left:50%;top:8px;transform:translateX(-50%)}
+.vt,.hero h1,.feat h3,.sheet h2,.card h3{text-wrap:balance}
+.ig-out p,.gain,.card p{text-wrap:pretty}
 .sheet h2{font-size:clamp(22px,5vw,28px);line-height:1.25;margin:8px 0 10px}
 .sheet p{margin:0 0 12px;font-size:17px}
 .sheet .tip,.sheet .term{margin:0 0 12px}
@@ -272,13 +286,14 @@ svg{flex:none;display:block}
 .tools{display:flex;align-items:center;gap:4px}
 .lang{display:inline-flex;background:var(--fill);border-radius:99px;padding:3px;gap:2px}
 .bar.top .lang{background:light-dark(rgba(255,255,255,.7),rgba(0,0,0,.3))}
-.lang button{border:0;background:transparent;min-width:40px;min-height:34px;border-radius:99px;font-size:13px;font-weight:600;color:var(--mut);padding:0 10px}
+.lang button{border:0;background:transparent;min-width:44px;min-height:40px;border-radius:99px;font-size:13px;font-weight:600;color:var(--mut);padding:0 10px}
 .lang button[aria-pressed=true]{background:var(--cfill);color:#fff}
-.lang.big button{min-height:38px;font-size:14px;padding:0 14px}
+.lang.big button{min-height:44px;font-size:14px;padding:0 14px}
 .dt{display:inline-block;width:8px;height:8px;border-radius:4px;background:var(--clay);margin-right:6px;vertical-align:1px}
 [hidden]{display:none!important}
 @keyframes fl{50%{transform:translateY(-4px)}}
 .flt{animation:fl 5s ease-in-out infinite}.flt2{animation:fl 6s ease-in-out -2s infinite}
+@media (max-width:359px){.seg button svg{display:none}}
 @media (min-width:800px){.nav{left:50%;right:auto;width:760px;transform:translateX(-50%);border:1px solid var(--line);border-bottom:0;border-radius:20px 20px 0 0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
@@ -298,10 +313,12 @@ svg{flex:none;display:block}
   </div></div>
   <div class="wrap ctl" id="ctl">
     <div class="seg" id="seg" role="group"></div>
-    <div class="jl" data-i18n="jobL"></div>
+    <div class="jh"><div class="jl" data-i18n="jobL"></div><button class="mb" id="moreBtn" aria-expanded="false" aria-controls="more"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg><span data-i18n="more"></span></button></div>
     <div class="row jobs" id="jobs" role="group"></div>
-    <div class="row" id="chips" role="group"></div>
+    <div id="more" hidden>
     <div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" data-i18n-ph="searchPh" data-i18n-aria="search"></div>
+      <div class="row wrapc" id="chips" role="group"></div>
+    </div>
     <div class="filt" id="filt" role="status" hidden></div>
   </div>
   <div class="wrap" id="list" aria-live="polite"></div>
@@ -312,8 +329,7 @@ svg{flex:none;display:block}
   <div class="jl" data-i18n="jobL"></div>
   <div class="row jobs" id="skg" role="group"></div>
   <div class="seg k3" id="kseg" role="group"></div>
-  <div class="kinfo" id="kinfo"></div>
-  <div class="warn" id="skWarn"></div>
+  <details class="fold"><summary data-i18n="about"></summary><div class="kinfo" id="kinfo"></div><div class="warn" id="skWarn"></div></details>
   <div id="list-skills"></div>
 </div></section>
 
@@ -357,8 +373,8 @@ const LOGIN='https://claude.ai/login?returnTo=%2Fartifact%2FVynp2knxXyhTi9VYCQQf
 const LINKS=`<a href="https://claude.com/changelog" target="_blank" rel="noopener">Claude changelog</a>, <a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">API release notes</a>, <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">Claude Code changelog</a>, <a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic news</a>`;
 const FB='<a href="https://www.facebook.com/profile.php?id=61567201152137" target="_blank" rel="noopener">Claude Work TH</a>';
 const S={
-th:{locale:'th-TH',app:'Claude อัปเดต',heroSub:'ข่าว ฟีเจอร์ และสกิลใหม่ของ Claude สรุปไทยทุกวัน',loading:'กำลังโหลดข่าวล่าสุด…',daily:'อัปเดตทุกวัน',search:'ค้นหา',searchPh:'ค้นหา เช่น สกิล, Claude Code',
- feed:'ฟีด',exT:'ตัวอย่างการใช้งาน',exSim:'จำลอง',exYou:'คุณพิมพ์',exDo:'Claude ทำ',exGet:'ได้ผลลัพธ์',seeEx:'ดูตัวอย่างการใช้งาน',hasEx:'มีตัวอย่าง',skills:'เครื่องมือ',skillsT:'สกิลและปลั๊กอิน',skillsSub:'ของเสริมให้ Claude แยกตามสายงาน พร้อมคำสั่งติดตั้ง',kind:{all:'ทั้งหมด',skill:'สกิล',plugin:'ปลั๊กอิน'},kdH:{skill:'สกิลดังจาก GitHub',plugin:'ปลั๊กอินน่าใช้'},kdS:{skill:'เรียงตามดาว',plugin:'จากคลังของ Anthropic'},kInfo:'<b>สกิล</b> สอนวิธีทำงานเรื่องหนึ่งให้ Claude<br><b>ปลั๊กอิน</b> เป็นชุดสำเร็จ อาจมีทั้งสกิล คำสั่ง และตัวเชื่อมกับแอปอื่น',byL:n=>`โดย ${n}`,chkAt:d=>`ตรวจเมื่อ ${d}`,openPl:'ดูรายละเอียด',aiPic:'ภาพประกอบสร้างด้วย AI',jobL:'เลือกสายงานของคุณ',jobSk:n=>`เครื่องมือสาย ${n}`,jobAll:'ดูสกิลและปลั๊กอินสายนี้ →',grp:{all:'ทุกสาย',video:'ตัดต่อ/วิดีโอ',data:'Data',design:'ดีไซน์',write:'เขียน/การตลาด',docs:'เอกสาร/ออฟฟิศ',dev:'เขียนโค้ด',work:'ทั่วไป'},skWarn:'สกิลและปลั๊กอินหลายตัวทำโดยคนนอก ไม่ใช่ Anthropic อ่าน README และดูโค้ดก่อนติดตั้งทุกครั้ง · พิมพ์คำสั่งใน Claude Code',onGh:'เปิดบน GitHub',offSk:'ทางการ',starsAt:d=>`ดาว ณ ${d}`,copyInst:'คัดลอกคำสั่งติดตั้ง',skEmptyT:'ยังไม่มีรายการสกิล',skEmptyS:'รายการจะขึ้นหลังงานอัปเดตรอบถัดไป',stars:'ดาว',try:'ลองเลย',saved:'เก็บไว้',set:'ตั้งค่า',menu:'เมนูหลัก',cats:'หมวด',filters:'ตัวกรอง',
+th:{locale:'th-TH',app:'Claude อัปเดต',more:'ตัวกรอง',about:'สกิลกับปลั๊กอินต่างกันยังไง',openEx:'ดูตัวอย่างและวิธีติดตั้ง',heroSub:'ข่าว ฟีเจอร์ และสกิลใหม่ของ Claude สรุปไทยทุกสัปดาห์',loading:'กำลังโหลดข่าวล่าสุด…',daily:'อัปเดตทุกสัปดาห์',search:'ค้นหา',searchPh:'ค้นหา เช่น สกิล, Claude Code',
+ feed:'ฟีด',exT:'ตัวอย่างการใช้งาน',exSim:'จำลอง',exYou:'คุณพิมพ์',exDo:'Claude ทำ',exGet:'ได้ผลลัพธ์',seeEx:'ดูตัวอย่างการใช้งาน',hasEx:'มีตัวอย่าง',skills:'เครื่องมือ',skillsT:'สกิลและปลั๊กอิน',skillsSub:'ของเสริมให้ Claude แยกตามสายงาน พร้อมคำสั่งติดตั้ง',kind:{all:'ทั้งหมด',skill:'สกิล',plugin:'ปลั๊กอิน'},kdH:{skill:'สกิลดังจาก GitHub',plugin:'ปลั๊กอินน่าใช้'},kdS:{skill:'ควรมีขึ้นก่อน',plugin:'ควรมีขึ้นก่อน'},rate:{3:'ควรมี',2:'มีก็ดี',1:'เฉพาะทาง'},gain:'ได้อะไร',rateNote:'ระดับ ควรมี / มีก็ดี / เฉพาะทาง เป็นความเห็นของแอปจากคู่มือและหน้าที่ของแต่ละตัว ไม่ใช่ผลทดสอบ',kInfo:'<b>สกิล</b> สอนวิธีทำงานเรื่องหนึ่งให้ Claude<br><b>ปลั๊กอิน</b> เป็นชุดสำเร็จ อาจมีทั้งสกิล คำสั่ง และตัวเชื่อมกับแอปอื่น',byL:n=>`โดย ${n}`,chkAt:d=>`ตรวจเมื่อ ${d}`,openPl:'ดูรายละเอียด',aiPic:'ภาพประกอบสร้างด้วย AI',jobL:'เลือกสายงานของคุณ',jobSk:n=>`เครื่องมือสาย ${n}`,jobAll:'ดูสกิลและปลั๊กอินสายนี้ →',grp:{all:'ทุกสาย',video:'ตัดต่อ/วิดีโอ',data:'Data',design:'ดีไซน์',write:'เขียน/การตลาด',docs:'เอกสาร/ออฟฟิศ',dev:'เขียนโค้ด',work:'ทั่วไป'},skWarn:'สกิลและปลั๊กอินหลายตัวทำโดยคนนอก ไม่ใช่ Anthropic อ่าน README และดูโค้ดก่อนติดตั้งทุกครั้ง · พิมพ์คำสั่งใน Claude Code',onGh:'เปิดบน GitHub',offSk:'ทางการ',starsAt:d=>`ดาว ณ ${d}`,copyInst:'คัดลอกคำสั่งติดตั้ง',skEmptyT:'ยังไม่มีรายการสกิล',skEmptyS:'รายการจะขึ้นหลังงานอัปเดตรอบถัดไป',stars:'ดาว',try:'ลองเลย',saved:'เก็บไว้',set:'ตั้งค่า',menu:'เมนูหลัก',cats:'หมวด',filters:'ตัวกรอง',
  trySub:'ทิปและคำสั่งจากข่าวล่าสุด กดคัดลอกแล้วเอาไปลองใน Claude ได้ทันที',savedSub:'เรื่องที่อยากกลับมาลอง จำไว้ในเครื่องนี้',
  langH:'ภาษา',langL:'ภาษาของแอปและเนื้อข่าว',display:'การแสดงผล',manage:'จัดการ',sources:'แหล่งข่าว',
  allRead:'ทำเครื่องหมายว่าอ่านแล้วทั้งหมด',showHelp:'แสดงคำอธิบายสัญลักษณ์อีกครั้ง',clrSaved:'ล้างรายการที่เก็บไว้',
@@ -370,15 +386,15 @@ th:{locale:'th-TH',app:'Claude อัปเดต',heroSub:'ข่าว ฟี�
  unreadN:n=>`ยังไม่อ่าน ${n}`,allDone:'อ่านครบแล้ว',week:n=>`สัปดาห์นี้ ${n} เรื่อง`,since:n=>`ใหม่ตั้งแต่ครั้งก่อน ${n}`,
  filtering:(on,a,b)=>`กรองอยู่: ${on} — เห็น ${a} จาก ${b} เรื่อง`,clear:'ล้าง',
  help:'จุดส้ม = ยังไม่อ่าน · ป้าย "แหล่งภายนอก" = ไม่ได้มาจาก Anthropic เช่นเพจ Facebook · แตะการ์ดเพื่ออ่านเต็มและเปิดต้นทาง',closeHelp:'ปิดคำอธิบาย',
- signinT:'เข้าสู่ระบบ Claude เพื่ออ่านข่าว',signinS:'แอปนี้สรุปข่าว ฟีเจอร์ และสกิลใหม่ของ Claude เป็นภาษาไทยทุกวัน ใช้ได้ฟรีกับบัญชี Claude ของคุณ',signin:'เข้าสู่ระบบ Claude',retry:'ลองอีกครั้ง',
+ signinT:'เข้าสู่ระบบ Claude เพื่ออ่านข่าว',signinS:'แอปนี้สรุปข่าว ฟีเจอร์ และสกิลใหม่ของ Claude เป็นภาษาไทยทุกสัปดาห์ ใช้ได้ฟรีกับบัญชี Claude ของคุณ',signin:'เข้าสู่ระบบ Claude',retry:'ลองอีกครั้ง',
  slowT:'โหลดข่าวช้ากว่าปกติ',slowS:'สัญญาณอาจช้าอยู่ รอสักครู่หรือกดลองอีกครั้ง',errT:'โหลดข่าวไม่สำเร็จ',errS:'เชื่อมต่อฐานข้อมูลข่าวไม่ได้ ตรวจอินเทอร์เน็ตแล้วกดลองอีกครั้ง',
  emptyT:'ยังไม่มีข่าวในฟีด',emptyS:'ข่าวชุดแรกจะขึ้นหลังงานอัปเดตรายวันรอบถัดไป',noMatchT:'ไม่มีเรื่องที่ตรงเงื่อนไข',noMatchS:'ลองล้างตัวกรองหรือคำค้น',clearF:'ล้างตัวกรอง',
  tryEmptyT:'ยังไม่มีทิปให้ลอง',tryEmptyS:'ข่าวที่มีวิธีลองหรือคำสั่งให้ก๊อปจะมารวมที่นี่',savedEmptyT:'ยังไม่ได้เก็บเรื่องไหน',savedEmptyS:'แตะไอคอนที่คั่นหนังสือบนการ์ดเพื่อเก็บไว้ลองทีหลัง',
  readThis:'อ่านข่าวนี้ →',copyCmd:'คัดลอกคำสั่ง',copyTip:'คัดลอกทิป',source:'ที่มา: ',extNote:' (แหล่งภายนอก ไม่ใช่ประกาศทางการ)',openSrc:'อ่านต้นทาง',isSaved:'เก็บแล้ว',saveBtn:'เก็บ',linkBtn:'ลิงก์',close:'ปิด',
  tRemoved:'เอาออกจากที่เก็บแล้ว',tSaved:'เก็บไว้แล้ว',tLink:'คัดลอกลิงก์แล้ว',tCopied:'คัดลอกแล้ว เอาไปวางใน Claude ได้เลย',tFail:'คัดลอกไม่ได้ ลองกดค้างที่ข้อความแทน',tAllRead:'อ่านแล้วทั้งหมด',undo:'เลิกทำ',tHelp:'คำอธิบายจะขึ้นที่หน้าฟีด',tNoSaved:'ยังไม่มีรายการที่เก็บไว้',tCleared:n=>`ล้าง ${n} รายการแล้ว`,
  cnt:(n,d)=>`มีทั้งหมด ${n} เรื่อง · อัปเดตถึง ${d}`,noEn:''},
-en:{locale:'en-GB',app:'Claude Updates',heroSub:'A daily digest of Claude news, features and skills',loading:'Loading the latest news…',daily:'Updated daily',search:'Search',searchPh:'Search, e.g. skills, Claude Code',
- feed:'Feed',exT:'How it works',exSim:'Example',exYou:'You type',exDo:'Claude does',exGet:'You get',seeEx:'See an example',hasEx:'Example',skills:'Tools',skillsT:'Skills and plugins',skillsSub:'Add-ons for Claude, grouped by field, with install commands',kind:{all:'All',skill:'Skills',plugin:'Plugins'},kdH:{skill:'Top skills on GitHub',plugin:'Useful plugins'},kdS:{skill:'By stars',plugin:'From Anthropic catalogs'},kInfo:'<b>A skill</b> teaches Claude how to do one kind of work<br><b>A plugin</b> is a bundle that can hold skills, commands and connections to other apps',byL:n=>`By ${n}`,chkAt:d=>`Checked ${d}`,openPl:'View details',aiPic:'AI-generated picture',jobL:'Pick your field',jobSk:n=>`Tools: ${n}`,jobAll:'See skills and plugins in this field →',grp:{all:'All fields',video:'Video editing',data:'Data',design:'Design',write:'Writing/Marketing',docs:'Docs/Office',dev:'Coding',work:'General'},skWarn:'Many skills and plugins are made by third parties, not Anthropic. Read the README and check the code before installing · Run the commands in Claude Code',onGh:'Open on GitHub',offSk:'Official',starsAt:d=>`Stars as of ${d}`,copyInst:'Copy install command',skEmptyT:'No skills listed yet',skEmptyS:'The list fills in after the next update.',stars:'stars',try:'Try it',saved:'Saved',set:'Settings',menu:'Main menu',cats:'Categories',filters:'Filters',
+en:{locale:'en-GB',app:'Claude Updates',more:'Filters',about:'What is the difference between a skill and a plugin?',openEx:'See example and install',heroSub:'A weekly digest of Claude news, features and skills',loading:'Loading the latest news…',daily:'Updated weekly',search:'Search',searchPh:'Search, e.g. skills, Claude Code',
+ feed:'Feed',exT:'How it works',exSim:'Example',exYou:'You type',exDo:'Claude does',exGet:'You get',seeEx:'See an example',hasEx:'Example',skills:'Tools',skillsT:'Skills and plugins',skillsSub:'Add-ons for Claude, grouped by field, with install commands',kind:{all:'All',skill:'Skills',plugin:'Plugins'},kdH:{skill:'Top skills on GitHub',plugin:'Useful plugins'},kdS:{skill:'Must-haves first',plugin:'Must-haves first'},rate:{3:'Must-have',2:'Nice to have',1:'Specialist'},gain:'What you get',rateNote:'Must-have / Nice to have / Specialist is our opinion, based on each tool’s docs and purpose. It is not a test result',kInfo:'<b>A skill</b> teaches Claude how to do one kind of work<br><b>A plugin</b> is a bundle that can hold skills, commands and connections to other apps',byL:n=>`By ${n}`,chkAt:d=>`Checked ${d}`,openPl:'View details',aiPic:'AI-generated picture',jobL:'Pick your field',jobSk:n=>`Tools: ${n}`,jobAll:'See skills and plugins in this field →',grp:{all:'All fields',video:'Video editing',data:'Data',design:'Design',write:'Writing/Marketing',docs:'Docs/Office',dev:'Coding',work:'General'},skWarn:'Many skills and plugins are made by third parties, not Anthropic. Read the README and check the code before installing · Run the commands in Claude Code',onGh:'Open on GitHub',offSk:'Official',starsAt:d=>`Stars as of ${d}`,copyInst:'Copy install command',skEmptyT:'No skills listed yet',skEmptyS:'The list fills in after the next update.',stars:'stars',try:'Try it',saved:'Saved',set:'Settings',menu:'Main menu',cats:'Categories',filters:'Filters',
  trySub:'Tips and commands from recent news. Copy one and try it in Claude right away.',savedSub:'Things to come back to, kept on this device',
  langH:'Language',langL:'App and news language',display:'Display',manage:'Manage',sources:'Sources',
  allRead:'Mark all as read',showHelp:'Show the legend again',clrSaved:'Clear saved items',
@@ -390,9 +406,9 @@ en:{locale:'en-GB',app:'Claude Updates',heroSub:'A daily digest of Claude news, 
  unreadN:n=>`${n} unread`,allDone:'All caught up',week:n=>`${n} this week`,since:n=>`${n} new since last visit`,
  filtering:(on,a,b)=>`Filtered: ${on} — showing ${a} of ${b}`,clear:'Clear',
  help:'Orange dot = unread · "External source" = not from Anthropic, e.g. a Facebook page · Tap a card to read more and open the source',closeHelp:'Close legend',
- signinT:'Sign in to Claude to read the news',signinS:'This app sums up new Claude news, features and skills every day. Free with your Claude account.',signin:'Sign in to Claude',retry:'Try again',
+ signinT:'Sign in to Claude to read the news',signinS:'This app sums up new Claude news, features and skills every week. Free with your Claude account.',signin:'Sign in to Claude',retry:'Try again',
  slowT:'Taking longer than usual',slowS:'Your connection may be slow. Wait a moment or try again.',errT:"Couldn't load the news",errS:"Couldn't load the news. Check your connection and try again.",
- emptyT:'No news yet',emptyS:'The first items arrive after the next daily update.',noMatchT:'Nothing matches',noMatchS:'Try clearing the filters or search.',clearF:'Clear filters',
+ emptyT:'No news yet',emptyS:'The first items arrive after the next weekly update.',noMatchT:'Nothing matches',noMatchS:'Try clearing the filters or search.',clearF:'Clear filters',
  tryEmptyT:'No tips to try yet',tryEmptyS:'News with a how-to or a command to copy will collect here.',savedEmptyT:'Nothing saved yet',savedEmptyS:'Tap the bookmark on a card to keep it for later.',
  readThis:'Read this →',copyCmd:'Copy command',copyTip:'Copy tip',source:'Source: ',extNote:' (external source, not an official announcement)',openSrc:'Read source',isSaved:'Saved',saveBtn:'Save',linkBtn:'Link',close:'Close',
  tRemoved:'Removed from saved',tSaved:'Saved',tLink:'Link copied',tCopied:'Copied — paste it into Claude',tFail:"Couldn't copy. Long-press the text instead.",tAllRead:'All marked as read',undo:'Undo',tHelp:'The legend will show on the feed',tNoSaved:'Nothing saved yet',tCleared:n=>`Cleared ${n} items`,
@@ -579,15 +595,16 @@ function gate(){
   return '';
 }
 function jobRow(id){const e=$(id),l=e.scrollLeft;e.setAttribute('aria-label',T('jobL'));if(!e.firstChild)e.innerHTML=GRPK.map(k=>`<button class="job" data-grp="${k}"><img src="img/th-${k}.webp" alt="" width="264" height="176" decoding="async"><span></span></button>`).join('');for(const b of e.children){b.setAttribute('aria-pressed',skGrp===b.dataset.grp);b.lastChild.textContent=T('grp')[b.dataset.grp]}e.scrollLeft=l}
-const byStar=l=>[...l].sort((a,b)=>(b.stars||0)-(a.stars||0));
+const byStar=l=>[...l].sort((a,b)=>(b.rate||0)-(a.rate||0)||(b.stars||0)-(a.stars||0));
+const rateHTML=x=>(T('rate')[x.rate]?`<div><span class="rate r${+x.rate}">${[1,2,3].map(n=>`<i class="${n<=x.rate?'on':''}"></i>`).join('')}${T('rate')[x.rate]}</span></div>`:'')+(x.gain?`<p class="gain"><b>${T('gain')}:</b> ${esc(lang==='en'&&x.gain_en?x.gain_en:x.gain)}</p>`:'');
 const toolG=x=>{const g=jobsOf(x)[0];return x.group||(P[g]?g:'work')};
 const toolU=x=>safe(x.url)||'https://github.com/'+x.repo;
 function jobSkills(){
   if(skGrp==='all'||q||cat==='news'||cat==='feature')return '';
-  const f=skills.filter(inJob),s=[...byStar(f.filter(x=>x.kind!=='plugin')).slice(0,2),...f.filter(x=>x.kind==='plugin').slice(0,2)];if(!s.length)return '';
+  const f=skills.filter(inJob),s=[...byStar(f.filter(x=>x.kind!=='plugin')).slice(0,2),...byStar(f.filter(x=>x.kind==='plugin')).slice(0,2)];if(!s.length)return '';
   return `<div class="jsk"><h2>${esc(T('jobSk')(T('grp')[skGrp]))}</h2>${s.map(x=>`<button class="js" data-skex="${esc(x.id)}"><b>${esc(x.name)}<span>${x.kind==='plugin'?`${sv(P.plugin,0,14)}${T('kind').plugin}`:`${sv(P.star,'currentColor',13)}${esc(kfmt(x.stars))}`}</span></b><small>${esc(lang==='en'&&x.sum_en?x.sum_en:x.sum)}</small></button>`).join('')}<button class="jm" data-view="skills">${T('jobAll')}</button></div>`;
 }
-function toolCard(x,i){const pl=x.kind==='plugin',u=toolU(x);return `<div class="sk">${pl?'':`<span class="rk">${i+1}</span>`}<div class="hd"><div class="tile ${esc(toolG(x))}">${I(toolG(x))}</div><div><h2>${esc(x.name)}</h2><div class="repo">${pl?esc(T('byL')(x.by)):esc(x.repo)}${x.official?` · <b style="color:var(--cink)">${T('offSk')}</b>`:''}</div></div>${pl?`<span class="kd">${T('kind').plugin}</span>`:`<span class="stars" aria-label="${esc(kfmt(x.stars))} ${T('stars')}">${sv(P.star,'currentColor',15)}${esc(kfmt(x.stars))}</span>`}</div><p>${esc(lang==='en'&&x.sum_en?x.sum_en:x.sum)}</p>${x.ex?`<button class="exb" data-skex="${esc(x.id)}">${sv(P.feature,0,16)}${T('seeEx')}</button>`:''}${x.cmd?`<div class="term"><div class="tb"><i></i><i></i><i></i><span>Claude Code</span><button class="ib" data-skcp="${esc(x.id)}" aria-label="${T('copyInst')}">${sv(P.copy,0,20)}</button></div><code>${esc(x.cmd)}</code></div>`:''}<div class="ft"><a href="${esc(u)}" target="_blank" rel="noopener">${sv(P.gh,0,18)}${pl?T('openPl'):T('onGh')} ${sv(P.out,0,16)}</a><small>${x.checked?esc(T(pl?'chkAt':'starsAt')(fmt(x.checked))):''}</small></div></div>`}
+function toolCard(x,i){const pl=x.kind==='plugin',u=toolU(x);return `<div class="sk"><div class="hd"><div class="tile ${esc(toolG(x))}">${I(toolG(x))}</div><div><h2>${esc(x.name)}</h2><div class="repo">${esc(T('byL')(pl?x.by:x.repo.split('/')[0]))}${x.official?` · <b style="color:var(--cink)">${T('offSk')}</b>`:''}</div></div>${pl?`<span class="kd">${T('kind').plugin}</span>`:`<span class="stars" aria-label="${esc(kfmt(x.stars))} ${T('stars')}">${sv(P.star,'currentColor',15)}${esc(kfmt(x.stars))}</span>`}</div><p>${esc(lang==='en'&&x.sum_en?x.sum_en:x.sum)}</p>${rateHTML(x)}<button class="exb" data-skex="${esc(x.id)}">${sv(P.feature,0,16)}${T('openEx')}</button><div class="ft"><a href="${esc(u)}" target="_blank" rel="noopener" aria-label="${esc(x.name)}: ${u.includes('github.com')?T('onGh'):T('openPl')}">${sv(P.gh,0,18)}${u.includes('github.com')?esc(u.replace(/^https:\/\/github\.com\//,'').split('/').slice(0,2).join('/')):T('openPl')} ${sv(P.out,0,16)}</a></div></div>`}
 function render(){
   items.sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(a.id).localeCompare(String(b.id)));
   document.body.classList.toggle('compact',!!pref.compact);
@@ -601,7 +618,7 @@ function render(){
   if(view==='home'){
     if(state==='ready'){
       const wk=items.filter(i=>ago(i.date)<=7).length,since=lastSeen?items.filter(i=>i.date>lastSeen).length:0;
-      $('upd').innerHTML=(u?`<span><i class="dt"></i><b>${T('unreadN')(u)}</b></span>`:`<span><b>${T('allDone')}</b></span>`)+`<span>${T('week')(wk)}</span>`+(since?`<span>${T('since')(since)}</span>`:'');
+      $('upd').innerHTML=(u?`<span><i class="dt"></i><b>${T('unreadN')(u)}</b></span>`:`<span><b>${T('allDone')}</b></span>`)+(wk?`<span>${T('week')(wk)}</span>`:'')+(since?`<span>${T('since')(since)}</span>`:'');
     }else $('upd').innerHTML=`<span>${state==='loading'?T('loading'):T('daily')}</span>`;
     $('seg').innerHTML=SEGK.map(k=>`<button data-cat="${k}" aria-pressed="${cat===k}">${sv(P[k],0,16)}${T('cat')[k]}</button>`).join('');
     jobRow('jobs');
@@ -614,17 +631,17 @@ function render(){
     if(g)body=g;
     else if(!list.length)body=jobSkills()+emptyBox(T('noMatchT'),T('noMatchS'),`<button class="sec" data-clear="1">${T('clearF')}</button>`);
     else if(noFilter())body=feat(list[0])+help+days(list.slice(1));
-    else body=jobSkills()+help+days(list);
+    else body=help+days(list)+jobSkills();
     $('list').innerHTML=body;
   }
   if(view==='skills'){
     jobRow('skg');
-    $('skWarn').innerHTML=`${I('shield')}<span>${T('skWarn')}</span>`;
-    $('skWarn').hidden=!!g;
+    $('skWarn').innerHTML=`${I('shield')}<span>${T('skWarn')}<br>${T('rateNote')}</span>`;
+    
     $('kseg').setAttribute('aria-label',T('skillsT'));
     $('kseg').innerHTML=KINDS.map(k=>`<button data-kind="${k}" aria-pressed="${kind===k}">${sv(P[k],0,16)}${T('kind')[k]}</button>`).join('');
-    $('kinfo').innerHTML=`<img src="img/cat-skill.webp" alt="" decoding="async"><p>${T('kInfo')}</p>`;$('kinfo').hidden=!!g||kind!=='all'||skGrp!=='all';
-    const list=skills.filter(inJob),sec=k=>{const l=list.filter(x=>(x.kind||'skill')===k);return (kind==='all'||kind===k)&&l.length?`<div class="kh"><h2>${T('kdH')[k]}</h2><span>${T('kdS')[k]}</span></div>`+(k==='skill'?byStar(l):l).map(toolCard).join(''):''},out=sec('plugin')+sec('skill');
+    $('kinfo').innerHTML=`<img src="img/cat-skill.webp" alt="" decoding="async"><p>${T('kInfo')}</p>`;
+    const list=skills.filter(inJob),sec=k=>{const l=list.filter(x=>(x.kind||'skill')===k);return (kind==='all'||kind===k)&&l.length?`<div class="kh"><h2>${T('kdH')[k]}</h2><span>${T('kdS')[k]}</span></div>`+byStar(l).map(toolCard).join(''):''},out=sec('plugin')+sec('skill');
     $('list-skills').innerHTML=g||(out||emptyBox(T('skEmptyT'),T('skEmptyS')));
   }
   if(view==='try'){
@@ -647,9 +664,15 @@ function markRead(id){if(!read.includes(id)){read=[...read,id];keep()}}
 function toggleSave(id){const on=saved.includes(id);saved=on?saved.filter(x=>x!==id):[...saved,id];keep();toast(on?T('tRemoved'):T('tSaved'));render();if(cur===id)openSheet(id,true)}
 async function copyText(s,ok){try{await navigator.clipboard.writeText(s);toast(ok)}catch(e){toast(T('tFail'))}}
 let lastFocus=null;
+const pushS=id=>{try{history[history.state?.sheet?'replaceState':'pushState']({sheet:1},'','#'+encodeURIComponent(id))}catch(e){}};
+const popS=()=>{try{if(history.state?.sheet)history.back();else if(location.hash)history.replaceState(null,'',location.pathname+location.search)}catch(e){}};
+let linked=false;
+function openLinked(){if(linked||!location.hash)return;let id='';try{id=decodeURIComponent(location.hash.slice(1))}catch(e){return}
+  const n=items.some(i=>i.id===id),k=skills.some(i=>i.id===id);if(!n&&!k)return;linked=true;history.replaceState(null,'',location.pathname+location.search);if(k){view='skills';render()}(n?openSheet:openSkill)(id)}
+addEventListener('popstate',()=>{if(cur!==null)closeSheet(true)});
 function openSheet(id,refresh){
   const it=items.find(i=>i.id===id);if(!it)return;
-  if(!refresh)lastFocus=document.activeElement;
+  if(!refresh){lastFocus=document.activeElement;pushS(id)}
   cur=id;markRead(id);
   const u=safe(it.url),on=saved.includes(id);
   const sh=$('sheet');
@@ -663,17 +686,17 @@ function openSheet(id,refresh){
 }
 function openSkill(id,refresh){
   const x=skills.find(i=>i.id===id);if(!x)return;
-  if(!refresh)lastFocus=document.activeElement;
+  if(!refresh){lastFocus=document.activeElement;pushS(id)}
   cur='sk:'+id;
   const pl=x.kind==='plugin',u=toolU(x),g=toolG(x);
   const sh=$('sheet');
-  sh.innerHTML=`<div class="pic" aria-hidden="true">${PIC(pl?'cat-plugin':'grp-'+(GRPK.includes(x.group)?x.group:'work'))}<div class="grab"></div></div><button class="ib sh-x" data-close="1" aria-label="${T('close')}">${I('x')}</button><div class="in"><div class="sk-h"><div class="tile ${esc(g)}">${I(g)}</div><div><h2 id="sh-t" style="margin:0">${esc(x.name)}</h2><div class="repo" style="color:var(--mut);font-size:13px">${pl?`${T('kind').plugin} · ${esc(T('byL')(x.by))}`:`${esc(x.repo)} · ${sv(P.star,'currentColor',13).replace('<svg','<svg style="display:inline;vertical-align:-1px"')} ${esc(kfmt(x.stars))}`}</div></div></div><p>${esc(lang==='en'&&x.sum_en?x.sum_en:x.sum)}</p>${infog(x)}${x.cmd?`<div class="term" style="margin-bottom:14px"><div class="tb"><i></i><i></i><i></i><span>Claude Code</span><button class="ib" data-skcp="${esc(x.id)}" aria-label="${T('copyInst')}">${sv(P.copy,0,20)}</button></div><code>${esc(x.cmd)}</code></div>`:''}<div class="acts" style="grid-template-columns:1fr"><a class="pri" href="${esc(u)}" target="_blank" rel="noopener">${sv(P.gh,0,18)}${T('onGh')} ${sv(P.out,0,18)}</a></div></div>`;
+  sh.innerHTML=`<div class="pic" aria-hidden="true">${PIC(pl?'cat-plugin':'grp-'+(GRPK.includes(x.group)?x.group:'work'))}<div class="grab"></div></div><button class="ib sh-x" data-close="1" aria-label="${T('close')}">${I('x')}</button><div class="in"><div class="sk-h"><div class="tile ${esc(g)}">${I(g)}</div><div><h2 id="sh-t" style="margin:0">${esc(x.name)}</h2><div class="repo" style="color:var(--mut);font-size:13px">${pl?`${T('kind').plugin} · ${esc(T('byL')(x.by))}`:`${esc(x.repo)} · ${sv(P.star,'currentColor',13).replace('<svg','<svg style="display:inline;vertical-align:-1px"')} ${esc(kfmt(x.stars))}`}</div></div></div><p>${esc(lang==='en'&&x.sum_en?x.sum_en:x.sum)}</p>${rateHTML(x)}${infog(x)}<div class="warn" style="margin:0 0 12px">${I('shield')}<span>${T('skWarn')}</span></div>${x.cmd?`<div class="term" style="margin-bottom:14px"><div class="tb"><i></i><i></i><i></i><span>Claude Code</span><button class="ib" data-skcp="${esc(x.id)}" aria-label="${T('copyInst')}">${sv(P.copy,0,20)}</button></div><code>${esc(x.cmd)}</code></div>`:''}<div class="acts" style="grid-template-columns:1fr"><a class="pri" href="${esc(u)}" target="_blank" rel="noopener">${sv(P.gh,0,18)}${u.includes('github.com')?T('onGh'):T('openPl')} ${sv(P.out,0,18)}</a></div>${x.checked?`<p class="ck">${esc(T(pl?'chkAt':'starsAt')(fmt(x.checked)))}</p>`:''}</div>`;
   sh.inert=false;sh.classList.add('on');$('scrim').classList.add('on');
   for(const s of document.querySelectorAll('main,.nav,.bar'))s.inert=true;
   if(!refresh){sh.scrollTop=0;sh.focus()}
 }
-function closeSheet(){
-  if(cur===null)return;cur=null;
+function closeSheet(popped){
+  if(cur===null)return;cur=null;if(popped!==true)popS();
   const sh=$('sheet');sh.classList.remove('on');sh.inert=true;$('scrim').classList.remove('on');
   for(const s of document.querySelectorAll('main,.nav,.bar'))s.inert=false;
   lastFocus?.focus?.();
@@ -718,7 +741,9 @@ let sy=0;
 $('sheet').addEventListener('touchstart',e=>{sy=e.touches[0].clientY},{passive:true});
 $('sheet').addEventListener('touchend',e=>{if($('sheet').scrollTop<=0&&e.changedTouches[0].clientY-sy>80)closeSheet()},{passive:true});
 $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
-$('srchBtn').addEventListener('click',()=>{$('q').scrollIntoView({block:'center'});$('q').focus()});
+const setMore=v=>{$('more').hidden=!v;$('moreBtn').setAttribute('aria-expanded',v)};
+$('moreBtn').addEventListener('click',()=>setMore($('more').hidden));
+$('srchBtn').addEventListener('click',()=>{setMore(true);$('q').scrollIntoView({block:'center'});$('q').focus()});
 $('allRead').addEventListener('click',()=>{const prev=read;read=items.map(i=>i.id);keep();render();toast(T('tAllRead'),()=>{read=prev;keep();render()})});
 $('showHelp').addEventListener('click',()=>{helpOff=false;keep();toast(T('tHelp'))});
 $('clrSaved').addEventListener('click',()=>{if(!saved.length){toast(T('tNoSaved'));return}const prev=saved;saved=[];keep();render();toast(T('tCleared')(prev.length),()=>{saved=prev;keep();render()})});
@@ -743,7 +768,7 @@ async function load(first){
     skills=[...(Array.isArray(s)?s:[]),...(Array.isArray(p)?p:[]).map(x=>({...x,kind:'plugin'}))];items=Array.isArray(n)?n:[];
     state=items.length?'ready':'empty';
     if(cur&&!String(cur).startsWith('sk:')&&!items.some(i=>i.id===cur))closeSheet();
-    render();
+    render();openLinked();
   }catch(e){if(first){clearTimeout(timer);state='error';render()}}
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-loadedAt>5*60e3)load(false)});

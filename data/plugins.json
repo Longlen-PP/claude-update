@@ -10,7 +10,27 @@
   "cmd": "/plugin install hyperframes@claude-plugins-official",
   "sum": "เขียนหน้าเว็บแล้วเรนเดอร์ออกมาเป็นวิดีโอ ใส่แอนิเมชัน ซับ และเสียงพากย์ได้",
   "sum_en": "Write HTML and render it as video, with animation, captions and voiceovers.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "video",
+   "ask": "ทำคลิปเปิดตัวสินค้า 20 วินาทีจากเว็บนี้ ใส่ซับด้วย",
+   "ask_en": "Make a 20-second launch clip from this website, with captions",
+   "do": [
+    "วางฉากและเขียนเป็น HTML",
+    "ใส่แอนิเมชันกับซับ",
+    "เรนเดอร์ออกมาเป็นวิดีโอ"
+   ],
+   "do_en": [
+    "Plans the scenes and writes them in HTML",
+    "Adds animation and captions",
+    "Renders the video"
+   ],
+   "out": "ไฟล์วิดีโอที่กลับมาแก้ข้อความได้",
+   "out_en": "A video whose text you can still change"
+  },
+  "rate": 3,
+  "gain": "ได้คลิปที่กลับมาแก้คำ ตัวเลข และจังหวะได้ ไม่ต้องทำใหม่ทั้งคลิป",
+  "gain_en": "Clips whose words, numbers and timing you can change without starting over"
  },
  {
   "id": "plugin-adobe-for-creativity",
@@ -24,7 +44,25 @@
   "cmd": "/plugin install adobe-for-creativity@claude-plugins-official",
   "sum": "ใช้เครื่องมือของ Adobe แต่งภาพผ่าน Claude เช่น ลบพื้นหลัง แปลงเป็นเวกเตอร์ และรีทัช",
   "sum_en": "Edit images with Adobe tools through Claude: remove backgrounds, vectorize and retouch.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "ui",
+   "ask": "ลบพื้นหลังรูปสินค้านี้ แล้วทำขนาดสำหรับ IG กับ TikTok",
+   "ask_en": "Remove this product photo's background and size it for IG and TikTok",
+   "do": [
+    "ตัดพื้นหลังรูปสินค้า",
+    "ปรับขนาดให้เข้ากับแต่ละแพลตฟอร์ม"
+   ],
+   "do_en": [
+    "Cuts out the product",
+    "Resizes it for each platform"
+   ],
+   "out": "รูปสินค้าพร้อมลงหลายขนาด",
+   "out_en": "Product images in each size, ready to post"
+  },
+  "rate": 2,
+  "gain": "แต่งรูปหลายใบและทำหลายขนาดได้โดยไม่ต้องเปิดทีละโปรแกรม",
+  "gain_en": "Edit and size many images without switching apps"
  },
  {
   "id": "plugin-runway-api",
@@ -37,7 +75,25 @@
   "cmd": "/plugin install runway-api@claude-plugins-official",
   "sum": "ช่วยเขียนโปรแกรมที่สร้างวิดีโอ ภาพ และเสียงผ่าน Runway API ต้องมีบัญชี Runway สำหรับนักพัฒนา",
   "sum_en": "Helps you build video, image and audio generation with the Runway API. Connects to a Runway Dev account.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "code",
+   "ask": "/runway-api:runway-dev-setup",
+   "ask_en": "/runway-api:runway-dev-setup",
+   "do": [
+    "พาเชื่อมบัญชี Runway Dev (คุณล็อกอินเองในเบราว์เซอร์)",
+    "ช่วยเขียนโค้ดเรียกสร้างวิดีโอ ภาพ หรือเสียง"
+   ],
+   "do_en": [
+    "Guides you through connecting a Runway Dev account (you sign in yourself)",
+    "Helps write code that generates video, images or audio"
+   ],
+   "out": "แอปของคุณสั่งสร้างวิดีโอผ่าน Runway ได้",
+   "out_en": "Your app can generate video through Runway"
+  },
+  "rate": 1,
+  "gain": "ใส่ระบบสร้างวิดีโอ AI ลงในแอปของตัวเองได้",
+  "gain_en": "Add AI video generation to your own app"
  },
  {
   "id": "plugin-data",
@@ -50,7 +106,27 @@
   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install data@knowledge-work-plugins",
   "sum": "เขียน SQL สำรวจข้อมูล ทำกราฟและแดชบอร์ด แล้วเล่าผลให้คนอ่านเข้าใจ",
   "sum_en": "Write SQL, explore datasets, build charts and dashboards, and explain the results.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "chart",
+   "ask": "/analyze จากไฟล์ CSV นี้ สินค้าตัวไหนขายดีสุดในแต่ละเดือน",
+   "ask_en": "/analyze From this CSV, which product sold best each month?",
+   "do": [
+    "อ่านและสำรวจข้อมูล",
+    "คำนวณแล้วหาคำตอบ",
+    "สรุปผลพร้อมกราฟ"
+   ],
+   "do_en": [
+    "Reads and explores the data",
+    "Works out the answer",
+    "Summarises it with a chart"
+   ],
+   "out": "คำตอบพร้อมกราฟที่เอาไปใส่รายงานได้",
+   "out_en": "An answer and a chart for your report"
+  },
+  "rate": 3,
+  "gain": "ถามข้อมูลเป็นภาษาคนได้ ไม่ต้องเขียน SQL หรือทำกราฟเองทุกครั้ง",
+  "gain_en": "Ask questions of your data in plain words, without writing every query and chart"
  },
  {
   "id": "plugin-databricks",
@@ -64,7 +140,25 @@
   "cmd": "/plugin install databricks@claude-plugins-official",
   "sum": "สอน Claude ใช้งาน Databricks ทั้งงานตั้งเวลา ท่อข้อมูล และแอป",
   "sum_en": "Teaches Claude to work with Databricks jobs, pipelines and apps.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "code",
+   "ask": "สร้าง job ที่รันโน้ตบุ๊กนี้ทุกเช้า 6 โมง",
+   "ask_en": "Create a job that runs this notebook every day at 6 am",
+   "do": [
+    "เขียนการตั้งค่า job ของ Databricks",
+    "ใส่ตารางเวลาและการแจ้งเตือน"
+   ],
+   "do_en": [
+    "Writes the Databricks job setup",
+    "Adds the schedule and notifications"
+   ],
+   "out": "job ที่ตั้งเวลาไว้ พร้อมให้ตรวจก่อนใช้",
+   "out_en": "A scheduled job, ready for you to check"
+  },
+  "rate": 1,
+  "gain": "ตั้งงานและท่อข้อมูลบน Databricks ได้เร็วขึ้น",
+  "gain_en": "Faster Databricks jobs and pipelines"
  },
  {
   "id": "plugin-finance",
@@ -78,7 +172,25 @@
   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install finance@knowledge-work-plugins",
   "sum": "งานบัญชีการเงิน เช่น ลงรายการ กระทบยอด ทำงบ และวิเคราะห์ผลต่าง",
   "sum_en": "Finance and accounting work: journal entries, reconciliation, statements and variance analysis.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "doc",
+   "ask": "/reconciliation เทียบยอดในบัญชีแยกประเภทกับรายการเดินบัญชีธนาคาร",
+   "ask_en": "/reconciliation Compare the ledger balance with the bank statement",
+   "do": [
+    "เทียบยอดสองฝั่ง",
+    "แยกรายการที่ไม่ตรงกัน"
+   ],
+   "do_en": [
+    "Compares both balances",
+    "Lists the items that don't match"
+   ],
+   "out": "ตารางกระทบยอดพร้อมรายการที่ต้องตามต่อ",
+   "out_en": "A reconciliation with items to follow up"
+  },
+  "rate": 2,
+  "gain": "ลดเวลากระทบยอดและทำงบ แต่คนต้องตรวจซ้ำ",
+  "gain_en": "Less time on reconciliation and statements; a person should still check"
  },
  {
   "id": "plugin-frontend-design",
@@ -92,7 +204,25 @@
   "cmd": "/plugin install frontend-design@claude-plugins-official",
   "sum": "ให้ Claude ออกแบบหน้าเว็บให้มีเอกลักษณ์ ไม่ดูเป็นงาน AI สำเร็จรูป",
   "sum_en": "Helps Claude build distinctive web interfaces that avoid the generic AI look.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "ui",
+   "ask": "ออกแบบหน้าแดชบอร์ดสำหรับแอปฟังเพลง",
+   "ask_en": "Create a dashboard for a music streaming app",
+   "do": [
+    "เลือกแนวภาพ สี และฟอนต์ให้เข้ากับแอป",
+    "เขียนหน้าเว็บที่ใช้งานได้จริง"
+   ],
+   "do_en": [
+    "Picks a look, colours and fonts that fit the app",
+    "Writes a working page"
+   ],
+   "out": "หน้าเว็บที่ไม่ดูเป็นแม่แบบ AI ทั่วไป",
+   "out_en": "A page that avoids the generic AI look"
+  },
+  "rate": 3,
+  "gain": "หน้าเว็บมีหน้าตาของตัวเอง ไม่ต้องสั่งแก้ดีไซน์หลายรอบ",
+  "gain_en": "Pages with their own look and fewer rounds of design fixes"
  },
  {
   "id": "plugin-design",
@@ -105,7 +235,25 @@
   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install design@knowledge-work-plugins",
   "sum": "ช่วยวิจารณ์งานดีไซน์ ดูแล design system เขียนข้อความบนหน้าจอ และตรวจการเข้าถึง",
   "sum_en": "Design critique, design system upkeep, UX writing and accessibility audits.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "ui",
+   "ask": "/critique ดูหน้าสมัครสมาชิกนี้ให้หน่อย",
+   "ask_en": "/critique Review this sign-up page",
+   "do": [
+    "ดูความใช้ง่ายและลำดับสายตา",
+    "เช็กความสม่ำเสมอและการเข้าถึง"
+   ],
+   "do_en": [
+    "Checks usability and visual hierarchy",
+    "Checks consistency and accessibility"
+   ],
+   "out": "รายการจุดที่ควรแก้ พร้อมเหตุผล",
+   "out_en": "A list of fixes with reasons"
+  },
+  "rate": 2,
+  "gain": "มีคนช่วยติงานดีไซน์ก่อนส่งลูกค้า",
+  "gain_en": "A second opinion on designs before the client sees them"
  },
  {
   "id": "plugin-figma",
@@ -119,7 +267,25 @@
   "cmd": "/plugin install figma@claude-plugins-official",
   "sum": "เปิดไฟล์ Figma ดึงข้อมูลคอมโพเนนต์และสี แล้วแปลงดีไซน์เป็นโค้ด",
   "sum_en": "Open Figma files, read components and tokens, and turn designs into code.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "code",
+   "ask": "เปลี่ยนเฟรมนี้ใน Figma เป็นโค้ดหน้าเว็บ (แนบลิงก์เฟรม)",
+   "ask_en": "Turn this Figma frame into web code (paste the frame link)",
+   "do": [
+    "อ่านคอมโพเนนต์และค่าสี/ระยะจากไฟล์",
+    "เขียนโค้ดตามแบบ"
+   ],
+   "do_en": [
+    "Reads components and tokens from the file",
+    "Writes code that follows the design"
+   ],
+   "out": "โค้ดหน้าเว็บตามแบบใน Figma",
+   "out_en": "Web code based on the Figma design"
+  },
+  "rate": 2,
+  "gain": "เปลี่ยนแบบใน Figma เป็นโค้ดโดยไม่ต้องวัดเอง",
+  "gain_en": "Turn Figma designs into code without measuring by hand"
  },
  {
   "id": "plugin-canva",
@@ -133,7 +299,25 @@
   "cmd": "/plugin install canva@claude-plugins-official",
   "sum": "สร้าง แก้ ย่อขยาย และตรวจงาน Canva ให้ตรงแบรนด์ผ่าน Claude",
   "sum_en": "Create, edit, resize and brand-check Canva designs.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "ui",
+   "ask": "ย่อโปสเตอร์นี้ใน Canva เป็นขนาดสตอรี่ IG",
+   "ask_en": "Resize this Canva poster for an IG story",
+   "do": [
+    "เปิดงานใน Canva",
+    "ปรับเป็นขนาดใหม่"
+   ],
+   "do_en": [
+    "Opens the design in Canva",
+    "Resizes it"
+   ],
+   "out": "งานขนาดสตอรี่ที่แก้ต่อใน Canva ได้",
+   "out_en": "A story-size design you can edit in Canva"
+  },
+  "rate": 2,
+  "gain": "แก้และทำหลายขนาดใน Canva ได้ด้วยการพิมพ์บอก",
+  "gain_en": "Edit and resize Canva designs by asking"
  },
  {
   "id": "plugin-marketing",
@@ -146,7 +330,25 @@
   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install marketing@knowledge-work-plugins",
   "sum": "คิดคอนเทนต์ วางแคมเปญ ดูคู่แข่ง และสรุปผลแต่ละช่องทาง",
   "sum_en": "Create content, plan campaigns, track competitors and report on results.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "doc",
+   "ask": "/campaign-plan เปิดตัวกาแฟรสใหม่ งบ 20,000 บาท 1 เดือน",
+   "ask_en": "/campaign-plan Launch a new coffee flavour, 20,000 baht, one month",
+   "do": [
+    "ตั้งเป้าหมายและเลือกช่องทาง",
+    "วางปฏิทินคอนเทนต์และตัววัดผล"
+   ],
+   "do_en": [
+    "Sets goals and picks channels",
+    "Builds a content calendar and success metrics"
+   ],
+   "out": "แผนแคมเปญที่เอาไปคุยกับทีมต่อได้",
+   "out_en": "A campaign plan to discuss with your team"
+  },
+  "rate": 3,
+  "gain": "ได้แผนแคมเปญ คอนเทนต์ และรายงานจากปลั๊กอินเดียว",
+  "gain_en": "Campaign plans, content and reports from one plugin"
  },
  {
   "id": "plugin-brand-voice",
@@ -159,7 +361,25 @@
   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install brand-voice@knowledge-work-plugins",
   "sum": "หาน้ำเสียงของแบรนด์จากเอกสารที่มี แล้วใช้ตรวจงานเขียนของ AI",
   "sum_en": "Finds your brand voice in existing documents and checks AI-written content against it.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "text",
+   "ask": "/brand-voice:enforce-voice เขียนโพสต์ LinkedIn ประกาศฟีเจอร์ใหม่ของเรา",
+   "ask_en": "/brand-voice:enforce-voice Write a LinkedIn post announcing our new feature",
+   "do": [
+    "ดูแนวทางน้ำเสียงของแบรนด์ที่ทำไว้",
+    "เขียนโพสต์ให้ตรงน้ำเสียงนั้น"
+   ],
+   "do_en": [
+    "Checks your brand voice guidelines",
+    "Writes the post to match"
+   ],
+   "out": "โพสต์ที่ฟังเป็นแบรนด์ของคุณ",
+   "out_en": "A post that sounds like your brand"
+  },
+  "rate": 2,
+  "gain": "ทุกโพสต์ฟังเป็นแบรนด์เดียวกัน แม้เขียนหลายคน",
+  "gain_en": "Posts that sound like one brand, whoever writes them"
  },
  {
   "id": "plugin-postiz",
@@ -173,7 +393,25 @@
   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install postiz@knowledge-work-plugins",
   "sum": "ตั้งเวลาโพสต์ อัปโหลดสื่อ และดูสถิติโซเชียลกว่า 28 แพลตฟอร์ม เช่น YouTube, TikTok และ Instagram",
   "sum_en": "Schedule posts, upload media and track analytics on 28+ platforms, including YouTube, TikTok and Instagram.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "chat",
+   "ask": "ตั้งเวลาโพสต์คลิปนี้ลง TikTok กับ YouTube พรุ่งนี้ 6 โมงเย็น",
+   "ask_en": "Schedule this clip for TikTok and YouTube tomorrow at 6 pm",
+   "do": [
+    "อัปโหลดคลิปเข้า Postiz",
+    "ตั้งเวลาโพสต์ทั้งสองช่องทาง"
+   ],
+   "do_en": [
+    "Uploads the clip to Postiz",
+    "Schedules it on both platforms"
+   ],
+   "out": "โพสต์ที่รอลงตามเวลา",
+   "out_en": "Posts waiting to go out on time"
+  },
+  "rate": 2,
+  "gain": "ตั้งเวลาโพสต์หลายช่องทางจากที่เดียว",
+  "gain_en": "Schedule posts to several platforms from one place"
  },
  {
   "id": "plugin-pdf-viewer",
@@ -186,7 +424,25 @@
   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install pdf-viewer@knowledge-work-plugins",
   "sum": "เปิด PDF มาขีดเขียน กรอกฟอร์ม และเซ็นชื่อ แล้วโหลดไฟล์กลับ",
   "sum_en": "View, annotate, fill in and sign PDFs, then download the marked-up copy.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "doc",
+   "ask": "/pdf-viewer:fill-form กรอกแบบฟอร์มนี้ให้หน่อย",
+   "ask_en": "/pdf-viewer:fill-form Help me fill in this form",
+   "do": [
+    "เปิด PDF ให้เห็นในหน้าดูไฟล์",
+    "กรอกช่องต่างๆ ไปพร้อมกับคุณ"
+   ],
+   "do_en": [
+    "Opens the PDF in the viewer",
+    "Fills in the fields with you"
+   ],
+   "out": "PDF ที่กรอกแล้ว ดาวน์โหลดได้",
+   "out_en": "A filled-in PDF to download"
+  },
+  "rate": 2,
+  "gain": "กรอกและเซ็น PDF ได้โดยไม่ต้องพิมพ์ออกมา",
+  "gain_en": "Fill in and sign PDFs without printing"
  },
  {
   "id": "plugin-notion",
@@ -200,7 +456,25 @@
   "cmd": "/plugin install notion@claude-plugins-official",
   "sum": "ค้นหา สร้าง และแก้หน้าเอกสารหรือฐานข้อมูลใน Notion จาก Claude Code",
   "sum_en": "Search, create and update Notion pages and databases from Claude Code.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "doc",
+   "ask": "/Notion:create-task เพิ่มงาน \"ส่งใบเสนอราคา\" กำหนดวันศุกร์",
+   "ask_en": "/Notion:create-task Add \"Send the quote\", due Friday",
+   "do": [
+    "หาฐานข้อมูลงานใน Notion",
+    "สร้างรายการใหม่พร้อมวันกำหนด"
+   ],
+   "do_en": [
+    "Finds your task database in Notion",
+    "Creates the task with its due date"
+   ],
+   "out": "งานใหม่อยู่ใน Notion",
+   "out_en": "The new task in Notion"
+  },
+  "rate": 2,
+  "gain": "เพิ่มและค้นงานใน Notion โดยไม่ต้องสลับหน้าจอ",
+  "gain_en": "Add and find Notion items without switching windows"
  },
  {
   "id": "plugin-productivity",
@@ -213,7 +487,25 @@
   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install productivity@knowledge-work-plugins",
   "sum": "จัดการงาน วางแผนวัน และจำเรื่องสำคัญเกี่ยวกับงานของเรา",
   "sum_en": "Manage tasks, plan your day and keep track of important work context.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "ui",
+   "ask": "/start",
+   "ask_en": "/start",
+   "do": [
+    "สร้างรายการงานและความจำเรื่องงาน",
+    "เปิดบอร์ดให้ดูงานทั้งหมด"
+   ],
+   "do_en": [
+    "Sets up your task list and work memory",
+    "Opens a board with all your tasks"
+   ],
+   "out": "บอร์ดงานที่บอก Claude เพิ่มหรือแก้ได้",
+   "out_en": "A task board you can update by asking Claude"
+  },
+  "rate": 2,
+  "gain": "เห็นงานทั้งหมดในบอร์ดเดียว และ Claude รู้ว่าอะไรค้าง",
+  "gain_en": "All your tasks on one board, with Claude aware of what is open"
  },
  {
   "id": "plugin-zapier",
@@ -226,7 +518,25 @@
   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install zapier@knowledge-work-plugins",
   "sum": "ต่อ Claude เข้ากับแอปอื่นกว่า 8,000 แอปผ่าน Zapier",
   "sum_en": "Connect Claude to 8,000+ apps through Zapier.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "chat",
+   "ask": "เพิ่มแถวในชีตแคมเปญด้วยตัวเลขของวันนี้",
+   "ask_en": "Add a row to my campaign sheet with today's numbers",
+   "do": [
+    "ใช้แอปที่คุณเชื่อมไว้ผ่าน Zapier",
+    "เพิ่มข้อมูลลงชีต"
+   ],
+   "do_en": [
+    "Uses the apps you connected through Zapier",
+    "Adds the data to the sheet"
+   ],
+   "out": "ชีตมีแถวใหม่ โดยไม่ต้องเปิดไปพิมพ์เอง",
+   "out_en": "A new row in the sheet, with no typing in it yourself"
+  },
+  "rate": 2,
+  "gain": "ให้ Claude ทำงานข้ามแอปที่ใช้อยู่ได้",
+  "gain_en": "Claude can work across the apps you already use"
  },
  {
   "id": "plugin-superpowers",
@@ -239,7 +549,27 @@
   "cmd": "/plugin install superpowers@claude-plugins-official",
   "sum": "สอน Claude ให้ทำงานเป็นขั้น ตั้งแต่คิดแผน เขียนเทสต์ แก้บั๊ก จนถึงรีวิวโค้ด",
   "sum_en": "Teaches Claude a step-by-step way of working: brainstorming, tests, debugging and code review.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "diagram",
+   "ask": "อยากเพิ่มระบบสมาชิกในเว็บ ช่วยคิดแผนก่อนลงมือ",
+   "ask_en": "I want to add memberships to my site. Help me plan first",
+   "do": [
+    "ถามให้โจทย์ชัด",
+    "วางแผนทีละขั้นให้คุณดูก่อน",
+    "ลงมือทำพร้อมทดสอบและตรวจโค้ด"
+   ],
+   "do_en": [
+    "Asks questions to clarify the idea",
+    "Shows you a step-by-step plan",
+    "Builds it with tests and code review"
+   ],
+   "out": "งานที่ผ่านการวางแผนและทดสอบ",
+   "out_en": "Work that has been planned and tested"
+  },
+  "rate": 2,
+  "gain": "งานโค้ดใหญ่มีแผนและการทดสอบ ไม่ลุยเขียนทันที",
+  "gain_en": "Bigger coding jobs get a plan and tests first"
  },
  {
   "id": "plugin-code-review",
@@ -252,7 +582,25 @@
   "cmd": "/plugin install code-review@claude-plugins-official",
   "sum": "ใช้ผู้ช่วยหลายตัวตรวจ pull request และคัดเรื่องที่น่าจะแจ้งผิดออก",
   "sum_en": "Several agents review a pull request, with scoring to filter out false alarms.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "code",
+   "ask": "/code-review",
+   "ask_en": "/code-review",
+   "do": [
+    "ให้หลายตัวแทนช่วยกันตรวจ PR",
+    "ให้คะแนนและตัดคำเตือนที่ไม่น่าใช่ออก"
+   ],
+   "do_en": [
+    "Has several agents review the pull request",
+    "Scores the findings and drops likely false alarms"
+   ],
+   "out": "รายการปัญหาที่ควรดูจริงๆ",
+   "out_en": "A list of issues worth looking at"
+  },
+  "rate": 2,
+  "gain": "เจอบั๊กก่อนรวมโค้ด โดยมีคำเตือนผิดๆ น้อยลง",
+  "gain_en": "Catch bugs before merging, with fewer false alarms"
  },
  {
   "id": "plugin-commit-commands",
@@ -265,7 +613,25 @@
   "cmd": "/plugin install commit-commands@claude-plugins-official",
   "sum": "คำสั่งช่วย commit, push และเปิด pull request",
   "sum_en": "Commands to commit, push and open a pull request.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "code",
+   "ask": "/commit-push-pr",
+   "ask_en": "/commit-push-pr",
+   "do": [
+    "บันทึกงานที่แก้พร้อมข้อความอธิบาย",
+    "ส่งขึ้น GitHub แล้วเปิด PR"
+   ],
+   "do_en": [
+    "Commits your changes with a message",
+    "Pushes and opens a pull request"
+   ],
+   "out": "PR ที่พร้อมให้ทีมตรวจ",
+   "out_en": "A pull request ready for review"
+  },
+  "rate": 2,
+  "gain": "ส่งโค้ดขึ้น GitHub จบในคำสั่งเดียว",
+  "gain_en": "Send code to GitHub with one command"
  },
  {
   "id": "plugin-context7",
@@ -278,7 +644,25 @@
   "cmd": "/plugin install context7@claude-plugins-official",
   "sum": "ดึงคู่มือและตัวอย่างโค้ดที่ตรงเวอร์ชันมาให้ Claude อ่านก่อนเขียน",
   "sum_en": "Brings version-specific docs and code examples into Claude's context.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "code",
+   "ask": "ทำระบบล็อกอินด้วย Supabase แบบพื้นฐาน use context7",
+   "ask_en": "Implement basic authentication with Supabase. use context7",
+   "do": [
+    "ดึงคู่มือของรุ่นที่ใช้มาอ่าน",
+    "เขียนโค้ดตามคู่มือนั้น"
+   ],
+   "do_en": [
+    "Fetches docs for the version you use",
+    "Writes code that follows them"
+   ],
+   "out": "โค้ดที่อิงคู่มือตรงรุ่น",
+   "out_en": "Code based on the right version of the docs"
+  },
+  "rate": 3,
+  "gain": "ลดโค้ดที่ผิดเพราะ Claude จำคู่มือรุ่นเก่า",
+  "gain_en": "Fewer mistakes caused by outdated library docs"
  },
  {
   "id": "plugin-playwright",
@@ -291,6 +675,26 @@
   "cmd": "/plugin install playwright@claude-plugins-official",
   "sum": "ให้ Claude เปิดเบราว์เซอร์ กดปุ่ม กรอกฟอร์ม และทดสอบเว็บเอง",
   "sum_en": "Lets Claude drive a browser: click, fill in forms, take screenshots and test sites.",
-  "checked": "2026-12-25"
+  "checked": "2026-12-25",
+  "ex": {
+   "k": "ui",
+   "ask": "เปิดเว็บของฉัน ลองกรอกฟอร์มติดต่อ แล้วถ่ายหน้าจอให้ดู",
+   "ask_en": "Open my site, try the contact form and send me a screenshot",
+   "do": [
+    "เปิดเบราว์เซอร์แล้วเข้าเว็บ",
+    "กรอกฟอร์มและกดปุ่ม",
+    "ถ่ายหน้าจอผลลัพธ์"
+   ],
+   "do_en": [
+    "Opens the site in a browser",
+    "Fills in the form and clicks",
+    "Takes a screenshot"
+   ],
+   "out": "ภาพหน้าจอพร้อมบอกว่าฟอร์มใช้ได้ไหม",
+   "out_en": "A screenshot and whether the form works"
+  },
+  "rate": 2,
+  "gain": "ให้ Claude ลองเว็บแทน แล้วบอกว่าตรงไหนพัง",
+  "gain_en": "Claude tries your site and tells you what breaks"
  }
 ]
