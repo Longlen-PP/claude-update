@@ -200,6 +200,8 @@ svg{flex:none;display:block}
 .gt{font-size:14px;color:var(--mut);margin:22px 4px 0;font-weight:600}
 .set{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;min-height:56px;border-top:1px solid var(--line)}
 .set:first-child{border-top:0}
+.abt{display:grid;justify-items:center;gap:2px;margin:28px 8px 12px;text-align:center;font-size:14px;color:var(--mut)}.abt b{color:var(--ink);font-size:16px}.abt p{margin:8px 0 0;font-size:13px;max-width:46ch;text-wrap:balance}
+.gd{color:var(--ink);text-decoration:none;font-weight:600}.gd>b{font-size:24px;font-weight:400;color:var(--mut)}.gd:active{background:var(--fill)}
 .set>span{display:flex;gap:12px;align-items:center}
 .set>span>svg{width:32px;height:32px;padding:6px;border-radius:10px;background:var(--peach);color:var(--cink)}
 .set span small{display:block;color:var(--mut);font-size:13px;line-height:1.4}
@@ -347,6 +349,7 @@ svg{flex:none;display:block}
 
 <section id="v-set" hidden><div class="wrap">
   <div class="vhead"><div><h1 class="vt" data-i18n="set"></h1></div></div>
+  <div class="group"><a class="set gd" id="guideLink" href="guide.html"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-9-2v14c4 0 7 .4 9 2 2-1.6 5-2 9-2V4c-4 0-7 .4-9 2zM12 6v14"/></svg><span data-i18n="guide"></span></span><b aria-hidden="true">›</b></a></div>
   <div class="gt" data-i18n="langH"></div>
   <div class="group"><div class="set"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span data-i18n="langL"></span></span><div class="lang big" id="langSet" role="group" aria-label="Language / ภาษา"></div></div></div>
   <div class="gt" data-i18n="display"></div>
@@ -359,6 +362,7 @@ svg{flex:none;display:block}
   </div>
   <div class="gt" data-i18n="sources"></div>
   <div class="group"><div class="src"><span data-i18n-html="srcHTML"></span><br><span id="cnt"></span></div></div>
+  <footer class="abt" id="about"><b data-i18n="app">Claude อัปเดต</b><span data-i18n="ver"></span><span>© 2026 Longlen-PP</span><p data-i18n="legal"></p></footer>
 </div></section>
 </main>
 
@@ -373,12 +377,12 @@ const LOGIN='https://claude.ai/login?returnTo=%2Fartifact%2FVynp2knxXyhTi9VYCQQf
 const LINKS=`<a href="https://claude.com/changelog" target="_blank" rel="noopener">Claude changelog</a>, <a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">API release notes</a>, <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">Claude Code changelog</a>, <a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic news</a>`;
 const FB='<a href="https://www.facebook.com/profile.php?id=61567201152137" target="_blank" rel="noopener">Claude Work TH</a>';
 const S={
-th:{locale:'th-TH',app:'Claude อัปเดต',more:'ตัวกรอง',about:'สกิลกับปลั๊กอินต่างกันยังไง',openEx:'ดูตัวอย่างและวิธีติดตั้ง',heroSub:'ข่าว ฟีเจอร์ และสกิลใหม่ของ Claude สรุปไทยทุกสัปดาห์',loading:'กำลังโหลดข่าวล่าสุด…',daily:'อัปเดตทุกสัปดาห์',search:'ค้นหา',searchPh:'ค้นหา เช่น สกิล, Claude Code',
+th:{locale:'th-TH',app:'Claude อัปเดต',more:'ตัวกรอง',guide:'คู่มือการใช้งาน',ver:'เวอร์ชัน 2.0 · 30 ธ.ค. 2569',legal:'แอปอิสระ ไม่ใช่แอปทางการของ Anthropic · Claude เป็นเครื่องหมายการค้าของ Anthropic · ข่าวและโพสต์ต้นฉบับเป็นของเจ้าของแต่ละแหล่ง',about:'สกิลกับปลั๊กอินต่างกันยังไง',openEx:'ดูตัวอย่างและวิธีติดตั้ง',heroSub:'ข่าว ฟีเจอร์ และสกิลใหม่ของ Claude สรุปไทยทุกสัปดาห์',loading:'กำลังโหลดข่าวล่าสุด…',daily:'อัปเดตทุกสัปดาห์',search:'ค้นหา',searchPh:'ค้นหา เช่น สกิล, Claude Code',
  feed:'ฟีด',exT:'ตัวอย่างการใช้งาน',exSim:'จำลอง',exYou:'คุณพิมพ์',exDo:'Claude ทำ',exGet:'ได้ผลลัพธ์',seeEx:'ดูตัวอย่างการใช้งาน',hasEx:'มีตัวอย่าง',skills:'เครื่องมือ',skillsT:'สกิลและปลั๊กอิน',skillsSub:'ของเสริมให้ Claude แยกตามสายงาน พร้อมคำสั่งติดตั้ง',kind:{all:'ทั้งหมด',skill:'สกิล',plugin:'ปลั๊กอิน'},kdH:{skill:'สกิลดังจาก GitHub',plugin:'ปลั๊กอินน่าใช้'},kdS:{skill:'ควรมีขึ้นก่อน',plugin:'ควรมีขึ้นก่อน'},rate:{3:'ควรมี',2:'มีก็ดี',1:'เฉพาะทาง'},gain:'ได้อะไร',rateNote:'ระดับ ควรมี / มีก็ดี / เฉพาะทาง เป็นความเห็นของแอปจากคู่มือและหน้าที่ของแต่ละตัว ไม่ใช่ผลทดสอบ',kInfo:'<b>สกิล</b> สอนวิธีทำงานเรื่องหนึ่งให้ Claude<br><b>ปลั๊กอิน</b> เป็นชุดสำเร็จ อาจมีทั้งสกิล คำสั่ง และตัวเชื่อมกับแอปอื่น',byL:n=>`โดย ${n}`,chkAt:d=>`ตรวจเมื่อ ${d}`,openPl:'ดูรายละเอียด',aiPic:'ภาพประกอบสร้างด้วย AI',jobL:'เลือกสายงานของคุณ',jobSk:n=>`เครื่องมือสาย ${n}`,jobAll:'ดูสกิลและปลั๊กอินสายนี้ →',grp:{all:'ทุกสาย',video:'ตัดต่อ/วิดีโอ',data:'Data',design:'ดีไซน์',write:'เขียน/การตลาด',docs:'เอกสาร/ออฟฟิศ',dev:'เขียนโค้ด',work:'ทั่วไป'},skWarn:'สกิลและปลั๊กอินหลายตัวทำโดยคนนอก ไม่ใช่ Anthropic อ่าน README และดูโค้ดก่อนติดตั้งทุกครั้ง · พิมพ์คำสั่งใน Claude Code',onGh:'เปิดบน GitHub',offSk:'ทางการ',starsAt:d=>`ดาว ณ ${d}`,copyInst:'คัดลอกคำสั่งติดตั้ง',skEmptyT:'ยังไม่มีรายการสกิล',skEmptyS:'รายการจะขึ้นหลังงานอัปเดตรอบถัดไป',stars:'ดาว',try:'ลองเลย',saved:'เก็บไว้',set:'ตั้งค่า',menu:'เมนูหลัก',cats:'หมวด',filters:'ตัวกรอง',
  trySub:'ทิปและคำสั่งจากข่าวล่าสุด กดคัดลอกแล้วเอาไปลองใน Claude ได้ทันที',savedSub:'เรื่องที่อยากกลับมาลอง จำไว้ในเครื่องนี้',
  langH:'ภาษา',langL:'ภาษาของแอปและเนื้อข่าว',display:'การแสดงผล',manage:'จัดการ',sources:'แหล่งข่าว',
  allRead:'ทำเครื่องหมายว่าอ่านแล้วทั้งหมด',showHelp:'แสดงคำอธิบายสัญลักษณ์อีกครั้ง',clrSaved:'ล้างรายการที่เก็บไว้',
- srcHTML:`สรุปภาษาไทยจาก ${LINKS} และเพจ ${FB} เรื่องที่ไม่ได้มาจาก Anthropic จะมีป้าย "แหล่งภายนอก" · อัปเดตวันละครั้ง · อ่านรายละเอียดจริงที่ลิงก์ต้นทางเสมอ · แอปนี้ทำขึ้นเองเพื่อสรุปข่าว ไม่ใช่แอปทางการของ Anthropic`,
+ srcHTML:`สรุปภาษาไทยจาก ${LINKS} และเพจ ${FB} เรื่องที่ไม่ได้มาจาก Anthropic จะมีป้าย "แหล่งภายนอก" · อัปเดตสัปดาห์ละครั้ง · อ่านรายละเอียดจริงที่ลิงก์ต้นทางเสมอ · แอปนี้ทำขึ้นเองเพื่อสรุปข่าว ไม่ใช่แอปทางการของ Anthropic`,
  cat:{all:'ทั้งหมด',feature:'ฟีเจอร์',skill:'สกิล',news:'ข่าว'},prod:{app:'แอป Claude',code:'Claude Code',api:'API'},
  flt:{unread:'ยังไม่อ่าน',week:'7 วันล่าสุด',official:'เฉพาะทางการ'},
  compact:'มุมมองย่อ',compactS:'แสดงแค่หัวข้อ เลื่อนดูได้เร็วขึ้น',tips:'แสดง "ลองยังไง" บนการ์ด',tipsS:'คำแนะนำสั้นๆ ใต้ข่าว',
@@ -393,12 +397,12 @@ th:{locale:'th-TH',app:'Claude อัปเดต',more:'ตัวกรอง',
  readThis:'อ่านข่าวนี้ →',copyCmd:'คัดลอกคำสั่ง',copyTip:'คัดลอกทิป',source:'ที่มา: ',extNote:' (แหล่งภายนอก ไม่ใช่ประกาศทางการ)',openSrc:'อ่านต้นทาง',isSaved:'เก็บแล้ว',saveBtn:'เก็บ',linkBtn:'ลิงก์',close:'ปิด',
  tRemoved:'เอาออกจากที่เก็บแล้ว',tSaved:'เก็บไว้แล้ว',tLink:'คัดลอกลิงก์แล้ว',tCopied:'คัดลอกแล้ว เอาไปวางใน Claude ได้เลย',tFail:'คัดลอกไม่ได้ ลองกดค้างที่ข้อความแทน',tAllRead:'อ่านแล้วทั้งหมด',undo:'เลิกทำ',tHelp:'คำอธิบายจะขึ้นที่หน้าฟีด',tNoSaved:'ยังไม่มีรายการที่เก็บไว้',tCleared:n=>`ล้าง ${n} รายการแล้ว`,
  cnt:(n,d)=>`มีทั้งหมด ${n} เรื่อง · อัปเดตถึง ${d}`,noEn:''},
-en:{locale:'en-GB',app:'Claude Updates',more:'Filters',about:'What is the difference between a skill and a plugin?',openEx:'See example and install',heroSub:'A weekly digest of Claude news, features and skills',loading:'Loading the latest news…',daily:'Updated weekly',search:'Search',searchPh:'Search, e.g. skills, Claude Code',
+en:{locale:'en-GB',app:'Claude Updates',more:'Filters',guide:'User guide (in Thai)',ver:'Version 2.0 · 30 Dec 2026',legal:'An independent app, not an official Anthropic app · Claude is a trademark of Anthropic · Original news and posts belong to their owners',about:'What is the difference between a skill and a plugin?',openEx:'See example and install',heroSub:'A weekly digest of Claude news, features and skills',loading:'Loading the latest news…',daily:'Updated weekly',search:'Search',searchPh:'Search, e.g. skills, Claude Code',
  feed:'Feed',exT:'How it works',exSim:'Example',exYou:'You type',exDo:'Claude does',exGet:'You get',seeEx:'See an example',hasEx:'Example',skills:'Tools',skillsT:'Skills and plugins',skillsSub:'Add-ons for Claude, grouped by field, with install commands',kind:{all:'All',skill:'Skills',plugin:'Plugins'},kdH:{skill:'Top skills on GitHub',plugin:'Useful plugins'},kdS:{skill:'Must-haves first',plugin:'Must-haves first'},rate:{3:'Must-have',2:'Nice to have',1:'Specialist'},gain:'What you get',rateNote:'Must-have / Nice to have / Specialist is our opinion, based on each tool’s docs and purpose. It is not a test result',kInfo:'<b>A skill</b> teaches Claude how to do one kind of work<br><b>A plugin</b> is a bundle that can hold skills, commands and connections to other apps',byL:n=>`By ${n}`,chkAt:d=>`Checked ${d}`,openPl:'View details',aiPic:'AI-generated picture',jobL:'Pick your field',jobSk:n=>`Tools: ${n}`,jobAll:'See skills and plugins in this field →',grp:{all:'All fields',video:'Video editing',data:'Data',design:'Design',write:'Writing/Marketing',docs:'Docs/Office',dev:'Coding',work:'General'},skWarn:'Many skills and plugins are made by third parties, not Anthropic. Read the README and check the code before installing · Run the commands in Claude Code',onGh:'Open on GitHub',offSk:'Official',starsAt:d=>`Stars as of ${d}`,copyInst:'Copy install command',skEmptyT:'No skills listed yet',skEmptyS:'The list fills in after the next update.',stars:'stars',try:'Try it',saved:'Saved',set:'Settings',menu:'Main menu',cats:'Categories',filters:'Filters',
  trySub:'Tips and commands from recent news. Copy one and try it in Claude right away.',savedSub:'Things to come back to, kept on this device',
  langH:'Language',langL:'App and news language',display:'Display',manage:'Manage',sources:'Sources',
  allRead:'Mark all as read',showHelp:'Show the legend again',clrSaved:'Clear saved items',
- srcHTML:`Summarised from ${LINKS} and the ${FB} page. Items not from Anthropic carry an "External source" label · Updated once a day · Always check the original link for details · This is an independent digest, not an official Anthropic app`,
+ srcHTML:`Summarised from ${LINKS} and the ${FB} page. Items not from Anthropic carry an "External source" label · Updated once a week · Always check the original link for details · This is an independent digest, not an official Anthropic app`,
  cat:{all:'All',feature:'Features',skill:'Skills',news:'News'},prod:{app:'Claude app',code:'Claude Code',api:'API'},
  flt:{unread:'Unread',week:'Last 7 days',official:'Official only'},
  compact:'Compact view',compactS:'Titles only, faster to scan',tips:'Show "How to try" on cards',tipsS:'A short tip under each item',

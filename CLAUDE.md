@@ -47,3 +47,5 @@ Steps:
 7. Final reply (Thai, ≤5 lines): how many items added with their titles, or "วันนี้ไม่มีข่าวใหม่ค่ะ". Mention any source that failed to load (including Facebook/Chrome).
 
 Rules: the only GitHub write allowed is pushing data/news.json, data/skills.json and data/plugins.json to Longlen-PP/claude-update main. Everything else on GitHub is read-only (gh api GET only: never star, fork, comment, open issues, change repo settings or install anything). Do not post or message anyone, do not change any other file.
+
+Version: shown at the bottom of Settings (`ver:` in both languages of index.html). Weekly news never changes it. Bump it only when the app itself changes, and then also refresh guide.html (built by ../guide/build.py from new screenshots).
